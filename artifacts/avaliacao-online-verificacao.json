@@ -1,0 +1,40 @@
+{
+  "status": "confirmado_no_servico",
+  "trace_id": "794b6f42-7ebc-4931-8a07-8ad239f2a5aa",
+  "modo": "demo",
+  "nli_disponivel": true,
+  "feedbacks": [
+    {
+      "key": "suporte_nli_medio",
+      "score": 0.9966
+    },
+    {
+      "key": "integridade_citacoes",
+      "score": 1.0
+    },
+    {
+      "key": "sucesso_ferramentas",
+      "score": 1.0
+    },
+    {
+      "key": "ferramentas_no_plano",
+      "score": 1.0
+    },
+    {
+      "key": "argumentos_no_escopo",
+      "score": 1.0
+    },
+    {
+      "key": "cobertura_consultas_planejadas",
+      "score": 1.0
+    },
+    {
+      "key": "resposta_presente",
+      "score": 1.0
+    }
+  ],
+  "dataset_demo_url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/datasets/2e825a33-174f-406b-8433-bccd09ad9596",
+  "dataset_real_url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/datasets/a0b45d6f-2bbd-4c4f-95a1-0efde117fb2d",
+  "exemplo_sem_gabarito": true,
+  "projeto_url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/645291e1-a869-4570-b6a1-f69291b67a2c"
+}

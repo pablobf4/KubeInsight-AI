@@ -1,0 +1,22 @@
+{
+  "executado_em_utc": "2026-10-30T15:16:36.864946+00:00",
+  "fonte": "Resultado da aplicação anexado pelo usuário",
+  "melhorias": [
+    "Consumo de CPU positivo inferior a 0,01 núcleo permanece visível sem arredondamento para zero.",
+    "Estado observado do serviço separado das falhas em registros anteriores.",
+    "Recusas por regras de negócio identificadas na apresentação.",
+    "Mensagens conhecidas explicadas em português com original preservado.",
+    "Motivo do provedor de pagamento limitado à ocorrência usada como exemplo.",
+    "Pendências de consulta identificam a parte que falhou quando disponível.",
+    "Removidos resumo técnico duplicado e seção de interpretação vazia."
+  ],
+  "testes": {
+    "n": 204,
+    "falhas": 0,
+    "erros": 0,
+    "sucesso": true,
+    "camada": "offline; NLI e LLM simulados"
+  },
+  "novas_consultas_externas": false,
+  "dados_originais_preservados": true
+}

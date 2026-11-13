@@ -1,0 +1,23 @@
+{
+  "executado_em_utc": "2026-10-30T21:33:25.684701+00:00",
+  "pergunta": "Quais pods apresentaram erros hoje",
+  "problema": "O reconhecimento de consulta geral só aceitava quantificadores como algum/todos e não aceitava quais nem verbos como apresentaram.",
+  "correcoes": [
+    "Aceita quais/qual/que em perguntas gerais sobre erros nos pods ou serviços.",
+    "Reconhece predicados como apresentaram, tiveram e registraram.",
+    "Preserva pedidos individuais, bloqueio de nomes desconhecidos e exigência de esclarecimento para histórico explícito."
+  ],
+  "testes": {
+    "n": 244,
+    "falhas": 0,
+    "erros": 0,
+    "sucesso": true,
+    "camada": "offline; NLI e LLM simulados",
+    "estrategias": [
+      "tools",
+      "react"
+    ],
+    "interface": "Pergunta da imagem executada pelo AppTest com ReAct selecionado."
+  },
+  "novas_consultas_externas": false
+}

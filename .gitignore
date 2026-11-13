@@ -1,0 +1,43 @@
+# Ambientes, segredos e estado operacional local
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.aws/
+.kube/
+*.pem
+*.key
+*.p12
+*.pfx
+data/
+backups/
+
+# Resultados temporários; evidências acadêmicas selecionadas são versionadas
+artifacts/*
+!artifacts/*.json
+!artifacts/*.csv
+!artifacts/*.md
+!artifacts/baseline/
+artifacts/baseline/*
+!artifacts/baseline/manifesto.json
+!artifacts/baseline/recuperacao_observada.json
+!artifacts/baseline/codigo_original.zip
+relatorio-video/video/*
+!relatorio-video/video/*.zip
+
+# Caches e empacotamento
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "executado_em_utc": "2026-10-30T14:54:29.238311+00:00",
+  "testes": 197,
+  "falhas": 0,
+  "erros": 0,
+  "mudancas": [
+    "navegação diária em três opções",
+    "controles técnicos e avaliações em opções avançadas",
+    "leitura inicial com resumo em linguagem acessível",
+    "registros e auditoria carregados por escolha explícita",
+    "horários em Brasília",
+    "recursos em núcleos e MB sem porcentagens inferidas",
+    "exportação textual acessível",
+    "falhas de consulta e análises não confirmadas preservadas",
+    "nenhuma mudança nas fontes ou nos controles de validação"
+  ],
+  "limites": "Tradução determinística de padrões conhecidos; mensagens completas e fatos originais permanecem nos detalhes.",
+  "chamadas_externas_realizadas": false
+}

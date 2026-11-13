@@ -1,0 +1,14 @@
+{
+  "executado_em_utc": "2026-10-30T21:09:44.106132+00:00",
+  "mudanca": "Seletores de serviço e ambiente removidos da interface. Serviço e ambiente são informados no chat; o contexto confirmado permanece na conversa.",
+  "mensagens_atualizadas": true,
+  "funcao_de_selecao_removida": true,
+  "testes": {
+    "n": 237,
+    "falhas": 0,
+    "erros": 0,
+    "sucesso": true,
+    "camada": "offline; NLI e LLM simulados"
+  },
+  "novas_consultas_externas": false
+}

@@ -1,0 +1,107 @@
+{
+  "status": "inspecao_experimental_executada",
+  "split_usado": "calibracao",
+  "n": 6,
+  "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+  "politica_escolhida": {
+    "limiar": 0.9,
+    "max_contradicao": 0.05,
+    "falsos_suportes": 0,
+    "falsos_bloqueios": 0
+  },
+  "probabilidades_calibradas": false,
+  "revisao_independente": "pendente",
+  "limite": "Amostra pequena; não certifica generalização no domínio.",
+  "curva": [
+    {
+      "limiar": 0.9,
+      "max_contradicao": 0.01,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.9,
+      "max_contradicao": 0.025,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.9,
+      "max_contradicao": 0.05,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.95,
+      "max_contradicao": 0.01,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.95,
+      "max_contradicao": 0.025,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.95,
+      "max_contradicao": 0.05,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.975,
+      "max_contradicao": 0.01,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.975,
+      "max_contradicao": 0.025,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.975,
+      "max_contradicao": 0.05,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.99,
+      "max_contradicao": 0.01,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.99,
+      "max_contradicao": 0.025,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.99,
+      "max_contradicao": 0.05,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.995,
+      "max_contradicao": 0.01,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.995,
+      "max_contradicao": 0.025,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    },
+    {
+      "limiar": 0.995,
+      "max_contradicao": 0.05,
+      "falsos_suportes": 0,
+      "falsos_bloqueios": 0
+    }
+  ]
+}

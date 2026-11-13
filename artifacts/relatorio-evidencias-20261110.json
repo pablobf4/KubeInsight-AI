@@ -1,0 +1,160 @@
+{
+  "revisado_em_brasilia": "2026-11-10T19:01:35.113210-03:00",
+  "fontes": {
+    "artifacts/testes-offline.json": "38dd611914e2a707cee8f38034d205a75f7194515ae5fb81cd7a9270d4c82292",
+    "docs/rubricas.json": "3b090344b865bc1c7e3eff8c1fa5cf1694898054617bbe1f0640075a8b9dd358",
+    "docs/enunciado.txt": "26ceb8e57d472b61731837f03cd1a54cbf2be9c5bd71c165c9bab7a474123979",
+    "artifacts/recuperacao-comparacao-atual.json": "311ca84f225c59e7e9109bc7bbd82d3dcb2265fe0a1b8232d78e54015ef8a7d6",
+    "artifacts/langsmith-status.json": "3e876566793f8d9a599eaa49359a09c3c589d317f2c7ed0609cd23651acc3d26",
+    "artifacts/fluxo-real.json": "dae58eb59f9516c1fa5d942c36aeb03a65b4f71f0c2af6aa2413427909b84422",
+    "artifacts/validacao-logs-api-real.json": "87aad29877048316c04fdfb0e8da09d6a393d01706a181fa26c7d8801769b400",
+    "artifacts/avaliacao-online-verificacao.json": "0eebbb040778c34b842367ec6c1e21fd0545904e39bde9e38d02c35fc83bd7e7",
+    "evaluation/nli_v1.json": "78af4edda2083f6b1f067b8f27a9304a0651314c26919b7aee07c7638321d787",
+    "artifacts/nli-relatorio-20261110.json": "d71ed40ac1c130ceb9c135a071326734fd46fe511ce362327d46f5fe3e301d58",
+    "docs/relatorio-tecnico.md": "e3232b5fe33915d7a1c89349aeea572b21968712646bec491c5a9161f4f8a983",
+    "scripts/gerar_pdf.py": "1217c5681202fb935af1ae0f4fdfa4f3a60a6bb0880d79731574ba3718cfe0b3",
+    "data/avaliacoes/55a90cc5-5a49-454f-a49b-b582b542050d.json": "4fb91d03736f9cde41cd770e05c4848866f2a0acc04a1cf43054d003b9a8b95f"
+  },
+  "codigo_sha256": "81ff84a17a0603be3ea0fa017bbe0924d806c542fb4a26536c63ebbd270fc4a0",
+  "hashes_codigo": {
+    "app.py": "0da79971c5a4703de9a5f14656d440ac86c733877f28a37c83a6625891cf18df",
+    "src/kubeinsight/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/kubeinsight/__main__.py": "695c3d007a2f3acae676b4106ac9d96e0539e55dcc78bac0ad4f2b417573d4cf",
+    "src/kubeinsight/academia/__init__.py": "61c25f10ed5cd9c889dccab68b8e571679f0796d0be3761baf787541659f9329",
+    "src/kubeinsight/academia/avaliacao.py": "6cfdc3bbb88801f487d543e8b9b0d4454ea5903eaafaf44b3c6ffef9ad9c0397",
+    "src/kubeinsight/academia/conceitos.py": "850615d6e852adaba71f0f2312e020c0ca6b2d4fb1e8a4e0664bceb084636653",
+    "src/kubeinsight/academia/demo.py": "54b200b54c7435a6cc8eb3919ce5b75bfceca4159c2558dafd2e21857c5435fb",
+    "src/kubeinsight/academia/execucao.py": "df91733ceaefba9f59c7bf29ef6b3a4f8b86daf58f3109e2d2702daaa0f6f0a1",
+    "src/kubeinsight/academia/online.py": "85e32432f35083eaae16dd2a85bd9774f064a00c85ba171897bcc9e15315f740",
+    "src/kubeinsight/aplicacao/__init__.py": "440dcdd33d59edf49e7eb803c9019547a762dfb770af3fd885edefe0e4afc242",
+    "src/kubeinsight/aplicacao/apresentacao.py": "8739e6e44d733afa81c3855b8956cd9e11d1435b7837f225048c03a7078c373b",
+    "src/kubeinsight/aplicacao/conhecimento.py": "ae8814f81ac1352644ec2bafb29e30b57fc92aa2cdbcedaaf17294c202b4a284",
+    "src/kubeinsight/aplicacao/consulta_geral.py": "119a6cf5a12140690dc803f8a37396fe21946a0120f85fd1dd2bc68ddb48e0cb",
+    "src/kubeinsight/aplicacao/fabrica.py": "6edcdd71c162016a0729b9fa99c646e79cc3ededa5940f823b15c3ccad95943a",
+    "src/kubeinsight/aplicacao/integrador.py": "fa1aaf15a62d6d8eb518ab7425b799df3d22f315eb8b731239230675ca75513f",
+    "src/kubeinsight/aplicacao/lotes.py": "fb17dbc688a044fe08f44469a2b978d872778c80f5673637c1b541f8ba9ad547",
+    "src/kubeinsight/aplicacao/planejamento.py": "c2126c753d831fbd26491a5145bfe9240b3df3dd03af67c328a27c179d61c5f1",
+    "src/kubeinsight/aplicacao/protecao.py": "f2135d10fa00d150c1feeb6d653c7d0271f7b5dad3245149bd9b8aac7f7928f9",
+    "src/kubeinsight/aplicacao/react.py": "fc1fed4c5d1849d52c67a11603c94a4d898155783cc64ef3fa2c8e1e3aa13b41",
+    "src/kubeinsight/aplicacao/registros.py": "771df6b2bb8b49b2f23bb602804272e7db51e58e710f5636d047013fd78d8604",
+    "src/kubeinsight/aplicacao/resumo_usuario.py": "b5f5df3d0affbac17b02aecceb97e7a6c0f45ca6f071510f455d1123b1868985",
+    "src/kubeinsight/dominio/__init__.py": "cc0dbc9d203d7dca7760bf818e448e4b68df3c0bfc2616f627fa2176c5fabbac",
+    "src/kubeinsight/dominio/consulta_geral.py": "8918e9b80b3592fd761c48cb03829974973d575450ca4cda23df8b8d0e428e90",
+    "src/kubeinsight/dominio/consultas.py": "023d3775ae0ab5fc0c398513b3fceb751c1801e4887a1db7ed9ed7c556e06234",
+    "src/kubeinsight/dominio/contratos.py": "4a968f98301b0059c007a465c664cfa3730a0f3f41ba7323cc89c0eb0e7a0831",
+    "src/kubeinsight/dominio/periodos.py": "0f0bc46d8fc1b914204126acefbceb13c78115d83e271d4614b003fcf4a4bd96",
+    "src/kubeinsight/dominio/relevancia.py": "a2277dcecf2833ac0fedb4bcd10e01bdf27aa92183d984e47160bee7cb0c1a2c",
+    "src/kubeinsight/dominio/sinais_logs.py": "d2fc3d870ed4ba35dd3beaec1c63a1cdc79286144ae2ffebc48c61d096296c9c",
+    "src/kubeinsight/ferramentas/__init__.py": "5e16aef113a0072d139987cd8b9e2c033a44c4a4fa11e09ab1a38cf2eb3e76c2",
+    "src/kubeinsight/ferramentas/diagnostico.py": "61f137f2d262ca2e191fff3a19848d1c262a3a1796b6990b9aaa28da4bfc16f7",
+    "src/kubeinsight/ferramentas/investigacoes.py": "5fec9b92cd77f42856ecf09877040d94cd7049fc90de4e25f0177222038268f6",
+    "src/kubeinsight/ferramentas/kubernetes.py": "a7fd1366b56c2a848e06de46e2e44c6e88a831c0b663f0c176cd76cc1c09cc32",
+    "src/kubeinsight/ferramentas/leitura_logs.py": "106d74b17873f00eca7fd128d72453b3e46acac630872320eb5b43fade10f363",
+    "src/kubeinsight/ferramentas/rag.py": "461ea687ffb484e5135da52494cc97f40486f489d9a57684b7a98ffb5151593d",
+    "src/kubeinsight/infraestrutura/__init__.py": "2ebd19b480bbd6bfa490ada9c32999859d674fe0824d0177721e948377d5fdf4",
+    "src/kubeinsight/infraestrutura/avaliacao_online.py": "ebb9ccb1da46446629fae7adf46955a819e45d1668c769fe219fcb2607df0eac",
+    "src/kubeinsight/infraestrutura/budgets.py": "0018936de5a173f2b76514c06c801eff26a6b483420da5c34ba7089f23693fc6",
+    "src/kubeinsight/infraestrutura/caminhos.py": "d6a7faf5b3b1045d0dacf7cc4d4180dbb7d5f0a0ad64f7d9af81e8bc1dc888b0",
+    "src/kubeinsight/infraestrutura/configuracao.py": "9bff2227f4d48d7d954e1f1b416e5fa3de2b6b34311c140ba676887b80479fdb",
+    "src/kubeinsight/infraestrutura/observabilidade.py": "628480eec669c4d0ac885465a208a71807a94da0100b7def3ec5489c2a3a440b",
+    "src/kubeinsight/persistencia/__init__.py": "4ddbcc56bcb0944720e2f23e778e58ad44270bf975fe60b546319463ee2616d2",
+    "src/kubeinsight/persistencia/memoria.py": "3ff2548368a20f37a47c8ea945fdbd2ee543740833834202f4a937f68caa9bb4",
+    "src/kubeinsight/persistencia/migracoes.py": "02122b95ee20ed4872dad98f1e11a8e2e521629bd82dda9feee455ae11a683a6",
+    "src/kubeinsight/recuperacao/__init__.py": "16b34c7d178dc5ca193db094d808a4c9682ff513fcd2895fb96006f34640e4a9",
+    "src/kubeinsight/recuperacao/comparacao.py": "f1cda952cd2639f29829bf42f7b79d13a4585682cc4659f409d6dc230739970f",
+    "src/kubeinsight/recuperacao/evidencias.py": "6a76156c2166ed67dce90e3616cb3bdaa042eafe1f80345477ac32ddba0a7c5b",
+    "src/kubeinsight/recuperacao/indice.py": "c1f6d2ca50af5a1fb429deda1955c083efa02a174eb1a75b2c4ceb1df15d5eae",
+    "src/kubeinsight/recuperacao/proveniencia.py": "e7f0f87f0a861950cacf6dec4c503e234176b08b99ce4c08f950ad2578262e78",
+    "src/kubeinsight/recuperacao/ranking.py": "e8080da488549ec6c2194d0f303507f42bbeebff9fc03690269c789d6f2cb86a",
+    "src/kubeinsight/ui/__init__.py": "ac206e47cc8602b7c5d62febdcc694017f9c80be506847e1c672b7f01cba7a18",
+    "src/kubeinsight/ui/avaliacoes.py": "07064b0263e2d8218ad261948acd10a61cb9dbb33991a835f20bceab722b040b",
+    "src/kubeinsight/ui/cli.py": "5a962d7f40a6c8edf4a4e28ce10188d81c7949f12307c8e539f867b103a5151a",
+    "src/kubeinsight/ui/consulta_geral.py": "053d8121e3ff7ad91512f5fbf4ff6835f4df30b46088d23e684dc92f9272e253",
+    "src/kubeinsight/ui/funcionalidades.py": "c0f6ea25dff2d993ed1df771ef39491f955bee6b0e2e3494bf84743c3c4df804",
+    "src/kubeinsight/ui/respostas.py": "6197b8af686b88255baa358d9d54fa1d1fb9b7b9b100384d681b8d367c067c7c",
+    "src/kubeinsight/ui/sessao.py": "03dea58d1f24a25d8504632b67bcced56a4d1a82758e4dd95c2c17cae639815e",
+    "src/kubeinsight/ui/web.py": "6eb7d46bb98d5a41b52f5aff810313b7f2a57f538d99a7d609ddb3165de04d2f",
+    "src/kubeinsight/validacao/__init__.py": "9fc92e36aa865ae201d22c6c97fddb14d5bfe1b2b977ea7f61f3e57c7ddb1ec9",
+    "src/kubeinsight/validacao/analise.py": "9026927ea98f2edbcfa3783e4276a9b0143310675960005dd58a215cc47c0d1c"
+  },
+  "figuras": [
+    {
+      "arquivo": "docs/imagens/relatorio-20261110/faiss-terminal.png",
+      "fonte_video": "2026-11-10 16-59-59.mp4",
+      "segundo": 315,
+      "corte": [
+        0,
+        130,
+        710,
+        210
+      ],
+      "sha256": "71fc5ea7c7a5ccbf6b2afc58779e48948ee3fe6f41e90e3ef64b6516b3054c79",
+      "incluida_no_pdf": true
+    },
+    {
+      "arquivo": "docs/imagens/relatorio-20261110/sqlite-terminal.png",
+      "fonte_video": "2026-11-10 16-59-59.mp4",
+      "segundo": 345,
+      "corte": [
+        0,
+        228,
+        1280,
+        326
+      ],
+      "sha256": "fe8eb675ed0b6d1c1ce70f401dd751306f503b61193bcdb8b6440d197a1ffe6d",
+      "incluida_no_pdf": false
+    },
+    {
+      "arquivo": "docs/imagens/relatorio-20261110/conversa-metricas.png",
+      "fonte_video": "2026-11-10 16-59-59.mp4",
+      "segundo": 790,
+      "corte": [
+        535,
+        345,
+        905,
+        612
+      ],
+      "sha256": "efccc2617b7c155cd28e374cb0acd058b7e961e6eb5917d74f655f41288d58f8",
+      "incluida_no_pdf": true
+    },
+    {
+      "arquivo": "docs/imagens/relatorio-20261110/historico-excecao.png",
+      "fonte_video": "2026-11-10 16-59-59.mp4",
+      "segundo": 750,
+      "corte": [
+        550,
+        215,
+        925,
+        622
+      ],
+      "sha256": "4e9aea0d5bdc96886d3f111e5bf9b4b74fe5a4b09735d91d1d9f2285e7717adf",
+      "incluida_no_pdf": true
+    },
+    {
+      "arquivo": "docs/imagens/relatorio-20261110/langsmith-traces.png",
+      "fonte_video": "2026-11-10 16-59-59.mp4",
+      "segundo": 4050,
+      "corte": [
+        325,
+        255,
+        975,
+        405
+      ],
+      "sha256": "920808deac92e2f36911d6fab37aceb26ccbf6122e7ece5d1eb5eb6e7287c92c",
+      "incluida_no_pdf": true
+    }
+  ],
+  "consulta_sql_leitura": {
+    "sql": "SELECT id, servico, criado_em FROM investigacoes ORDER BY id LIMIT 5;",
+    "linhas": [
+      [
+        1,
+        "worker-email",
+        "2026-10-27 20:35:34"
+      ]
+    ],
+    "origem_dos_registros": "Legado: classificação real/demo não inferida pela presença da linha."
+  },
+  "avaliacao_online_exemplo": "data/avaliacoes/55a90cc5-5a49-454f-a49b-b582b542050d.json",
+  "pdf_sha256": "fb193f687b8932795439c94cf351cc2a258f4c5b8921beefce4421ca6315a870"
+}

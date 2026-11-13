@@ -1,0 +1,4 @@
+relatorio-video/video/*.zip filter=lfs diff=lfs merge=lfs -text
+*.pdf binary
+*.png binary
+artifacts/baseline/*.zip binary

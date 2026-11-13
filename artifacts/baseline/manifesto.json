@@ -1,0 +1,23 @@
+{
+  "criado_em_utc": "2026-10-28T20:24:46.594858+00:00",
+  "arquivos": {
+    "src/kubeinsight/analise_tools.py": "d8c4e282b0f954e6d5d2ebaaf9a5f74f9d3fc9b57b976edca822f704b7b98a0f",
+    "src/kubeinsight/evidencias.py": "ff9201dbfd42fd948c45a7978cf35532c0db665b5689c8b7db6a9132f087a4db",
+    "src/kubeinsight/investigacoes_tools.py": "37d2b777642b72568ed27959d08431cca41455acd9e8d01ed4e4a212a698ac7d",
+    "src/kubeinsight/kubernetes_tools.py": "f60260e4af56244da0835d59f5ee8d8f7c466f0844117c7ceb1939d4d4aeca9f",
+    "src/kubeinsight/rag_tools.py": "a5850c6030356d9b44f38b74e254dfba0b4d3ad556dbad93c4eb93c9cb6ec8f6",
+    "src/kubeinsight/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "notebooks/01_chain_inicial.ipynb": "fd9dd79df185560808315164628c0286fac526cdca3312222cbbbeb97088a920",
+    "notebooks/02_ferramentas_kubernetes.ipynb": "e4a732e33a9b5f1d84f8519f602eb11b0b789a3cadd0aa0969a1685ac17e5f18",
+    "notebooks/03_memoria_e_investigacoes.ipynb": "d856aa69661517e04e334b12ae7202394707cc78dcd7ffdbab29a23c8bb28ca6",
+    "notebooks/04b_recuperacao_faiss.ipynb": "0a856808cd0c3881ba04150510c5e5f409583d553f930b6c4202779f006065b1",
+    "notebooks/04_rag_e_faiss.ipynb": "0661b8c037a65c62ac56c39757118d8f46e1c1551f98beb8a38be87a235889df",
+    "notebooks/05_agente_integrador.ipynb": "fe19a59366a2497c9e39e16ae5e3cbbbba6fb80bf3064dfe638bda82de32e0d3",
+    "notebooks/05_agente_integrador_avaliacao.ipynb": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/kubeinsight.db": "29b6770ad58be841b2ee05da9af3480a7a36bc257920aa481edfe70fdcefe41d",
+    "data/raw/logs_erros.json": "49bb5a0262c41d21e51a32506909ae0c7de046a40632c7b947903e341d5f9a38",
+    "data/faiss/logs_v1/configuracao.json": "7ed871ca3cbb0065287ad96d24e79774552ce2120cf038410d2ae509aba42026",
+    "data/faiss/logs_v1/index.faiss": "cac0bd5bee2bea8fc751a89ffea8789842f069a76474b3edd7d157cede0a68a7",
+    "data/faiss/logs_v1/index.pkl": "711be2af6fc22f45563d25ec0751703f00f37c182680c48dae92b8f41a68283e"
+  }
+}

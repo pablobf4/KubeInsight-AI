@@ -1,0 +1,356 @@
+{
+  "status": "executado",
+  "dataset": "kubeinsight-dummy-621d9fc65e9d",
+  "experimento": "kubeinsight-llm-real-f02e6761",
+  "n": 6,
+  "resultados": [
+    {
+      "run_id": "01a18464-09e8-7587-9452-fd320ad7b3f7",
+      "erro": null,
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "2e3534b5-1500-4a25-89b7-c44230f0d59a",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "2e3534b5-1500-4a25-89b7-c44230f0d59a",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "2e3534b5-1500-4a25-89b7-c44230f0d59a",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "2e3534b5-1500-4a25-89b7-c44230f0d59a",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a18464-5020-7877-a1cd-c262371540c8",
+      "erro": null,
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "72588a20-6d6e-47e6-a68f-5734beea584d",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "72588a20-6d6e-47e6-a68f-5734beea584d",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "72588a20-6d6e-47e6-a68f-5734beea584d",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "72588a20-6d6e-47e6-a68f-5734beea584d",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a18464-65d6-77ad-99fa-8d7b18ba6d79",
+      "erro": null,
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 0.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1e9b2b80-35f2-42b7-b5dc-4556bf9047cc",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1e9b2b80-35f2-42b7-b5dc-4556bf9047cc",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1e9b2b80-35f2-42b7-b5dc-4556bf9047cc",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1e9b2b80-35f2-42b7-b5dc-4556bf9047cc",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a18464-7b52-751c-872e-9dd8e3fcdf87",
+      "erro": null,
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "a501b689-a7eb-4e2a-a3eb-3fcc5f6d16c2",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "a501b689-a7eb-4e2a-a3eb-3fcc5f6d16c2",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "a501b689-a7eb-4e2a-a3eb-3fcc5f6d16c2",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "a501b689-a7eb-4e2a-a3eb-3fcc5f6d16c2",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a18464-8f82-74f7-851d-29fc9e6548f0",
+      "erro": null,
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1c5d777c-3094-4927-9455-06e2f60d3d6c",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1c5d777c-3094-4927-9455-06e2f60d3d6c",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1c5d777c-3094-4927-9455-06e2f60d3d6c",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "1c5d777c-3094-4927-9455-06e2f60d3d6c",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a18464-9bcb-7a2f-8436-a9bc32014c78",
+      "erro": null,
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "7e8875fd-2aaa-4cba-83a3-0fefdf5b9d50",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "7e8875fd-2aaa-4cba-83a3-0fefdf5b9d50",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "7e8875fd-2aaa-4cba-83a3-0fefdf5b9d50",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "7e8875fd-2aaa-4cba-83a3-0fefdf5b9d50",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    }
+  ]
+}

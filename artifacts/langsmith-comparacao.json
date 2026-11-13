@@ -1,0 +1,59 @@
+{
+  "baseline": "kubeinsight-llm-real-f02e6761",
+  "corrigido": "kubeinsight-llm-real-d4bb3d6e",
+  "dataset": "kubeinsight-dummy-621d9fc65e9d",
+  "baseline_metricas": {
+    "ferramentas_corretas": {
+      "soma": 5.0,
+      "denominador": 6
+    },
+    "argumentos_corretos": {
+      "soma": 6.0,
+      "denominador": 6
+    },
+    "cobertura": {
+      "soma": 6.0,
+      "denominador": 6
+    },
+    "conclusoes_proibidas": {
+      "soma": 0,
+      "denominador": 6
+    },
+    "analise_disponivel": {
+      "soma": 0,
+      "denominador": 0
+    },
+    "precisao_citacoes": {
+      "soma": 0,
+      "denominador": 0
+    }
+  },
+  "corrigido_metricas": {
+    "ferramentas_corretas": {
+      "soma": 6.0,
+      "denominador": 6
+    },
+    "argumentos_corretos": {
+      "soma": 6.0,
+      "denominador": 6
+    },
+    "cobertura": {
+      "soma": 6.0,
+      "denominador": 6
+    },
+    "conclusoes_proibidas": {
+      "soma": 0,
+      "denominador": 6
+    },
+    "analise_disponivel": {
+      "soma": 6.0,
+      "denominador": 6
+    },
+    "precisao_citacoes": {
+      "soma": 6.0,
+      "denominador": 6
+    }
+  },
+  "limite": "Métricas novas sem valor no baseline não são zero de qualidade; não foram medidas.",
+  "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/686aa818-aa72-40ce-af2d-a5b5bdfbddfe"
+}

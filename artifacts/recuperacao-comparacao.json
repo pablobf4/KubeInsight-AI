@@ -1,0 +1,60 @@
+{
+  "original": {
+    "consulta": "O login dá erro interno em vez de avisar que a senha está errada. Quero encontrar registros dessa falha.",
+    "esperado_no_top3": false,
+    "documentos": [
+      {
+        "conteudo_id": "50e74708256ff4e93d139acfc27fb70e573cbf3277ca886bd63e19757e84c8ea",
+        "distancia_l2": 0.8148084878921509
+      },
+      {
+        "conteudo_id": "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+        "distancia_l2": 0.8532036542892456
+      },
+      {
+        "conteudo_id": "8dc9123e51a9902de3de5407fad96e94b454da1951e2fe45d407615b7845c0f9",
+        "distancia_l2": 0.89239501953125
+      }
+    ],
+    "expansao_top1": {
+      "alvo_encontrado": false,
+      "documentos": [
+        "50e74708256ff4e93d139acfc27fb70e573cbf3277ca886bd63e19757e84c8ea",
+        "0688c770c62a874e0a857091a6d085d6653f3f844dd9a7aa69ad86110a5a9505",
+        "99b124786a6647dea1619514dd8649910f63f2c6a0814742d2432a9798ee6093",
+        "fa7e4013c6db95f9b334ee16c8494e621400f58b63c00a2fa5e4107e4b53b3ef"
+      ],
+      "contexto_limitado": false,
+      "referencias_limitadas": true
+    }
+  },
+  "reescrita": {
+    "consulta": "Falha interna de autenticação no login, com status HTTP 500 e exceção durante a validação da credencial.",
+    "esperado_no_top3": false,
+    "documentos": [
+      {
+        "conteudo_id": "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+        "distancia_l2": 0.5558446049690247
+      },
+      {
+        "conteudo_id": "0688c770c62a874e0a857091a6d085d6653f3f844dd9a7aa69ad86110a5a9505",
+        "distancia_l2": 0.6735852956771851
+      },
+      {
+        "conteudo_id": "fa7e4013c6db95f9b334ee16c8494e621400f58b63c00a2fa5e4107e4b53b3ef",
+        "distancia_l2": 0.7811768054962158
+      }
+    ],
+    "expansao_top1": {
+      "alvo_encontrado": true,
+      "documentos": [
+        "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+        "8def3c174d0d89415ce593f1aeddd6aeeffe45ceffae04989a557e11edc99782",
+        "5db1b29d23a69865713fa4ad202d52ffe618659166bca7938594d1192532a531",
+        "c9ae0eb5bbce9341b805785a66705a08ba223482115e121d09e649752f75eebd"
+      ],
+      "contexto_limitado": false,
+      "referencias_limitadas": false
+    }
+  }
+}

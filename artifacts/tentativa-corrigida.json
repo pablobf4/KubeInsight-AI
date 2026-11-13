@@ -1,0 +1,19 @@
+{
+  "executado_em_utc": "2026-10-30T21:21:48.987015+00:00",
+  "problema": "Tentativa bloqueada por recorte inválido continuava aparecendo como fonte indisponível após correção e leitura completa. O diagnóstico de pods era descrito como consulta a investigações salvas.",
+  "evidencia_auditoria_local_run_id": "c8a5eb56-1fc8-4768-ab3e-b3be5a3c3a62",
+  "correcoes": [
+    "Tentativa com codigo recorte_invalido e sucesso completo posterior da mesma ferramenta é indicada como corrigida na apresentação.",
+    "Trajetória e auditoria preservam a tentativa bloqueada.",
+    "Falhas reais, ausência de correção e coletas parciais permanecem sinalizadas.",
+    "Descrição de diagnóstico de pods separada das investigações registradas no banco."
+  ],
+  "testes": {
+    "n": 243,
+    "falhas": 0,
+    "erros": 0,
+    "sucesso": true,
+    "camada": "offline; NLI e LLM simulados"
+  },
+  "novas_consultas_externas": false
+}

@@ -1,0 +1,108 @@
+{
+  "status": "executado",
+  "modo": "real",
+  "turnos": 2,
+  "mensagens": 4,
+  "excecoes": 0,
+  "ultimo_diagnostico": {
+    "run_id": "2c8bf303-2b4c-433a-9e31-da3019ed70d6",
+    "modo": "real",
+    "escopo": {
+      "servico": "auth",
+      "aplicacao": "LicitaSoft.Auth",
+      "ambiente": "Homolog",
+      "intencoes": [
+        "metricas"
+      ],
+      "inicio_utc": "",
+      "fim_utc": ""
+    },
+    "trajetoria": [
+      {
+        "ferramenta": "consultar_metricas",
+        "argumentos": {
+          "servico": "auth"
+        },
+        "status": "ok"
+      }
+    ],
+    "consultas_faltantes": [],
+    "auditoria": {
+      "run_id": "2c8bf303-2b4c-433a-9e31-da3019ed70d6",
+      "duracao_s": 10.609,
+      "eventos": [
+        {
+          "ferramenta": "consultar_metricas",
+          "status": "iniciada"
+        },
+        {
+          "ferramenta": "consultar_metricas",
+          "status": "iniciada"
+        },
+        {
+          "status": "ferramenta_concluida"
+        },
+        {
+          "status": "ferramenta_concluida"
+        }
+      ],
+      "tokens": [
+        {
+          "input_tokens": 288,
+          "output_tokens": 17,
+          "total_tokens": 305,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        {
+          "input_tokens": 513,
+          "output_tokens": 164,
+          "total_tokens": 677,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        },
+        {
+          "input_tokens": 474,
+          "output_tokens": 125,
+          "total_tokens": 599,
+          "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+          }
+        }
+      ],
+      "tokens_entrada_estimados": 1850,
+      "contagem_metodo": "cl100k_base_local",
+      "custo": null,
+      "status": "validada",
+      "modo": "real",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_metricas",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        }
+      ],
+      "tipo_erro_executor": null,
+      "bloqueios": []
+    }
+  }
+}

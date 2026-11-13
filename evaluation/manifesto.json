@@ -1,0 +1,8 @@
+{
+  "versao": "avaliacao-v1",
+  "arquivos_sha256": {
+    "casos_regressao_v1.json": "33ba96d0f07505c3a29df1489058d3610394e718a654f0cbfd109ffa6319c990",
+    "nli_v1.json": "78af4edda2083f6b1f067b8f27a9304a0651314c26919b7aee07c7638321d787",
+    "trajetorias_v1.json": "621d9fc65e9d406a67440840f008ab7022df2f181b4436c475d4accecbe586b1"
+  }
+}

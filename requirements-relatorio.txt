@@ -1,0 +1,3 @@
+# Runtime opcional de geração do PDF (também disponível no runtime do Codex).
+reportlab==4.4.9
+pypdf==6.10.0

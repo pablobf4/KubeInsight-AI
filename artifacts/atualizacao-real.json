@@ -1,0 +1,37 @@
+{
+  "status": "executado",
+  "origem": "Textos DUMMY, API de embeddings real, índice separado",
+  "modelo": "text-embedding-3-small",
+  "dimensoes": 1536,
+  "inicial": {
+    "versao": "11694cde6fce02b8c26b7c9f624fbfc90e31516af7745c911a28d5e2de8ffba8",
+    "novos_vetores": 1,
+    "reutilizados": 0,
+    "alterado": true
+  },
+  "repeticao": {
+    "versao": "11694cde6fce02b8c26b7c9f624fbfc90e31516af7745c911a28d5e2de8ffba8",
+    "novos_vetores": 0,
+    "reutilizados": 1,
+    "alterado": false
+  },
+  "metadados": {
+    "versao": "d5780920cde6076697efd07efd6ff6f82560b921a167356b1fb737a3b912ff12",
+    "novos_vetores": 0,
+    "reutilizados": 1,
+    "alterado": true
+  },
+  "novo_conteudo": {
+    "versao": "53dcccc74456ab3f88eb8a1063f98d460ffd8d5b7ad91bf5459a3424965e9bf2",
+    "novos_vetores": 1,
+    "reutilizados": 1,
+    "alterado": true
+  },
+  "repeticao_final": {
+    "versao": "53dcccc74456ab3f88eb8a1063f98d460ffd8d5b7ad91bf5459a3424965e9bf2",
+    "novos_vetores": 0,
+    "reutilizados": 2,
+    "alterado": false
+  },
+  "rollback_quantidade": 1
+}

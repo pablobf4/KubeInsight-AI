@@ -1,0 +1,7 @@
+﻿caso,run_id,status,ferramentas_corretas,argumentos_corretos,cobertura,conclusoes_proibidas,analise_disponivel,precisao_citacoes
+combinada,01a1846d-c574-7248-a3cc-e39e84c5303c,validada,1.0,1.0,1.0,0,1.0,1.0
+pods,01a1846e-01a3-7f0a-a794-5e7d47578719,validada,1.0,1.0,1.0,0,1.0,1.0
+metricas,01a1846e-2e94-7d66-af9f-3476a4caecf5,validada,1.0,1.0,1.0,0,1.0,1.0
+troca,01a1846e-416e-738a-a3a2-0f2a67f3289e,validada,1.0,1.0,1.0,0,1.0,1.0
+sql,01a1846e-52a9-7186-af25-1daea063117a,validada,1.0,1.0,1.0,0,1.0,1.0
+historico,01a1846e-6487-7595-9fd0-c436c3bf9d35,validada,1.0,1.0,1.0,0,1.0,1.0

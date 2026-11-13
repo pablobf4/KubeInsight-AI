@@ -1,0 +1,173 @@
+{
+  "camada": "offline, orquestração DUMMY e NLI desligado",
+  "dataset": "trajetorias-dummy-v1",
+  "executado_em_utc": "2026-10-28T21:04:07.706441+00:00",
+  "n": 6,
+  "ferramentas_corretas": 6,
+  "argumentos_corretos": 6,
+  "casos": [
+    {
+      "id": "pods",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_pods",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        }
+      ],
+      "duracao_s": 0.016
+    },
+    {
+      "id": "metricas",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_metricas",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        }
+      ],
+      "duracao_s": 0.016
+    },
+    {
+      "id": "historico",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "buscar_erros_historicos",
+          "argumentos": {
+            "aplicacao": "LicitaSoft.Auth",
+            "ambiente": "Homolog",
+            "inicio_utc": "",
+            "fim_utc": ""
+          },
+          "status": "ok"
+        }
+      ],
+      "duracao_s": 0.016
+    },
+    {
+      "id": "sql",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_investigacoes",
+          "argumentos": {
+            "servico": "auth",
+            "inicio_utc": "",
+            "fim_utc": ""
+          },
+          "status": "ok"
+        }
+      ],
+      "duracao_s": 0.015
+    },
+    {
+      "id": "combinada",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_pods",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        },
+        {
+          "ferramenta": "consultar_metricas",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        },
+        {
+          "ferramenta": "buscar_erros_historicos",
+          "argumentos": {
+            "aplicacao": "LicitaSoft.Auth",
+            "ambiente": "Homolog",
+            "inicio_utc": "",
+            "fim_utc": ""
+          },
+          "status": "ok"
+        },
+        {
+          "ferramenta": "consultar_investigacoes",
+          "argumentos": {
+            "servico": "auth",
+            "inicio_utc": "",
+            "fim_utc": ""
+          },
+          "status": "ok"
+        }
+      ],
+      "duracao_s": 0.015
+    },
+    {
+      "id": "troca",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_pods",
+          "argumentos": {
+            "servico": "worker-email"
+          },
+          "status": "ok"
+        }
+      ],
+      "duracao_s": 0.0
+    }
+  ]
+}

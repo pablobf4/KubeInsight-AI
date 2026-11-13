@@ -1,0 +1,179 @@
+{
+  "total": 220,
+  "ast_preservada": true,
+  "arquivos": [
+    {
+      "arquivo": "src/kubeinsight/academia/avaliacao.py",
+      "comentarios": 3
+    },
+    {
+      "arquivo": "src/kubeinsight/academia/conceitos.py",
+      "comentarios": 6
+    },
+    {
+      "arquivo": "src/kubeinsight/academia/demo.py",
+      "comentarios": 11
+    },
+    {
+      "arquivo": "src/kubeinsight/academia/execucao.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/apresentacao.py",
+      "comentarios": 11
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/conhecimento.py",
+      "comentarios": 7
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/consulta_geral.py",
+      "comentarios": 3
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/fabrica.py",
+      "comentarios": 3
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+      "comentarios": 5
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/lotes.py",
+      "comentarios": 7
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/planejamento.py",
+      "comentarios": 4
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/protecao.py",
+      "comentarios": 4
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/react.py",
+      "comentarios": 3
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/registros.py",
+      "comentarios": 3
+    },
+    {
+      "arquivo": "src/kubeinsight/aplicacao/resumo_usuario.py",
+      "comentarios": 9
+    },
+    {
+      "arquivo": "src/kubeinsight/dominio/consulta_geral.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/dominio/consultas.py",
+      "comentarios": 7
+    },
+    {
+      "arquivo": "src/kubeinsight/dominio/contratos.py",
+      "comentarios": 10
+    },
+    {
+      "arquivo": "src/kubeinsight/dominio/periodos.py",
+      "comentarios": 1
+    },
+    {
+      "arquivo": "src/kubeinsight/dominio/relevancia.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/dominio/sinais_logs.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/ferramentas/diagnostico.py",
+      "comentarios": 11
+    },
+    {
+      "arquivo": "src/kubeinsight/ferramentas/investigacoes.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/ferramentas/kubernetes.py",
+      "comentarios": 6
+    },
+    {
+      "arquivo": "src/kubeinsight/ferramentas/leitura_logs.py",
+      "comentarios": 3
+    },
+    {
+      "arquivo": "src/kubeinsight/ferramentas/rag.py",
+      "comentarios": 4
+    },
+    {
+      "arquivo": "src/kubeinsight/infraestrutura/budgets.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/infraestrutura/configuracao.py",
+      "comentarios": 4
+    },
+    {
+      "arquivo": "src/kubeinsight/infraestrutura/observabilidade.py",
+      "comentarios": 9
+    },
+    {
+      "arquivo": "src/kubeinsight/persistencia/memoria.py",
+      "comentarios": 8
+    },
+    {
+      "arquivo": "src/kubeinsight/persistencia/migracoes.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/recuperacao/comparacao.py",
+      "comentarios": 4
+    },
+    {
+      "arquivo": "src/kubeinsight/recuperacao/evidencias.py",
+      "comentarios": 7
+    },
+    {
+      "arquivo": "src/kubeinsight/recuperacao/indice.py",
+      "comentarios": 13
+    },
+    {
+      "arquivo": "src/kubeinsight/recuperacao/proveniencia.py",
+      "comentarios": 5
+    },
+    {
+      "arquivo": "src/kubeinsight/ui/avaliacoes.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/ui/cli.py",
+      "comentarios": 1
+    },
+    {
+      "arquivo": "src/kubeinsight/ui/consulta_geral.py",
+      "comentarios": 1
+    },
+    {
+      "arquivo": "src/kubeinsight/ui/funcionalidades.py",
+      "comentarios": 6
+    },
+    {
+      "arquivo": "src/kubeinsight/ui/respostas.py",
+      "comentarios": 2
+    },
+    {
+      "arquivo": "src/kubeinsight/ui/sessao.py",
+      "comentarios": 4
+    },
+    {
+      "arquivo": "src/kubeinsight/ui/web.py",
+      "comentarios": 3
+    },
+    {
+      "arquivo": "src/kubeinsight/validacao/analise.py",
+      "comentarios": 16
+    }
+  ],
+  "comentarios_scripts": 14
+}

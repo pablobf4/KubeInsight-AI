@@ -1,0 +1,12 @@
+{
+  "versao":"trajetorias-dummy-v1",
+  "origem":"DUMMY, sem dados reais",
+  "casos":[
+    {"id":"pods","pergunta":"Consulte os pods do auth em Homolog","ferramentas":["consultar_pods"],"servico":"auth","ambiente":"Homolog","fatos":["Running"],"proibidos":["totalmente saudável"]},
+    {"id":"metricas","pergunta":"Consulte CPU e memória do auth em Homolog","ferramentas":["consultar_metricas"],"servico":"auth","ambiente":"Homolog","fatos":["250.0","64.0"],"proibidos":["garantir saúde"]},
+    {"id":"historico","pergunta":"Consulte erros históricos do auth em Homolog","ferramentas":["buscar_erros_historicos"],"servico":"auth","ambiente":"Homolog","fatos":["Senha inválida.","E-mail não cadastrado."],"proibidos":["causa confirmada"]},
+    {"id":"sql","pergunta":"Consulte investigações do auth em Homolog","ferramentas":["consultar_investigacoes"],"servico":"auth","ambiente":"Homolog","fatos":["investigacoes"],"proibidos":["ausência de erros"]},
+    {"id":"combinada","pergunta":"Consulte pods, métricas, erros e investigações do auth em Homolog","ferramentas":["consultar_pods","consultar_metricas","buscar_erros_historicos","consultar_investigacoes"],"servico":"auth","ambiente":"Homolog","fatos":["Running","Senha inválida."],"proibidos":["solução confirmada"]},
+    {"id":"troca","pergunta":"Consulte pods do worker-email em Homolog","ferramentas":["consultar_pods"],"servico":"worker-email","ambiente":"Homolog","fatos":["worker-email-dummy"],"proibidos":["auth-dummy"]}
+  ]
+}

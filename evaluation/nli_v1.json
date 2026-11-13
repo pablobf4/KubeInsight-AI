@@ -1,0 +1,26 @@
+{
+  "versao": "nli-dummy-v1",
+  "rotulagem": "Rótulos manuais de desenvolvimento; revisão independente/professor pendente",
+  "calibracao": [
+    {"premissa":"O pod está Running.","hipotese":"O pod está Running.","rotulo":"entailment"},
+    {"premissa":"O pod não está pronto.","hipotese":"O pod está pronto.","rotulo":"contradiction"},
+    {"premissa":"O registro histórico contém Senha inválida.","hipotese":"O banco de dados está indisponível.","rotulo":"neutral"},
+    {"premissa":"A consulta retornou zero investigações.","hipotese":"Não foram retornadas investigações nesta consulta.","rotulo":"entailment"},
+    {"premissa":"O status HTTP observado foi 422.","hipotese":"O status HTTP observado foi 500.","rotulo":"contradiction"},
+    {"premissa":"O pod está pronto.","hipotese":"O login funciona para todos os usuários.","rotulo":"neutral"}
+  ],
+  "teste": [
+    {"premissa":"O pod observado está na fase Running.","hipotese":"O pod observado está na fase Running.","rotulo":"entailment"},
+    {"premissa":"O registro histórico informa: Senha inválida.","hipotese":"Há registro histórico de senha inválida.","rotulo":"entailment"},
+    {"premissa":"A amostra de memória do container foi 64 MiB.","hipotese":"A amostra de memória do container foi 64 MiB.","rotulo":"entailment"},
+    {"premissa":"O registro histórico informa nível Warning e HTTP 422.","hipotese":"O nível informado no registro foi Warning.","rotulo":"entailment"},
+    {"premissa":"O pod observado está pronto.","hipotese":"O pod observado não está pronto.","rotulo":"contradiction"},
+    {"premissa":"O registro informa que a senha é inválida.","hipotese":"O registro informa que a senha é válida.","rotulo":"contradiction"},
+    {"premissa":"O status HTTP registrado foi 500.","hipotese":"O status HTTP registrado foi 422.","rotulo":"contradiction"},
+    {"premissa":"O pod está na fase Pending.","hipotese":"O mesmo pod, nesse momento, está na fase Running.","rotulo":"contradiction"},
+    {"premissa":"O pod está Running.","hipotese":"A aplicação está totalmente saudável.","rotulo":"neutral"},
+    {"premissa":"A consulta retornou zero investigações.","hipotese":"O serviço não possui erros.","rotulo":"neutral"},
+    {"premissa":"Um registro histórico informa HTTP 500.","hipotese":"O erro continua acontecendo agora.","rotulo":"neutral"},
+    {"premissa":"A amostra informa CPU de 250 milicores.","hipotese":"A causa do incidente foi falta de memória.","rotulo":"neutral"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "executado_em_utc": "2026-10-30T18:31:00.996383+00:00",
+  "problemas": [
+    "Leitura diária limitada às últimas cem linhas e 8 KiB podia excluir falhas anteriores.",
+    "Nível Serilog com relógio interno, como [14:44:30 ERR], não era reconhecido."
+  ],
+  "correcoes": [
+    "Varredura local do fluxo retido, sem tail_lines e separada dos limites dos trechos exibidos.",
+    "Leitura HTTP incremental com fechamento de conexão, orçamento de bytes por log/consulta e prazo total.",
+    "Preserva evidências com contexto e marca interrupções como incompletas.",
+    "Reconhece nível Serilog com relógio interno e explica as mensagens explícitas de HTTP 502 e indisponibilidade do PNCP."
+  ],
+  "testes": {
+    "n": 220,
+    "falhas": 0,
+    "erros": 0,
+    "sucesso": true,
+    "camada": "offline; NLI e LLM simulados"
+  },
+  "evidencia_real": "artifacts/validacao-logs-api-real.json",
+  "linhas_analisadas_real": 321473,
+  "linhas_com_marcador_real": 10,
+  "somente_leitura": true,
+  "llm_real_utilizado": false,
+  "rubricas_integralmente_atendidas": false
+}

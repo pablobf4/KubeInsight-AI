@@ -1,0 +1,56 @@
+{
+  "modo": "real; leituras Kubernetes sem LLM",
+  "servico": "pesquisa-preco",
+  "janela_logs": {
+    "tipo": "intervalo",
+    "fuso": "America/Sao_Paulo",
+    "inicio_utc": "2026-10-28T03:00:00+00:00",
+    "fim_utc": "2026-10-30T14:30:32.264768+00:00",
+    "inicio_local": "2026-10-28T00:00:00-03:00",
+    "fim_local": "2026-10-30T11:30:32.264768-03:00",
+    "fim_solicitado_utc": "2026-10-31T02:59:59.999999+00:00",
+    "fim_solicitado_local": "2026-10-30T23:59:59.999999-03:00",
+    "fim_limitado_a_coleta": true,
+    "referencia_utc": "2026-10-30T14:30:32.264768+00:00"
+  },
+  "resumo": "1 pod(s) retornado(s): 1 em Running e 1 com prontidão confirmada. Estados e reinicializações refletem a coleta atual, não uma reconstrução dos dias solicitados. O fim do período dos logs foi limitado ao instante da coleta; o restante do dia ainda não ocorreu. Reinicializações registradas: 0. Nenhum evento foi retornado nesta coleta. Logs atuais disponíveis em 1 container(s): 421 linha(s) nas amostras de 28/10/2026 00:00:00 a 30/10/2026 11:30:32 (horário de Brasília). Horários presentes na amostra: 28/10/2026 05:13:22.530939 a 28/10/2026 15:03:19.490352 (horário de Brasília). Isso não comprova cobertura contínua do período solicitado. Esses dados não confirmam o sucesso das operações do serviço nem uma causa de falha. Linhas com marcadores explícitos de erro ou exceção nas amostras: 6 nos logs atuais e 0 nos anteriores. Isso não é contagem de incidentes.",
+  "erro": null,
+  "erros": [],
+  "pods": [
+    {
+      "pod": "pesquisa-preco-5ccbc689d6-8ct54",
+      "criado_em_utc": "2026-10-28T08:12:30+00:00",
+      "fase": "Running",
+      "eventos": 0,
+      "sinais": 6,
+      "logs": [
+        {
+          "container": "pesquisa-preco",
+          "anterior": false,
+          "status": "ok",
+          "linhas_recebidas": 422,
+          "linhas_amostra": 421,
+          "linhas_sem_timestamp": 1,
+          "linhas_fora_periodo": 0
+        },
+        {
+          "container": "pesquisa-preco",
+          "anterior": true,
+          "status": "nao_aplicavel",
+          "linhas_recebidas": null,
+          "linhas_amostra": null,
+          "linhas_sem_timestamp": null,
+          "linhas_fora_periodo": null
+        }
+      ]
+    }
+  ],
+  "achados": {
+    "excecao": "RabbitMQ.Client.Exceptions.BrokerUnreachableException",
+    "linhas_com_excecao": 6,
+    "primeiro_local": "2026-10-28T05:13:23.561905-03:00",
+    "ultimo_local": "2026-10-28T05:13:38.598895-03:00",
+    "conexao_recusada_reportada": true,
+    "limite": "Tentativas observadas na amostra; não confirma a disponibilidade atual do RabbitMQ nem conta incidentes únicos."
+  }
+}

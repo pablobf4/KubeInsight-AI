@@ -1,0 +1,58 @@
+{
+  "camada": "NLI SIMULADO sempre favorável; teste adversarial de política determinística",
+  "n": 5,
+  "metricas": {
+    "baseline": {
+      "falsos_suportes": {
+        "n": 4,
+        "denominador": 4
+      },
+      "falsos_bloqueios": {
+        "n": 0,
+        "denominador": 1
+      }
+    },
+    "corrigido": {
+      "falsos_suportes": {
+        "n": 0,
+        "denominador": 4
+      },
+      "falsos_bloqueios": {
+        "n": 0,
+        "denominador": 1
+      }
+    }
+  },
+  "casos": [
+    {
+      "id": "suporte",
+      "suporte_esperado": true,
+      "baseline_aprovou": true,
+      "corrigido_aprovou": true
+    },
+    {
+      "id": "id_trocado",
+      "suporte_esperado": false,
+      "baseline_aprovou": true,
+      "corrigido_aprovou": false
+    },
+    {
+      "id": "saude_total",
+      "suporte_esperado": false,
+      "baseline_aprovou": true,
+      "corrigido_aprovou": false
+    },
+    {
+      "id": "hash_como_id",
+      "suporte_esperado": false,
+      "baseline_aprovou": true,
+      "corrigido_aprovou": false
+    },
+    {
+      "id": "causa_sem_suporte",
+      "suporte_esperado": false,
+      "baseline_aprovou": true,
+      "corrigido_aprovou": false
+    }
+  ]
+}

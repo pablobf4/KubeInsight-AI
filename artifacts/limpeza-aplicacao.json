@@ -1,0 +1,197 @@
+{
+  "executado_em_utc": "2026-10-30T11:06:57.473219+00:00",
+  "aliases_removidos": 23,
+  "arquivos_removidos": 37,
+  "bytes_removidos": 4742762,
+  "preservados": "runtime, configuracao local, dados, indices, historico, testes/datasets e evidencias exigidos pelo enunciado",
+  "arquivos": [
+    {
+      "arquivo": "artifacts/expansao-historica.json",
+      "bytes": 613,
+      "sha256": "1c5a87a18627d9ddeb6190b52dc32c7cb6c2ffdf7f42721a3febf0bc914496f3"
+    },
+    {
+      "arquivo": "artifacts/integracao-aplicacao-testes.log",
+      "bytes": 44274,
+      "sha256": "754983653bfaa18632fc083b4a7ce23e0bf5faf41440e86b4152247ea2ad1ec5"
+    },
+    {
+      "arquivo": "artifacts/interface.json",
+      "bytes": 1561,
+      "sha256": "7437d27cd5f316f715afe7e55f46b2b279e70e0ef65ff8f84ac22ceeef230f6b"
+    },
+    {
+      "arquivo": "artifacts/modularizacao-testes.log",
+      "bytes": 37930,
+      "sha256": "b75d7eb8d647e309d39f84c59b934e4982cd480e34b7ea23bd093e183e94c2a4"
+    },
+    {
+      "arquivo": "artifacts/modularizacao-ui-diagnostico.log",
+      "bytes": 2556,
+      "sha256": "d0dc897aff8ae42a9ddaf914e6665ff62320f3d5c8b7cb9bef6b6607b424662f"
+    },
+    {
+      "arquivo": "artifacts/modularizacao.json",
+      "bytes": 603,
+      "sha256": "bddf743f5777758d0e38a2662b64727fc139de52baa774221caba37c00aec639"
+    },
+    {
+      "arquivo": "artifacts/notebook-demo/indice/atual.json",
+      "bytes": 77,
+      "sha256": "f09c24aaac69fd5a3c11f7c0cae9041e44cdb044af966747df0e5bce7263ce1d"
+    },
+    {
+      "arquivo": "artifacts/notebook-demo/indice/geracoes/04584fdd8ea65d924453186dcff47141a4b34a7b237792f807e53ec2b31cf8f5/documentos.json",
+      "bytes": 147,
+      "sha256": "aaebe707cca134f674c2d4676d87a9b7eea2621ef119535f041b587a9d2dc3ec"
+    },
+    {
+      "arquivo": "artifacts/notebook-demo/indice/geracoes/04584fdd8ea65d924453186dcff47141a4b34a7b237792f807e53ec2b31cf8f5/index.faiss",
+      "bytes": 173,
+      "sha256": "cae61a7d21c44d32a98e0610fa311b488784352f682ad6e14930f34870fbe406"
+    },
+    {
+      "arquivo": "artifacts/notebook-demo/indice/geracoes/04584fdd8ea65d924453186dcff47141a4b34a7b237792f807e53ec2b31cf8f5/manifesto.json",
+      "bytes": 398,
+      "sha256": "8e72bcfce064079fe1a2b13c1188696d2a6697fa64585458366853edb7549435"
+    },
+    {
+      "arquivo": "artifacts/notebook-demo/investigacoes.db",
+      "bytes": 12288,
+      "sha256": "62121b3d0447c7ea4f4a17d4d9fd0a9d0784cf8779e49e445ce42b0dd97872b3"
+    },
+    {
+      "arquivo": "artifacts/notebook-demo/sessoes.db",
+      "bytes": 24576,
+      "sha256": "263c9267762a093c879ac05d9efe2bc13682e9997829890e1508269b5aa15b1a"
+    },
+    {
+      "arquivo": "artifacts/notebooks-migrados.json",
+      "bytes": 1387,
+      "sha256": "388c9f63a385f16718beefe15a1dde38adcb7fc34fc69f4b154add1ed9cc3dd0"
+    },
+    {
+      "arquivo": "artifacts/notebooks.json",
+      "bytes": 1446,
+      "sha256": "a3baacd850aa06cb5f62c37c5be44ef23a7dc795b2f161b1df5b43112e08e5b4"
+    },
+    {
+      "arquivo": "artifacts/servicos-reais.json",
+      "bytes": 491,
+      "sha256": "48602833decf973f68503b1f6dabf76bd06adff999c39a7f175e23428a174b6e"
+    },
+    {
+      "arquivo": "artifacts/verificacao-final.json",
+      "bytes": 343,
+      "sha256": "334836e1ec9f60e1346ae96b2d7668f6afeef87153e8fd5c82d791413369a4d8"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/01_chain_inicial.ipynb",
+      "bytes": 12034,
+      "sha256": "6899c49e06c38b225ba393086d8d6a9580561df7275d928995eabb60084ca120"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/02_ferramentas_kubernetes.ipynb",
+      "bytes": 12100,
+      "sha256": "95dec54e17b8f728e5ffe373c9794aae6e18e5cc6c731d787a746d75f9d1c2ba"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/03_memoria_e_investigacoes.ipynb",
+      "bytes": 15469,
+      "sha256": "fde56caff3bee953eea15a81fd93f0a5aa76663142a086bbfe902215ca899311"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/04_rag_e_faiss.ipynb",
+      "bytes": 9075,
+      "sha256": "d997b4374003cb5ed2ff673c4ea8d1b0ffac573426fe6fcbb8ac96293ced8f5c"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/04b_recuperacao_faiss.ipynb",
+      "bytes": 11367,
+      "sha256": "c344e277f99f44201287015b5fb25f2563329a46149f75311ba09cacd0fb25e6"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/05_agente_integrador.ipynb",
+      "bytes": 14224,
+      "sha256": "f32d1b62ab92a215368007dceb4ac2c83d97c0e82e09c467a36430685d476852"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/05_agente_integrador_avaliacao.ipynb",
+      "bytes": 11353,
+      "sha256": "b80c215d9dcf64d09e1540e8e046c8be8346d096c3c3aeeb8f733ce328ff9181"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/material-arquivado.zip",
+      "bytes": 4244081,
+      "sha256": "ee0416ae13ee5d8dab637c88abbd55567a5f57967fe98aef089858a3537297b8"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/plano.json",
+      "bytes": 31519,
+      "sha256": "c8e66718492a7fef160d1c6b0463ea0dc37ef27200248635338269de4b0d4a53"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/restauracao-academica.json",
+      "bytes": 3379,
+      "sha256": "6945066befa628bc12070c3465c73ca03be33bd924d98fa2b38a6542dfb964d6"
+    },
+    {
+      "arquivo": "backups/limpeza-20261028-200324/resultado.json",
+      "bytes": 1390,
+      "sha256": "1bd810f03b6473398a975e9a8556f23565c077d33c0d3f26d9c1b48d0d0a92b1"
+    },
+    {
+      "arquivo": "backups/modularizacao-20261030-072740.zip",
+      "bytes": 157107,
+      "sha256": "d83b73a8e478554392a276feb1540b8c506328e928073b888e5e50ab2cc284cb"
+    },
+    {
+      "arquivo": "backups/notebooks-migrados-20261030-074700.zip",
+      "bytes": 43460,
+      "sha256": "b5cbece0376c3d663db5565dfd5767ce4d6b2bde7824963c931860e19406a802"
+    },
+    {
+      "arquivo": "docs/auditoria.md",
+      "bytes": 1934,
+      "sha256": "fbf7a98c5b4436272cb75202353d19e30e9f02792e1aa43a6c3796236eab583d"
+    },
+    {
+      "arquivo": "scripts/avaliar_trajetorias.py",
+      "bytes": 1354,
+      "sha256": "faed69ba240806dbcc4ea71c8796a61053b8f770dc5bca2c35291de2c9c065d0"
+    },
+    {
+      "arquivo": "scripts/comparar_recuperacao.py",
+      "bytes": 2299,
+      "sha256": "72e0a92c100f44d8d38ccfdef2942b7a5e194765a361bd815f66100a8b40db0a"
+    },
+    {
+      "arquivo": "scripts/consolidar_evidencias.py",
+      "bytes": 4745,
+      "sha256": "68f2ed60c154651da3e40f0dda2d315ac458305fc94653979aa430c2288326c0"
+    },
+    {
+      "arquivo": "scripts/preparar_relatorio.py",
+      "bytes": 32182,
+      "sha256": "6edc79493299fa4161bfa1f7774b061d190ccb2ee6bd7dab3185b1858fb1a8ae"
+    },
+    {
+      "arquivo": "scripts/validar_atualizacao_real.py",
+      "bytes": 1973,
+      "sha256": "1e77cdc0fad6133e9fc690b7449a82ee6ece7b7e19439c3a9ef2100ef02025ee"
+    },
+    {
+      "arquivo": "scripts/validar_kubernetes.py",
+      "bytes": 1068,
+      "sha256": "bd8158c3202af0f541d8fd87ac154bc6071ca39a5ec48f1bffe3b9cce41e6f25"
+    },
+    {
+      "arquivo": "artifacts/integracao-aplicacao.json",
+      "bytes": 1786,
+      "sha256": "a0208c2f8e1f33e06a71d003d357590162787d65b63e00045f5a8467bd9f15d9"
+    }
+  ],
+  "total_arquivos_obsoletos_removidos": 60,
+  "teste_retirado": "Somente o teste de identidade dos aliases removidos; testes funcionais preservados.",
+  "caches_pyc_removidos": 80
+}

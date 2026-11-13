@@ -1,0 +1,5 @@
+{
+  "origem": "Saída anterior arquivada; não reexecutada",
+  "celula": 9,
+  "comparacao": "\nConsulta: original\nConteúdo esperado no top 3: False\n1 | 50e74708256f | LicitaSoft.Exceptions.ApplicationExceptions.ValidationException | distância: 0.8148\n2 | f6f3196df36b | System.ArgumentException | distância: 0.8532\n3 | 8dc9123e51a9 | LicitaSoft.Exceptions.ApplicationExceptions.ValidationException | distância: 0.8924\n\nConsulta: reescrita\nConteúdo esperado no top 3: False\n1 | f6f3196df36b | System.ArgumentException | distância: 0.5558\n2 | 0688c770c62a | LicitaSoft.Exceptions.ApplicationExceptions.ValidationException | distância: 0.6736\n3 | fa7e4013c6db | LicitaSoft.Exceptions.ApplicationExceptions.ValidationException | distância: 0.7812\n"
+}

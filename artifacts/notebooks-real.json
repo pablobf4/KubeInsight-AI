@@ -1,0 +1,49 @@
+{
+  "executado_em_utc": "2026-10-28T21:39:16.693657+00:00",
+  "python": "C:\\Pos\\MeusProjetosePos\\Pos\\KubeInsight-AI\\.venv\\Scripts\\python.exe",
+  "modo": "real",
+  "notebooks": [
+    {
+      "notebook": "01_chain_inicial.ipynb",
+      "status": "executado",
+      "celulas": 4,
+      "executado_em_utc": "2026-10-28T21:32:04.128842+00:00"
+    },
+    {
+      "notebook": "02_ferramentas_kubernetes.ipynb",
+      "status": "executado",
+      "celulas": 3,
+      "executado_em_utc": "2026-10-28T21:32:04.128842+00:00"
+    },
+    {
+      "notebook": "03_memoria_e_investigacoes.ipynb",
+      "status": "executado",
+      "celulas": 4,
+      "executado_em_utc": "2026-10-28T21:32:04.128842+00:00"
+    },
+    {
+      "notebook": "04_rag_e_faiss.ipynb",
+      "status": "executado",
+      "celulas": 3,
+      "executado_em_utc": "2026-10-28T21:32:04.128842+00:00"
+    },
+    {
+      "notebook": "04b_recuperacao_faiss.ipynb",
+      "status": "executado",
+      "celulas": 3,
+      "executado_em_utc": "2026-10-28T21:32:04.128842+00:00"
+    },
+    {
+      "notebook": "05_agente_integrador.ipynb",
+      "status": "executado",
+      "celulas": 4,
+      "executado_em_utc": "2026-10-28T21:32:04.128842+00:00"
+    },
+    {
+      "notebook": "05_agente_integrador_avaliacao.ipynb",
+      "status": "executado",
+      "celulas": 3,
+      "executado_em_utc": "2026-10-28T21:39:16.693657+00:00"
+    }
+  ]
+}

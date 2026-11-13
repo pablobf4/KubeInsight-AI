@@ -1,0 +1,22 @@
+{
+  "executado_em_utc": "2026-10-30T18:46:12.729375+00:00",
+  "pergunta": "Existe algum erro em algum pod hoje?",
+  "implementacao": [
+    "Reconhecimento explícito de escopo geral, separado da consulta individual.",
+    "Leitura dos serviços cadastrados pela ferramenta de diagnóstico já existente, com argumentos protegidos e mesmo recorte temporal.",
+    "Panorama por serviço e pod, distinguindo sinais de erro, estado, falta de registros, coletas incompletas e serviços não verificados.",
+    "Falhas independentes; limites de quantidade de serviços e orçamento entre consultas com identificação explícita dos restantes.",
+    "Resumo determinístico sem LLM/NLI; auditoria de metadados e memória resumida sem logs completos.",
+    "Interface Streamlit, CLI e download compartilham o resultado."
+  ],
+  "testes": {
+    "n": 237,
+    "falhas": 0,
+    "erros": 0,
+    "sucesso": true,
+    "camada": "offline; NLI e LLM simulados"
+  },
+  "novas_consultas_externas": false,
+  "escopo": "Somente serviços cadastrados na conexão/contexto/namespace configurados.",
+  "rubricas_integralmente_atendidas": false
+}

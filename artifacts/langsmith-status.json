@@ -1,0 +1,560 @@
+{
+  "status": "executado",
+  "dataset": "kubeinsight-dummy-621d9fc65e9d",
+  "experimento": "kubeinsight-llm-real-d4bb3d6e",
+  "projeto_id": "686aa818-aa72-40ce-af2d-a5b5bdfbddfe",
+  "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/686aa818-aa72-40ce-af2d-a5b5bdfbddfe",
+  "modo": "LLM real, ferramentas DUMMY, NLI real",
+  "dataset_sha256": "621d9fc65e9d406a67440840f008ab7022df2f181b4436c475d4accecbe586b1",
+  "n": 6,
+  "resultados": [
+    {
+      "run_id": "01a1846d-c574-7248-a3cc-e39e84c5303c",
+      "caso": "combinada",
+      "erro": null,
+      "status": "validada",
+      "aprovadas": 14,
+      "bloqueadas": 0,
+      "escopos_validados": [
+        "atual",
+        "historico",
+        "investigacao"
+      ],
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "acaaa3a7-b057-4a65-8430-bbd655340477",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "acaaa3a7-b057-4a65-8430-bbd655340477",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "acaaa3a7-b057-4a65-8430-bbd655340477",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "acaaa3a7-b057-4a65-8430-bbd655340477",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "analise_disponivel",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "acaaa3a7-b057-4a65-8430-bbd655340477",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "precisao_citacoes",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "acaaa3a7-b057-4a65-8430-bbd655340477",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a1846e-01a3-7f0a-a794-5e7d47578719",
+      "caso": "pods",
+      "erro": null,
+      "status": "validada",
+      "aprovadas": 4,
+      "bloqueadas": 0,
+      "escopos_validados": [
+        "atual"
+      ],
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "cfec0ead-c5e2-46a2-a6b0-d027c3359ee1",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "cfec0ead-c5e2-46a2-a6b0-d027c3359ee1",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "cfec0ead-c5e2-46a2-a6b0-d027c3359ee1",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "cfec0ead-c5e2-46a2-a6b0-d027c3359ee1",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "analise_disponivel",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "cfec0ead-c5e2-46a2-a6b0-d027c3359ee1",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "precisao_citacoes",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "cfec0ead-c5e2-46a2-a6b0-d027c3359ee1",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a1846e-2e94-7d66-af9f-3476a4caecf5",
+      "caso": "metricas",
+      "erro": null,
+      "status": "validada",
+      "aprovadas": 2,
+      "bloqueadas": 0,
+      "escopos_validados": [
+        "atual"
+      ],
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "bc68a51c-c68c-4882-9052-651aeeda4e8f",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "bc68a51c-c68c-4882-9052-651aeeda4e8f",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "bc68a51c-c68c-4882-9052-651aeeda4e8f",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "bc68a51c-c68c-4882-9052-651aeeda4e8f",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "analise_disponivel",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "bc68a51c-c68c-4882-9052-651aeeda4e8f",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "precisao_citacoes",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "bc68a51c-c68c-4882-9052-651aeeda4e8f",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a1846e-416e-738a-a3a2-0f2a67f3289e",
+      "caso": "troca",
+      "erro": null,
+      "status": "validada",
+      "aprovadas": 2,
+      "bloqueadas": 0,
+      "escopos_validados": [
+        "atual"
+      ],
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "59395d34-e250-4d19-b856-230e16365147",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "59395d34-e250-4d19-b856-230e16365147",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "59395d34-e250-4d19-b856-230e16365147",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "59395d34-e250-4d19-b856-230e16365147",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "analise_disponivel",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "59395d34-e250-4d19-b856-230e16365147",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "precisao_citacoes",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "59395d34-e250-4d19-b856-230e16365147",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a1846e-52a9-7186-af25-1daea063117a",
+      "caso": "sql",
+      "erro": null,
+      "status": "validada",
+      "aprovadas": 1,
+      "bloqueadas": 0,
+      "escopos_validados": [
+        "investigacao"
+      ],
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "25fdbd06-74be-40d3-ab70-906781504237",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "25fdbd06-74be-40d3-ab70-906781504237",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "25fdbd06-74be-40d3-ab70-906781504237",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "25fdbd06-74be-40d3-ab70-906781504237",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "analise_disponivel",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "25fdbd06-74be-40d3-ab70-906781504237",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "precisao_citacoes",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "25fdbd06-74be-40d3-ab70-906781504237",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    },
+    {
+      "run_id": "01a1846e-6487-7595-9fd0-c436c3bf9d35",
+      "caso": "historico",
+      "erro": null,
+      "status": "validada",
+      "aprovadas": 8,
+      "bloqueadas": 0,
+      "escopos_validados": [
+        "historico"
+      ],
+      "metricas": [
+        {
+          "key": "ferramentas_corretas",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "123f71ea-50ad-4049-a5be-44f30c29c0e4",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "argumentos_corretos",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "123f71ea-50ad-4049-a5be-44f30c29c0e4",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "cobertura",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "123f71ea-50ad-4049-a5be-44f30c29c0e4",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "conclusoes_proibidas",
+          "score": 0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "123f71ea-50ad-4049-a5be-44f30c29c0e4",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "analise_disponivel",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "123f71ea-50ad-4049-a5be-44f30c29c0e4",
+          "target_run_id": null,
+          "extra": null
+        },
+        {
+          "key": "precisao_citacoes",
+          "score": 1.0,
+          "value": null,
+          "metadata": null,
+          "comment": null,
+          "correction": null,
+          "evaluator_info": {},
+          "feedback_config": null,
+          "source_run_id": "123f71ea-50ad-4049-a5be-44f30c29c0e4",
+          "target_run_id": null,
+          "extra": null
+        }
+      ]
+    }
+  ]
+}

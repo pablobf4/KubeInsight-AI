@@ -1,0 +1,535 @@
+{
+  "fonte": "docs/enunciado.txt — enunciado integral fornecido pelo usuário",
+  "validacao_professor": "pendente",
+  "contagens": {
+    "atendido": 23,
+    "parcial": 6
+  },
+  "criterios": [
+    {
+      "id": "R1.1",
+      "criterio": "Anatomia, arquitetura cognitiva, tipo e maturidade",
+      "status": "atendido",
+      "arquivo": "docs/decisoes.md",
+      "local": "Anatomia, planejamento e maturidade",
+      "evidencia": "Análise aplicada + fluxo executado demo",
+      "justificativa": "Autonomia restrita; sem prontidão de produção.",
+      "area": "Conversar",
+      "como_testar": "Faça uma consulta combinada e leia a decomposição observável na auditoria; consulte a fundamentação neste documento.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno estruturou a anatomia e a arquitetura cognitiva do agente, classificando seu tipo e nível de maturidade agêntica?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "documental"
+    },
+    {
+      "id": "R1.2",
+      "criterio": "Planejamento e memória aumentada",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/planejamento.py",
+      "local": "criar_pipeline",
+      "evidencia": "testes de intenções/sessão",
+      "justificativa": "Decomposição hierárquica implementada; não é HTN.",
+      "area": "Conversar",
+      "como_testar": "Consulte um serviço e continue com pronome; o plano tipado usa o contexto da sessão.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno projetou uma arquitetura de planejamento e memória aumentada para o agente?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "documental"
+    },
+    {
+      "id": "R1.3",
+      "criterio": "PromptTemplate e ChatPromptTemplate",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/planejamento.py",
+      "local": "preparar_requisicao; aplicacao/integrador.py",
+      "evidencia": "artifacts/notebooks.json",
+      "justificativa": "Os dois formatos executados; modelo dummy.",
+      "area": "Conversar",
+      "como_testar": "Execute uma pergunta; PromptTemplate serializa a requisição e ChatPromptTemplate instrui o agente. O caderno também usa PTCF.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno construiu templates de prompt reutilizáveis com PromptTemplate ou ChatPromptTemplate?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R1.4",
+      "criterio": "Parser estruturado JSON e erro",
+      "status": "parcial",
+      "arquivo": "src/kubeinsight/ui/funcionalidades.py",
+      "local": "renderizar_lotes: validar JSON do plano",
+      "evidencia": "parser inválido tratado no kernel limpo",
+      "justificativa": "JsonOutputParser processa o JSON produzido por regras. A análise final usa saída estruturada do LLM, mas falta demonstrar a chain inicial prompt → modelo → parser JSON.",
+      "area": "Várias consultas",
+      "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Abra Planejar e validar uma consulta. Gere um plano, valide o JSON e substitua por texto inválido para observar o erro tratado.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno implementou um output parser para gerar saída estruturada em JSON a partir da chain?",
+      "auditoria": {
+        "motivo": "JsonOutputParser processa o JSON produzido por regras. A análise final usa saída estruturada do LLM, mas falta demonstrar a chain inicial prompt → modelo → parser JSON.",
+        "proximo": "Adicionar uma chain inicial executável que interprete a resposta do modelo com parser e trate saída inválida."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R1.5",
+      "criterio": "invoke, batch, stream e @chain",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/lotes.py",
+      "local": "executar_lote, acompanhar_lote; planejamento.preparar_imperativamente",
+      "evidencia": "artifacts/notebooks.json",
+      "justificativa": "Métodos executados com modelo dummy.",
+      "area": "Várias consultas",
+      "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Execute duas perguntas com batch e depois com stream; compare os planos LCEL/imperativo implementado com @chain.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno aplicou a interface Runnable (invoke, batch, stream) e implementou composição imperativa com o decorador @chain?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R1.6",
+      "criterio": "LCEL e composição imperativa",
+      "status": "parcial",
+      "arquivo": "src/kubeinsight/aplicacao/planejamento.py",
+      "local": "criar_pipeline e preparar_imperativamente",
+      "evidencia": "equivalência por assert no kernel limpo",
+      "justificativa": "LCEL e @chain comparam uma preparação determinística, sem executar os mesmos componentes prompt, modelo e parser nos dois estilos.",
+      "area": "Várias consultas",
+      "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Use Comparar LCEL e composição imperativa e confira os dois contratos e a equivalência.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno implementou a composição declarativa da chain com LCEL e justificou a escolha entre composição imperativa e declarativa?",
+      "auditoria": {
+        "motivo": "LCEL e @chain comparam uma preparação determinística, sem executar os mesmos componentes prompt, modelo e parser nos dois estilos.",
+        "proximo": "Comparar a mesma chain com LLM em LCEL e @chain e manter a justificativa técnica da escolha."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R2.1",
+      "criterio": "Comparação de orquestradores",
+      "status": "atendido",
+      "arquivo": "docs/decisoes.md",
+      "local": "Orquestradores e compatibilidade",
+      "evidencia": "Comparação com fontes oficiais",
+      "justificativa": "Análise documental; não benchmark.",
+      "area": "Opções avançadas > Avaliações e rubricas",
+      "como_testar": "Leia a comparação documentada de alternativas; a análise não é benchmark de desempenho.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno comparou orquestradores de agentes autônomos e justificou a escolha do LangChain para o problema?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "documental"
+    },
+    {
+      "id": "R2.2",
+      "criterio": "Ferramentas/memória e ReAct initialize_agent",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/react.py",
+      "local": "criar_executor_react",
+      "evidencia": "artifacts/notebooks-real.json; notebook 02: ReAct, ferramenta Kubernetes e memória",
+      "justificativa": "initialize_agent/ZERO_SHOT_REACT_DESCRIPTION executados com OpenAI e API reais.",
+      "area": "Conversar",
+      "como_testar": "Em Opções avançadas, selecione a Estratégia de execução. Selecione Executor ReAct e consulte pods, métricas, erros e investigações. Confira as ações na auditoria.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno construiu um agente com ferramentas e memória e implementou o padrão ReAct com initialize_agent?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R2.3",
+      "criterio": "Sequencial, paralelo e RouterChain",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/lotes.py",
+      "local": "resumir_lote; academia/conceitos.RoteadorConsulta",
+      "evidencia": "artifacts/notebooks.json",
+      "justificativa": "RouterChain é classe concreta por regras.",
+      "area": "Várias consultas",
+      "como_testar": "Execute um lote e confira os ramos paralelos do resumo; a auditoria do chat mostra a rota aplicada ao conjunto de ferramentas.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno construiu chains sequenciais ou paralelas e implementou roteamento dinâmico com RouterChain?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R2.4",
+      "criterio": "API externa real por function calling",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/fabrica.py",
+      "local": "criar_conversa",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Conversar",
+      "como_testar": "Em modo real e Function calling, consulte pods do serviço configurado e confira a trajetória. Requer APIs locais configuradas.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno integrou pelo menos uma API externa como ferramenta do agente via function calling?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R2.5",
+      "criterio": "PTCF, few-shot e decomposição observável",
+      "status": "parcial",
+      "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+      "local": "Conversa._executar: ChatPromptTemplate, PTCF e exemplo",
+      "evidencia": "Templates e trajetória executados",
+      "justificativa": "PTCF e orientação por exemplo estão presentes, mas não há conjunto few-shot completo e avaliado para ambiguidades. Ações e parâmetros não substituem toda a evidência pedida.",
+      "area": "Conversar",
+      "como_testar": "Consulte múltiplas categorias e observe as ações, argumentos e fontes. A implementação contém persona, tarefa, contexto, formato e exemplo.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno estruturou o prompt do agente com o framework PTCF e aplicou few-shot learning e chain-of-thought?",
+      "auditoria": {
+        "motivo": "PTCF e orientação por exemplo estão presentes, mas não há conjunto few-shot completo e avaliado para ambiguidades. Ações e parâmetros não substituem toda a evidência pedida.",
+        "proximo": "Incluir exemplos entrada/ação/resultado e demonstrar plano e justificativas resumidas observáveis, sem expor raciocínio interno privado."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R2.6",
+      "criterio": "Parsers, memória, FAISS e callbacks",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/infraestrutura/observabilidade.py",
+      "local": "Auditoria; aplicacao/conhecimento.py e planejamento.py",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Conversar",
+      "como_testar": "Abra Verificação e auditoria técnica; consulte também o caderno para memória e FAISS.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno implementou os componentes de confiabilidade do agente (output parsers com tratamento de erros, memória configurada na chain, ferramenta de busca semântica com FAISS e callbacks de logging), justificando as escolhas técnicas?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R3.1",
+      "criterio": "CoALA, memória curta/longa",
+      "status": "atendido",
+      "arquivo": "docs/decisoes.md",
+      "local": "CoALA e ferramentas de memória",
+      "evidencia": "SQLite persistido + memória curta demonstrada",
+      "justificativa": "Memória procedural é guia/código, não aprendizado.",
+      "area": "Minhas anotações",
+      "como_testar": "Converse no chat e no caderno. Compare histórico curto, escopo SQLite e conhecimento vetorial com a fundamentação CoALA.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno diferenciou memória de curto e longo prazo para o agente com base na taxonomia CoALA?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "documental"
+    },
+    {
+      "id": "R3.2",
+      "criterio": "Janela e busca vetorial",
+      "status": "parcial",
+      "arquivo": "src/kubeinsight/aplicacao/conhecimento.py",
+      "local": "conversar_sobre_anotacoes e buscar_anotacoes",
+      "evidencia": "notebook 03 real: janela e busca com OpenAIEmbeddings; testes de entidades",
+      "justificativa": "O caderno combina janela e FAISS, mas a memória vetorial de anotações não participa da recuperação/atualização de contexto do executor principal.",
+      "area": "Minhas anotações",
+      "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Salve anotações e compare Janela curta e Referências por busca vetorial. O modo demo usa embeddings lexicais identificados.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno gerenciou janelas de contexto combinando sliding window ou sumarização com busca vetorial?",
+      "auditoria": {
+        "motivo": "O caderno combina janela e FAISS, mas a memória vetorial de anotações não participa da recuperação/atualização de contexto do executor principal.",
+        "proximo": "Integrar recuperação e atualização de memórias relevantes ao mesmo fluxo conversacional do agente e testar crescimento de contexto."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R3.3",
+      "criterio": "Duas ferramentas especializadas de memória",
+      "status": "atendido",
+      "arquivo": "docs/decisoes.md",
+      "local": "Mem0 versus Zep",
+      "evidencia": "Comparação documental com fontes",
+      "justificativa": "Não instaladas/testadas; não adoção justificada.",
+      "area": "Opções avançadas > Avaliações e rubricas",
+      "como_testar": "Leia a comparação de duas ferramentas de memória; não foram instaladas nem testadas neste projeto.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno comparou ferramentas especializadas de memória por arquitetura e caso de uso?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "documental"
+    },
+    {
+      "id": "R3.4",
+      "criterio": "Chatbot com ConversationBufferMemory",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/conhecimento.py",
+      "local": "conversar_sobre_anotacoes",
+      "evidencia": "notebook 03 real: ConversationChain + ConversationBufferMemory, dois turnos",
+      "justificativa": "LLM remoto recuperou o serviço pelo histórico; dados de demonstração identificados.",
+      "area": "Minhas anotações",
+      "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Salve notas e faça duas perguntas com Buffer persistido; confira a contagem de mensagens e as referências.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno construiu um chatbot conversacional com ConversationBufferMemory?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R3.5",
+      "criterio": "Intenção e extração de entidades",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/dominio/consultas.py",
+      "local": "extrair_consulta",
+      "evidencia": "testes de serviço/ambiente/período/ambiguidade",
+      "justificativa": "Vocabulário configurado; não extração universal.",
+      "area": "Conversar",
+      "como_testar": "Varie serviço, ambiente e período. Perguntas ambíguas devem pedir esclarecimento.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno estruturou fluxos de conversação com reconhecimento de intenção e extração de entidades?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R3.6",
+      "criterio": "Conversa real multi-turno e decomposição",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+      "local": "Conversa.invoke",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Conversar",
+      "como_testar": "Consulte um serviço, continue com pronome e abra Nova sessão para comparar. Em modo real utiliza LLM e fontes configurados.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno validou, com evidência de uma conversa real, que o agente manteve contexto e decompôs consultas complexas em diálogos multi-turno?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R4.1",
+      "criterio": "Ferramentas hardcoded versus semânticas",
+      "status": "atendido",
+      "arquivo": "docs/decisoes.md",
+      "local": "Ferramentas hardcoded e semânticas",
+      "evidencia": "Tabela de contratos e responsabilidade",
+      "justificativa": "Sem transformar similaridade em causalidade.",
+      "area": "Opções avançadas > Avaliações e rubricas",
+      "como_testar": "Compare as ferramentas de API/SQL com busca FAISS e leia os contratos e responsabilidades.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno estruturou ferramentas do agente diferenciando funções hardcoded de funções semânticas?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "documental"
+    },
+    {
+      "id": "R4.2",
+      "criterio": "APIs internas/externas no domínio",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/ferramentas/kubernetes.py",
+      "local": "criar_ferramentas_kubernetes",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Conversar",
+      "como_testar": "Em modo real consulte pods e métricas; no modo demo os retornos são explicitamente fictícios.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno integrou o agente a APIs internas ou externas conforme o tipo de uso de cada uma?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R4.3",
+      "criterio": "Text-to-query controlado",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/registros.py",
+      "local": "registrar_investigacao e consultar_registros",
+      "evidencia": "NL → Consulta → SELECT parametrizado",
+      "justificativa": "Template, não SQL arbitrário; schema sem ambiente.",
+      "area": "Minhas anotações",
+      "como_testar": "Abra Registrar e consultar investigações locais. Salve dois serviços e consulte um por linguagem natural; SELECT é parametrizado.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno implementou o padrão text-to-query para consultar dados estruturados?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R4.4",
+      "criterio": "Agente recuperador FAISS existente",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/ferramentas/rag.py",
+      "local": "criar_ferramenta_rag; recuperacao/indice.py",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Opções avançadas > Busca e índice",
+      "como_testar": "Inspecione o índice existente e consulte histórico pelo chat. No caderno, salve novamente as mesmas notas para observar reuso e restaure uma geração.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno construiu um agente de recuperação usando um índice FAISS existente?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R4.5",
+      "criterio": "Falha real de recuperação e correção",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/recuperacao/comparacao.py",
+      "local": "reproduzir_expansao e comparar_recuperacao",
+      "evidencia": "artifacts/recuperacao-comparacao.json: top3 false/false; expansão original false, reescrita true",
+      "justificativa": "Busca/expansão reais reexecutadas; transformação sozinha não resolveu top3.",
+      "area": "Opções avançadas > Busca e índice",
+      "como_testar": "Execute a expansão local. No modo real, compare original/reescrita; top-3 e expansão são medidos separadamente.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno diagnosticou uma falha real de recuperação a partir dos documentos-fonte retornados e justificou a técnica de correção aplicada?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R5.1",
+      "criterio": "Consistência factual e coerência",
+      "status": "parcial",
+      "arquivo": "src/kubeinsight/validacao/analise.py",
+      "local": "validar_analise e VerificadorNLI",
+      "evidencia": "NLI real 10/12 rótulos; 0/8 falsos suportes e 0/4 falsos bloqueios; 15 políticas avaliadas no split de calibração",
+      "justificativa": "A verificação existe e bloqueia campos inconsistentes; o NLI compara fatos renderizados de campos controlados, e a coerência é restrita a entidade/atributo/momento. Não há demonstração ampla entre resposta gerada e evidência.",
+      "area": "Opções avançadas > Avaliações e rubricas",
+      "como_testar": "Execute NLI local quando o modelo estiver em cache e inspecione a validação das respostas. A revisão independente permanece pendente.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno construiu um mecanismo de verificação de consistência factual e coerência lógica das respostas do agente?",
+      "auditoria": {
+        "motivo": "A verificação existe e bloqueia campos inconsistentes; o NLI compara fatos renderizados de campos controlados, e a coerência é restrita a entidade/atributo/momento. Não há demonstração ampla entre resposta gerada e evidência.",
+        "proximo": "Avaliar a resposta efetivamente publicada contra evidências, com casos de sustentação, neutralidade e contradição, preservando os controles determinísticos."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R5.2",
+      "criterio": "Agente único RAG/SQL/API sob executor",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+      "local": "Conversa._executar",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Conversar",
+      "como_testar": "Faça uma consulta combinada e confira RAG, SQL e Kubernetes sob o mesmo executor.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno consolidou um agente único integrando ferramentas de RAG, SQL ou API sob um mesmo executor?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R5.3",
+      "criterio": "create_openai_tools_agent e AgentExecutor",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+      "local": "create_openai_tools_agent e AgentExecutor",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Conversar",
+      "como_testar": "Em Opções avançadas, selecione a Estratégia de execução. Selecione Function calling e consulte múltiplas fontes; abra a auditoria e o código.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno construiu o executor do agente com create_openai_tools_agent e AgentExecutor?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R5.4",
+      "criterio": "RunnableWithMessageHistory",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+      "local": "Conversa.__init__: RunnableWithMessageHistory",
+      "evidencia": "artifacts/fluxo-real.json: dois turnos reais, fontes e NLI integrados",
+      "justificativa": "Execução real comprovada; não implica precisão universal.",
+      "area": "Conversar",
+      "como_testar": "Use dois turnos na mesma sessão e compare com Nova sessão.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno integrou o histórico de conversa ao agente com RunnableWithMessageHistory?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R5.5",
+      "criterio": "Streamlit com agente completo",
+      "status": "atendido",
+      "arquivo": "src/kubeinsight/ui/web.py",
+      "local": "main e conectar",
+      "evidencia": "artifacts/interface-real.json: dois turnos, quatro mensagens, zero exceções",
+      "justificativa": "OpenAI, ferramentas operacionais, memória e NLI no mesmo núcleo.",
+      "area": "Conversar",
+      "como_testar": "Navegue entre chat, lotes, conhecimento, recuperação e avaliações; todas as funções executam no aplicativo.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno integrou o agente completo a uma interface Streamlit?",
+      "auditoria": {
+        "motivo": "Implementação ou fundamentação presente; os limites e a origem das evidências são mantidos.",
+        "proximo": "Reproduzir pelo roteiro e pelos testes; evidências externas anteriores não equivalem a nova execução."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    },
+    {
+      "id": "R5.6",
+      "criterio": "LangSmith qualidade e trajetória",
+      "status": "parcial",
+      "arquivo": "src/kubeinsight/academia/execucao.py",
+      "local": "executar_avaliacao; scripts/avaliar_langsmith.py",
+      "evidencia": "Experimento kubeinsight-llm-real-d4bb3d6e; artifacts/langsmith-status.json",
+      "justificativa": "Há script e experimento real anterior com seis casos. O registro LangSmith é anterior à aplicação integrada atual e não identifica a revisão final auditada.",
+      "area": "Opções avançadas > Avaliações e rubricas",
+      "como_testar": "Execute a avaliação offline dos seis casos; abra a evidência LangSmith datada. A avaliação externa continua disponível por script e não é reexecutada ao abrir evidências.",
+      "evidencia_aplicacao": "artifacts/auditoria-enunciado.json",
+      "criterio_oficial": "O aluno avaliou a qualidade das respostas e a trajetória de chamadas de ferramentas do agente com o LangSmith, justificando as conclusões a partir das métricas obtidas?",
+      "auditoria": {
+        "motivo": "Há script e experimento real anterior com seis casos. O registro LangSmith é anterior à aplicação integrada atual e não identifica a revisão final auditada.",
+        "proximo": "Executar LangSmith para a versão final, registrar hash do código/dataset e comparar qualidade e trajetória com os casos esperados."
+      },
+      "tipo_verificacao": "offline; integrações externas com evidências históricas"
+    }
+  ],
+  "organizacao": "Aplicação e scripts reprodutíveis; fontes oficiais e evidências datadas preservadas.",
+  "enunciado_sha256": "26ceb8e57d472b61731837f03cd1a54cbf2be9c5bd71c165c9bab7a474123979",
+  "conclusao": "Não há confirmação integral: 23 critérios com implementação/evidência e 6 parciais; a avaliação final depende do professor."
+}

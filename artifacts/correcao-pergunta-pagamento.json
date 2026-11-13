@@ -1,0 +1,13 @@
+{
+  "executado_em_utc": "2026-10-30T18:00:49.188717+00:00",
+  "problema": "A expressão serviço de pagamento tratava a preposição de como nome de serviço.",
+  "correcao": "Reconhece serviço de/do/da e direciona perguntas gerais sobre problemas ou falhas à investigação de estado, eventos e logs. Histórico explícito, nomes desconhecidos e conflitos de escopo continuam exigindo o recorte correto.",
+  "testes": {
+    "n": 208,
+    "falhas": 0,
+    "erros": 0,
+    "sucesso": true,
+    "camada": "offline; NLI e LLM simulados"
+  },
+  "novas_consultas_externas": false
+}

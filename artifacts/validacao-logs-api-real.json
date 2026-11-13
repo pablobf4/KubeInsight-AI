@@ -1,0 +1,25 @@
+{
+  "consultado_em_utc": "2026-10-30T18:29:52.186914+00:00",
+  "somente_leitura": true,
+  "llm_utilizado": false,
+  "pods": 1,
+  "parcial": false,
+  "varreduras": [
+    {
+      "bytes_lidos": 45332062,
+      "concluida": true,
+      "motivo_limite": null,
+      "tipo_erro": null,
+      "linhas_truncadas": 0,
+      "primeiro_registro_utc": "2026-10-30T12:10:28.608374+00:00",
+      "ultimo_registro_utc": "2026-10-30T18:29:54.704894+00:00"
+    }
+  ],
+  "linhas_analisadas": 321473,
+  "linhas_com_marcador": 10,
+  "descricao_sinais": [
+    "A API registrou uma solicitação que terminou com erro HTTP 502.",
+    "O registro informa que o PNCP estava temporariamente indisponível durante a consulta.",
+    "O serviço registrou uma mensagem de erro. A mensagem original está nos detalhes."
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "R1.1": {
+    "arquivo": "docs/decisoes.md",
+    "local": "Anatomia, planejamento e maturidade",
+    "area": "Conversar",
+    "como_testar": "Faça uma consulta combinada e leia a decomposição observável na auditoria; consulte a fundamentação neste documento."
+  },
+  "R1.2": {
+    "arquivo": "src/kubeinsight/aplicacao/planejamento.py",
+    "local": "criar_pipeline",
+    "area": "Conversar",
+    "como_testar": "Consulte um serviço e continue com pronome; o plano tipado usa o contexto da sessão."
+  },
+  "R1.3": {
+    "arquivo": "src/kubeinsight/aplicacao/planejamento.py",
+    "local": "preparar_requisicao; aplicacao/integrador.py",
+    "area": "Conversar",
+    "como_testar": "Execute uma pergunta; PromptTemplate serializa a requisição e ChatPromptTemplate instrui o agente. O caderno também usa PTCF."
+  },
+  "R1.4": {
+    "arquivo": "src/kubeinsight/ui/funcionalidades.py",
+    "local": "renderizar_lotes: validar JSON do plano",
+    "area": "Várias consultas",
+    "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Abra Planejar e validar uma consulta. Gere um plano, valide o JSON e substitua por texto inválido para observar o erro tratado."
+  },
+  "R1.5": {
+    "arquivo": "src/kubeinsight/aplicacao/lotes.py",
+    "local": "executar_lote, acompanhar_lote; planejamento.preparar_imperativamente",
+    "area": "Várias consultas",
+    "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Execute duas perguntas com batch e depois com stream; compare os planos LCEL/imperativo implementado com @chain."
+  },
+  "R1.6": {
+    "arquivo": "src/kubeinsight/aplicacao/planejamento.py",
+    "local": "criar_pipeline e preparar_imperativamente",
+    "area": "Várias consultas",
+    "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Use Comparar LCEL e composição imperativa e confira os dois contratos e a equivalência."
+  },
+  "R2.1": {
+    "arquivo": "docs/decisoes.md",
+    "local": "Orquestradores e compatibilidade",
+    "area": "Opções avançadas > Avaliações e rubricas",
+    "como_testar": "Leia a comparação documentada de alternativas; a análise não é benchmark de desempenho."
+  },
+  "R2.2": {
+    "arquivo": "src/kubeinsight/aplicacao/react.py",
+    "local": "criar_executor_react",
+    "area": "Conversar",
+    "como_testar": "Em Opções avançadas, selecione a Estratégia de execução. Selecione Executor ReAct e consulte pods, métricas, erros e investigações. Confira as ações na auditoria."
+  },
+  "R2.3": {
+    "arquivo": "src/kubeinsight/aplicacao/lotes.py",
+    "local": "resumir_lote; academia/conceitos.RoteadorConsulta",
+    "area": "Várias consultas",
+    "como_testar": "Execute um lote e confira os ramos paralelos do resumo; a auditoria do chat mostra a rota aplicada ao conjunto de ferramentas."
+  },
+  "R2.4": {
+    "arquivo": "src/kubeinsight/aplicacao/fabrica.py",
+    "local": "criar_conversa",
+    "area": "Conversar",
+    "como_testar": "Em modo real e Function calling, consulte pods do serviço configurado e confira a trajetória. Requer APIs locais configuradas."
+  },
+  "R2.5": {
+    "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+    "local": "Conversa._executar: ChatPromptTemplate, PTCF e exemplo",
+    "area": "Conversar",
+    "como_testar": "Consulte múltiplas categorias e observe as ações, argumentos e fontes. A implementação contém persona, tarefa, contexto, formato e exemplo."
+  },
+  "R2.6": {
+    "arquivo": "src/kubeinsight/infraestrutura/observabilidade.py",
+    "local": "Auditoria; aplicacao/conhecimento.py e planejamento.py",
+    "area": "Conversar",
+    "como_testar": "Abra Verificação e auditoria técnica; consulte também o caderno para memória e FAISS."
+  },
+  "R3.1": {
+    "arquivo": "docs/decisoes.md",
+    "local": "CoALA e ferramentas de memória",
+    "area": "Minhas anotações",
+    "como_testar": "Converse no chat e no caderno. Compare histórico curto, escopo SQLite e conhecimento vetorial com a fundamentação CoALA."
+  },
+  "R3.2": {
+    "arquivo": "src/kubeinsight/aplicacao/conhecimento.py",
+    "local": "conversar_sobre_anotacoes e buscar_anotacoes",
+    "area": "Minhas anotações",
+    "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Salve anotações e compare Janela curta e Referências por busca vetorial. O modo demo usa embeddings lexicais identificados."
+  },
+  "R3.3": {
+    "arquivo": "docs/decisoes.md",
+    "local": "Mem0 versus Zep",
+    "area": "Opções avançadas > Avaliações e rubricas",
+    "como_testar": "Leia a comparação de duas ferramentas de memória; não foram instaladas nem testadas neste projeto."
+  },
+  "R3.4": {
+    "arquivo": "src/kubeinsight/aplicacao/conhecimento.py",
+    "local": "conversar_sobre_anotacoes",
+    "area": "Minhas anotações",
+    "como_testar": "As opções técnicas adicionais aparecem ao ativar Opções avançadas. Salve notas e faça duas perguntas com Buffer persistido; confira a contagem de mensagens e as referências."
+  },
+  "R3.5": {
+    "arquivo": "src/kubeinsight/dominio/consultas.py",
+    "local": "extrair_consulta",
+    "area": "Conversar",
+    "como_testar": "Varie serviço, ambiente e período. Perguntas ambíguas devem pedir esclarecimento."
+  },
+  "R3.6": {
+    "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+    "local": "Conversa.invoke",
+    "area": "Conversar",
+    "como_testar": "Consulte um serviço, continue com pronome e abra Nova sessão para comparar. Em modo real utiliza LLM e fontes configurados."
+  },
+  "R4.1": {
+    "arquivo": "docs/decisoes.md",
+    "local": "Ferramentas hardcoded e semânticas",
+    "area": "Opções avançadas > Avaliações e rubricas",
+    "como_testar": "Compare as ferramentas de API/SQL com busca FAISS e leia os contratos e responsabilidades."
+  },
+  "R4.2": {
+    "arquivo": "src/kubeinsight/ferramentas/kubernetes.py",
+    "local": "criar_ferramentas_kubernetes",
+    "area": "Conversar",
+    "como_testar": "Em modo real consulte pods e métricas; no modo demo os retornos são explicitamente fictícios."
+  },
+  "R4.3": {
+    "arquivo": "src/kubeinsight/aplicacao/registros.py",
+    "local": "registrar_investigacao e consultar_registros",
+    "area": "Minhas anotações",
+    "como_testar": "Abra Registrar e consultar investigações locais. Salve dois serviços e consulte um por linguagem natural; SELECT é parametrizado."
+  },
+  "R4.4": {
+    "arquivo": "src/kubeinsight/ferramentas/rag.py",
+    "local": "criar_ferramenta_rag; recuperacao/indice.py",
+    "area": "Opções avançadas > Busca e índice",
+    "como_testar": "Inspecione o índice existente e consulte histórico pelo chat. No caderno, salve novamente as mesmas notas para observar reuso e restaure uma geração."
+  },
+  "R4.5": {
+    "arquivo": "src/kubeinsight/recuperacao/comparacao.py",
+    "local": "reproduzir_expansao e comparar_recuperacao",
+    "area": "Opções avançadas > Busca e índice",
+    "como_testar": "Execute a expansão local. No modo real, compare original/reescrita; top-3 e expansão são medidos separadamente."
+  },
+  "R5.1": {
+    "arquivo": "src/kubeinsight/validacao/analise.py",
+    "local": "validar_analise e VerificadorNLI",
+    "area": "Opções avançadas > Avaliações e rubricas",
+    "como_testar": "Execute NLI local quando o modelo estiver em cache e inspecione a validação das respostas. A revisão independente permanece pendente."
+  },
+  "R5.2": {
+    "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+    "local": "Conversa._executar",
+    "area": "Conversar",
+    "como_testar": "Faça uma consulta combinada e confira RAG, SQL e Kubernetes sob o mesmo executor."
+  },
+  "R5.3": {
+    "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+    "local": "create_openai_tools_agent e AgentExecutor",
+    "area": "Conversar",
+    "como_testar": "Em Opções avançadas, selecione a Estratégia de execução. Selecione Function calling e consulte múltiplas fontes; abra a auditoria e o código."
+  },
+  "R5.4": {
+    "arquivo": "src/kubeinsight/aplicacao/integrador.py",
+    "local": "Conversa.__init__: RunnableWithMessageHistory",
+    "area": "Conversar",
+    "como_testar": "Use dois turnos na mesma sessão e compare com Nova sessão."
+  },
+  "R5.5": {
+    "arquivo": "src/kubeinsight/ui/web.py",
+    "local": "main e conectar",
+    "area": "Conversar",
+    "como_testar": "Navegue entre chat, lotes, conhecimento, recuperação e avaliações; todas as funções executam no aplicativo."
+  },
+  "R5.6": {
+    "arquivo": "src/kubeinsight/academia/execucao.py",
+    "local": "executar_avaliacao; scripts/avaliar_langsmith.py",
+    "area": "Opções avançadas > Avaliações e rubricas",
+    "como_testar": "Execute a avaliação offline dos seis casos; abra a evidência LangSmith datada. A avaliação externa continua disponível por script e não é reexecutada ao abrir evidências."
+  }
+}

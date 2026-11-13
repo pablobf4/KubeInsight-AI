@@ -1,0 +1,18 @@
+{
+  "executado_em_utc": "2026-10-30T14:18:06.681017+00:00",
+  "pergunta": "Existe algum erro nesse pod ?",
+  "causa": "Erro isolado era interpretado como histórico, apesar da referência ao pod.",
+  "correcao": "Relacionar erro/falha/problema ao pod e investigar o serviço selecionado ou da mesma sessão; preservar histórico explícito e consultas combinadas.",
+  "casos": [
+    "worker-email sem aplicação histórica",
+    "predicados e plural",
+    "continuidade e isolamento de sessão",
+    "histórico explícito preservado",
+    "consultas combinadas preservadas"
+  ],
+  "testes": 179,
+  "falhas": 0,
+  "erros": 0,
+  "modo_verificacao": "offline, com ferramentas DUMMY e API Kubernetes simulada nos testes existentes",
+  "cluster_real_consultado": false
+}

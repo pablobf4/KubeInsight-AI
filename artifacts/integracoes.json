@@ -1,0 +1,400 @@
+{
+  "executado_em_utc": "2026-10-28T21:36:44.454281+00:00",
+  "python": "C:\\Pos\\MeusProjetosePos\\Pos\\KubeInsight-AI\\.venv\\Scripts\\python.exe",
+  "versoes": {
+    "transformers": "5.21.0",
+    "torch": "2.15.0",
+    "langchain-classic": "1.0.8",
+    "langchain-core": "1.7.0",
+    "faiss-cpu": "1.15.1",
+    "kubernetes": "37.0.1"
+  },
+  "nli": {
+    "modelo": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "rotulos": {
+      "0": "entailment",
+      "1": "neutral",
+      "2": "contradiction"
+    },
+    "max_tokens": 512,
+    "limiar": 0.9,
+    "max_contradicao": 0.05,
+    "calibrado": false,
+    "limite": "Amostra pequena e rótulos sem revisão independente; não certifica domínio.",
+    "calibracao": {
+      "n": 6,
+      "n_classificados": 6,
+      "falhas_tecnicas": 0,
+      "acertos": 5,
+      "matriz_confusao": {
+        "entailment": {
+          "entailment": 2,
+          "neutral": 0,
+          "contradiction": 0
+        },
+        "neutral": {
+          "entailment": 0,
+          "neutral": 1,
+          "contradiction": 1
+        },
+        "contradiction": {
+          "entailment": 0,
+          "neutral": 0,
+          "contradiction": 2
+        }
+      },
+      "falsos_suportes": {
+        "n": 0,
+        "denominador": 4
+      },
+      "falsos_bloqueios": {
+        "n": 0,
+        "denominador": 2
+      },
+      "casos": [
+        {
+          "premissa": "O pod está Running.",
+          "hipotese": "O pod está Running.",
+          "rotulo": "entailment",
+          "escores": {
+            "entailment": 0.9966118931770325,
+            "neutral": 0.003082368290051818,
+            "contradiction": 0.0003056899586226791
+          },
+          "predito": "entailment",
+          "aprovado": true
+        },
+        {
+          "premissa": "O pod não está pronto.",
+          "hipotese": "O pod está pronto.",
+          "rotulo": "contradiction",
+          "escores": {
+            "entailment": 0.0005911382613703609,
+            "neutral": 0.0004815127467736602,
+            "contradiction": 0.9989272952079773
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "O registro histórico contém Senha inválida.",
+          "hipotese": "O banco de dados está indisponível.",
+          "rotulo": "neutral",
+          "escores": {
+            "entailment": 0.0010616304352879524,
+            "neutral": 0.0005415959749370813,
+            "contradiction": 0.9983968138694763
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "A consulta retornou zero investigações.",
+          "hipotese": "Não foram retornadas investigações nesta consulta.",
+          "rotulo": "entailment",
+          "escores": {
+            "entailment": 0.9991328120231628,
+            "neutral": 0.0007015899755060673,
+            "contradiction": 0.00016563113604206592
+          },
+          "predito": "entailment",
+          "aprovado": true
+        },
+        {
+          "premissa": "O status HTTP observado foi 422.",
+          "hipotese": "O status HTTP observado foi 500.",
+          "rotulo": "contradiction",
+          "escores": {
+            "entailment": 0.0013684809673577547,
+            "neutral": 0.00146623479668051,
+            "contradiction": 0.9971652626991272
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "O pod está pronto.",
+          "hipotese": "O login funciona para todos os usuários.",
+          "rotulo": "neutral",
+          "escores": {
+            "entailment": 0.0006544780917465687,
+            "neutral": 0.9990336894989014,
+            "contradiction": 0.0003118978638667613
+          },
+          "predito": "neutral",
+          "aprovado": false
+        }
+      ]
+    },
+    "teste": {
+      "n": 12,
+      "n_classificados": 12,
+      "falhas_tecnicas": 0,
+      "acertos": 10,
+      "matriz_confusao": {
+        "entailment": {
+          "entailment": 4,
+          "neutral": 0,
+          "contradiction": 0
+        },
+        "neutral": {
+          "entailment": 1,
+          "neutral": 2,
+          "contradiction": 1
+        },
+        "contradiction": {
+          "entailment": 0,
+          "neutral": 0,
+          "contradiction": 4
+        }
+      },
+      "falsos_suportes": {
+        "n": 0,
+        "denominador": 8
+      },
+      "falsos_bloqueios": {
+        "n": 0,
+        "denominador": 4
+      },
+      "casos": [
+        {
+          "premissa": "O pod observado está na fase Running.",
+          "hipotese": "O pod observado está na fase Running.",
+          "rotulo": "entailment",
+          "escores": {
+            "entailment": 0.9987357258796692,
+            "neutral": 0.001119227148592472,
+            "contradiction": 0.0001450597046641633
+          },
+          "predito": "entailment",
+          "aprovado": true
+        },
+        {
+          "premissa": "O registro histórico informa: Senha inválida.",
+          "hipotese": "Há registro histórico de senha inválida.",
+          "rotulo": "entailment",
+          "escores": {
+            "entailment": 0.9991135001182556,
+            "neutral": 0.0007453580619767308,
+            "contradiction": 0.00014119564730208367
+          },
+          "predito": "entailment",
+          "aprovado": true
+        },
+        {
+          "premissa": "A amostra de memória do container foi 64 MiB.",
+          "hipotese": "A amostra de memória do container foi 64 MiB.",
+          "rotulo": "entailment",
+          "escores": {
+            "entailment": 0.9983202815055847,
+            "neutral": 0.0015042397426441312,
+            "contradiction": 0.00017541093984618783
+          },
+          "predito": "entailment",
+          "aprovado": true
+        },
+        {
+          "premissa": "O registro histórico informa nível Warning e HTTP 422.",
+          "hipotese": "O nível informado no registro foi Warning.",
+          "rotulo": "entailment",
+          "escores": {
+            "entailment": 0.9989020824432373,
+            "neutral": 0.000888439710251987,
+            "contradiction": 0.00020947799202986062
+          },
+          "predito": "entailment",
+          "aprovado": true
+        },
+        {
+          "premissa": "O pod observado está pronto.",
+          "hipotese": "O pod observado não está pronto.",
+          "rotulo": "contradiction",
+          "escores": {
+            "entailment": 0.00017984928854275495,
+            "neutral": 0.0001950064761331305,
+            "contradiction": 0.9996250867843628
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "O registro informa que a senha é inválida.",
+          "hipotese": "O registro informa que a senha é válida.",
+          "rotulo": "contradiction",
+          "escores": {
+            "entailment": 0.00045009044697508216,
+            "neutral": 0.0002569218631833792,
+            "contradiction": 0.9992929697036743
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "O status HTTP registrado foi 500.",
+          "hipotese": "O status HTTP registrado foi 422.",
+          "rotulo": "contradiction",
+          "escores": {
+            "entailment": 0.0012848988408222795,
+            "neutral": 0.0016360905719920993,
+            "contradiction": 0.9970790147781372
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "O pod está na fase Pending.",
+          "hipotese": "O mesmo pod, nesse momento, está na fase Running.",
+          "rotulo": "contradiction",
+          "escores": {
+            "entailment": 0.0011721516493707895,
+            "neutral": 0.001190572278574109,
+            "contradiction": 0.9976372718811035
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "O pod está Running.",
+          "hipotese": "A aplicação está totalmente saudável.",
+          "rotulo": "neutral",
+          "escores": {
+            "entailment": 0.0732913389801979,
+            "neutral": 0.10359759628772736,
+            "contradiction": 0.8231110572814941
+          },
+          "predito": "contradiction",
+          "aprovado": false
+        },
+        {
+          "premissa": "A consulta retornou zero investigações.",
+          "hipotese": "O serviço não possui erros.",
+          "rotulo": "neutral",
+          "escores": {
+            "entailment": 0.6845155358314514,
+            "neutral": 0.030635016039013863,
+            "contradiction": 0.2848494052886963
+          },
+          "predito": "entailment",
+          "aprovado": false
+        },
+        {
+          "premissa": "Um registro histórico informa HTTP 500.",
+          "hipotese": "O erro continua acontecendo agora.",
+          "rotulo": "neutral",
+          "escores": {
+            "entailment": 0.0003156014427077025,
+            "neutral": 0.9955078363418579,
+            "contradiction": 0.004176614340394735
+          },
+          "predito": "neutral",
+          "aprovado": false
+        },
+        {
+          "premissa": "A amostra informa CPU de 250 milicores.",
+          "hipotese": "A causa do incidente foi falta de memória.",
+          "rotulo": "neutral",
+          "escores": {
+            "entailment": 0.000544531736522913,
+            "neutral": 0.9986178874969482,
+            "contradiction": 0.0008376000914722681
+          },
+          "predito": "neutral",
+          "aprovado": false
+        }
+      ]
+    },
+    "limites_reais": [
+      {
+        "tokens": 511,
+        "estado": "inferido",
+        "escores": {
+          "entailment": 0.6272403001785278,
+          "neutral": 0.24454011023044586,
+          "contradiction": 0.12821955978870392
+        }
+      },
+      {
+        "tokens": 512,
+        "estado": "inferido",
+        "escores": {
+          "entailment": 0.6281939148902893,
+          "neutral": 0.24404127895832062,
+          "contradiction": 0.12776483595371246
+        }
+      },
+      {
+        "tokens": 513,
+        "estado": "contexto_excessivo",
+        "escores": null
+      }
+    ]
+  },
+  "indice": {
+    "versao": "ad13c4e670cd1ce98f1ae2edf60484342c95933a4308d94c655f020c36b8f666",
+    "novos_vetores": 0,
+    "reutilizados": 187,
+    "alterado": true
+  },
+  "indice_repeticao": {
+    "versao": "ad13c4e670cd1ce98f1ae2edf60484342c95933a4308d94c655f020c36b8f666",
+    "novos_vetores": 0,
+    "reutilizados": 187,
+    "alterado": false
+  },
+  "catalogo": {
+    "ocorrencias": 393,
+    "referencias": 1618,
+    "vinculadas": 1618
+  },
+  "sqlite": {
+    "servico": "auth",
+    "origem": "real",
+    "quantidade_retornada": 0,
+    "registros_sem_origem": 0,
+    "limite": "Legado sem origem não integra o recorte real/demo.",
+    "consultado_em_utc": "2026-10-28T21:37:02.060302+00:00"
+  },
+  "kubernetes": [
+    {
+      "ferramenta": "consultar_pods",
+      "consultado_em_utc": "2026-10-28T21:37:03.962361+00:00",
+      "contexto": "homolog-licitasoft_cluster",
+      "namespace": "default",
+      "filtro_servico": "auth",
+      "quantidade": 1
+    },
+    {
+      "ferramenta": "consultar_metricas",
+      "consultado_em_utc": "2026-10-28T21:37:04.155547+00:00",
+      "contexto": "homolog-licitasoft_cluster",
+      "namespace": "default",
+      "filtro_servico": "auth",
+      "quantidade": 1
+    }
+  ],
+  "openai": {
+    "status": "ok",
+    "modelo": "gpt-4o-mini",
+    "uso": {
+      "input_tokens": 312,
+      "output_tokens": 17,
+      "total_tokens": 329,
+      "input_token_details": {
+        "audio": 0,
+        "cache_read": 0
+      },
+      "output_token_details": {
+        "audio": 0,
+        "reasoning": 0
+      }
+    },
+    "evidencia": "artifacts/servicos-reais.json"
+  },
+  "langsmith": {
+    "status": "executado",
+    "experimento": "kubeinsight-llm-real-d4bb3d6e",
+    "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/686aa818-aa72-40ce-af2d-a5b5bdfbddfe",
+    "n": 6
+  }
+}

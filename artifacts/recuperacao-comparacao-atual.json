@@ -1,0 +1,156 @@
+{
+  "executado_em_utc": "2026-11-05T01:10:54.678880+00:00",
+  "metodo": "mensagens-por-ocorrencia-v1",
+  "indice_versao": "fbe25f65a43cff689bc68c55b42d1644b559ef0375fef0749837a02a139096ff",
+  "indice_preservado": true,
+  "sha256_indice": "f4b7d5fe65546982a4868e7004a2911b0e5b803ba94f924e358e5ba072f64ebc",
+  "consultas_remotas_embeddings": 2,
+  "resumo": {
+    "original": {
+      "vetorial_top3": false,
+      "final_top3": true,
+      "posicao_alvo": 2,
+      "expansao_vetorial": false
+    },
+    "reescrita": {
+      "vetorial_top3": false,
+      "final_top3": true,
+      "posicao_alvo": 1,
+      "expansao_vetorial": true
+    }
+  },
+  "resultados": {
+    "original": {
+      "consulta": "O login dá erro interno em vez de avisar que a senha está errada. Quero encontrar registros dessa falha.",
+      "metodo": "mensagens-por-ocorrencia-v1",
+      "esperado_no_top3": true,
+      "documentos": [
+        {
+          "conteudo_id": "50e74708256ff4e93d139acfc27fb70e573cbf3277ca886bd63e19757e84c8ea",
+          "distancia_l2": 0.8148084878921509,
+          "candidato_origem": "50e74708256ff4e93d139acfc27fb70e573cbf3277ca886bd63e19757e84c8ea",
+          "posicao_vetorial_origem": 1,
+          "criterio": "candidato_vetorial",
+          "mensagem": "Senha inválida.",
+          "referencias_vinculadas": 5
+        },
+        {
+          "conteudo_id": "8def3c174d0d89415ce593f1aeddd6aeeffe45ceffae04989a557e11edc99782",
+          "distancia_l2": 1.0794763565063477,
+          "candidato_origem": "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+          "posicao_vetorial_origem": 2,
+          "criterio": "mensagem_da_mesma_ocorrencia",
+          "mensagem": "Invalid salt: salt cannot be null or empty (Parameter 'salt')",
+          "referencias_vinculadas": 2
+        },
+        {
+          "conteudo_id": "8dc9123e51a9902de3de5407fad96e94b454da1951e2fe45d407615b7845c0f9",
+          "distancia_l2": 0.89239501953125,
+          "candidato_origem": "8dc9123e51a9902de3de5407fad96e94b454da1951e2fe45d407615b7845c0f9",
+          "posicao_vetorial_origem": 3,
+          "criterio": "candidato_vetorial",
+          "mensagem": "E-mail não cadastrado.",
+          "referencias_vinculadas": 5
+        }
+      ],
+      "vetorial_puro": {
+        "esperado_no_top3": false,
+        "documentos": [
+          {
+            "conteudo_id": "50e74708256ff4e93d139acfc27fb70e573cbf3277ca886bd63e19757e84c8ea",
+            "distancia_l2": 0.8148084878921509
+          },
+          {
+            "conteudo_id": "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+            "distancia_l2": 0.8532036542892456
+          },
+          {
+            "conteudo_id": "8dc9123e51a9902de3de5407fad96e94b454da1951e2fe45d407615b7845c0f9",
+            "distancia_l2": 0.89239501953125
+          }
+        ]
+      },
+      "expansao_top1": {
+        "alvo_encontrado": false,
+        "documentos": [
+          "50e74708256ff4e93d139acfc27fb70e573cbf3277ca886bd63e19757e84c8ea",
+          "0688c770c62a874e0a857091a6d085d6653f3f844dd9a7aa69ad86110a5a9505",
+          "99b124786a6647dea1619514dd8649910f63f2c6a0814742d2432a9798ee6093",
+          "fa7e4013c6db95f9b334ee16c8494e621400f58b63c00a2fa5e4107e4b53b3ef"
+        ]
+      }
+    },
+    "reescrita": {
+      "consulta": "Falha interna de autenticação no login, com status HTTP 500 e exceção durante a validação da credencial.",
+      "metodo": "mensagens-por-ocorrencia-v1",
+      "esperado_no_top3": true,
+      "documentos": [
+        {
+          "conteudo_id": "8def3c174d0d89415ce593f1aeddd6aeeffe45ceffae04989a557e11edc99782",
+          "distancia_l2": 1.05246901512146,
+          "candidato_origem": "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+          "posicao_vetorial_origem": 1,
+          "criterio": "mensagem_da_mesma_ocorrencia",
+          "mensagem": "Invalid salt: salt cannot be null or empty (Parameter 'salt')",
+          "referencias_vinculadas": 2
+        },
+        {
+          "conteudo_id": "50e74708256ff4e93d139acfc27fb70e573cbf3277ca886bd63e19757e84c8ea",
+          "distancia_l2": 0.8029917478561401,
+          "candidato_origem": "0688c770c62a874e0a857091a6d085d6653f3f844dd9a7aa69ad86110a5a9505",
+          "posicao_vetorial_origem": 2,
+          "criterio": "mensagem_da_mesma_ocorrencia",
+          "mensagem": "Senha inválida.",
+          "referencias_vinculadas": 2
+        },
+        {
+          "conteudo_id": "8dc9123e51a9902de3de5407fad96e94b454da1951e2fe45d407615b7845c0f9",
+          "distancia_l2": 0.8481913208961487,
+          "candidato_origem": "0688c770c62a874e0a857091a6d085d6653f3f844dd9a7aa69ad86110a5a9505",
+          "posicao_vetorial_origem": 2,
+          "criterio": "mensagem_da_mesma_ocorrencia",
+          "mensagem": "E-mail não cadastrado.",
+          "referencias_vinculadas": 3
+        }
+      ],
+      "vetorial_puro": {
+        "esperado_no_top3": false,
+        "documentos": [
+          {
+            "conteudo_id": "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+            "distancia_l2": 0.5556665658950806
+          },
+          {
+            "conteudo_id": "0688c770c62a874e0a857091a6d085d6653f3f844dd9a7aa69ad86110a5a9505",
+            "distancia_l2": 0.6737954616546631
+          },
+          {
+            "conteudo_id": "fa7e4013c6db95f9b334ee16c8494e621400f58b63c00a2fa5e4107e4b53b3ef",
+            "distancia_l2": 0.7809611558914185
+          }
+        ]
+      },
+      "expansao_top1": {
+        "alvo_encontrado": true,
+        "documentos": [
+          "f6f3196df36b6e3274f675a3209aec3b871e30b1eed2c466ae4dd6e3e2110251",
+          "8def3c174d0d89415ce593f1aeddd6aeeffe45ceffae04989a557e11edc99782",
+          "5db1b29d23a69865713fa4ad202d52ffe618659166bca7938594d1192532a531",
+          "c9ae0eb5bbce9341b805785a66705a08ba223482115e121d09e649752f75eebd"
+        ]
+      }
+    }
+  },
+  "ferramenta_producao": {
+    "indice_configurado": "data/faiss/logs_v2",
+    "posicao_alvo": 2,
+    "escopo_preservado": true,
+    "metodo": "mensagens-por-ocorrencia-v1"
+  },
+  "sha256_codigo": {
+    "src/kubeinsight/recuperacao/ranking.py": "e8080da488549ec6c2194d0f303507f42bbeebff9fc03690269c789d6f2cb86a",
+    "src/kubeinsight/recuperacao/comparacao.py": "f1cda952cd2639f29829bf42f7b79d13a4585682cc4659f409d6dc230739970f",
+    "src/kubeinsight/recuperacao/evidencias.py": "6a76156c2166ed67dce90e3616cb3bdaa042eafe1f80345477ac32ddba0a7c5b",
+    "src/kubeinsight/ferramentas/rag.py": "461ea687ffb484e5135da52494cc97f40486f489d9a57684b7a98ffb5151593d"
+  }
+}

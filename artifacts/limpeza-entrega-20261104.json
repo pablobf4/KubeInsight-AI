@@ -1,0 +1,362 @@
+{
+  "executado_em_utc": "2026-11-05T00:16:20.9205423Z",
+  "arquivos_removidos": 68,
+  "bytes_removidos": 2351073.0,
+  "pastas_removidas": [
+    "artifacts\\testes-temp",
+    "src\\kubeinsight\\__pycache__",
+    "src\\kubeinsight\\academia\\__pycache__",
+    "src\\kubeinsight\\aplicacao\\__pycache__",
+    "src\\kubeinsight\\dominio\\__pycache__",
+    "src\\kubeinsight\\ferramentas\\__pycache__",
+    "src\\kubeinsight\\infraestrutura\\__pycache__",
+    "src\\kubeinsight\\persistencia\\__pycache__",
+    "src\\kubeinsight\\recuperacao\\__pycache__",
+    "src\\kubeinsight\\ui\\__pycache__",
+    "src\\kubeinsight\\validacao\\__pycache__",
+    "tests\\__pycache__"
+  ],
+  "arquivos_preservados_verificados": 150,
+  "arquivos": [
+    {
+      "arquivo": "artifacts\\testes-temp\\data-gym-cache\\5977a392f6f892811f193d55cc5da1135801f7a6",
+      "bytes": 1681126,
+      "sha256": "223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7"
+    },
+    {
+      "arquivo": "artifacts\\testes-temp\\tmp8ve566sk\\evaluation\\trajetorias_v1.json",
+      "bytes": 1502,
+      "sha256": "621d9fc65e9d406a67440840f008ab7022df2f181b4436c475d4accecbe586b1"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 167,
+      "sha256": "a950f283cbf2c7ff9579f1a74e8b2513b7ef97831e9de0c290a08a6481a15265"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\academia\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 267,
+      "sha256": "57bfdc17290dab33ec34ef7a19f425ecf0487e47a7efdc4de460eba40f22c8bc"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\academia\\__pycache__\\avaliacao.cpython-312.pyc",
+      "bytes": 7152,
+      "sha256": "f93bfba965948abfb99e0de7c6b5d9565bf349d05ed6b91824ce139c3152b6c4"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\academia\\__pycache__\\conceitos.cpython-312.pyc",
+      "bytes": 3660,
+      "sha256": "b628d425dfe95b9d6b1703aab0f2609ea8aaa690283bb153f3b61c853446d828"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\academia\\__pycache__\\demo.cpython-312.pyc",
+      "bytes": 10318,
+      "sha256": "caded3626359b83cb0ee9b9f34affe951d5e4f4891c41abd83649c90f93050e0"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\academia\\__pycache__\\execucao.cpython-312.pyc",
+      "bytes": 3259,
+      "sha256": "def2ffb518ab692cd152433c12c01b279ad90d5086332f2c9fc29b266d932a0b"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 279,
+      "sha256": "552bfe7321769083100da687c8eb31545dba9db73f54b86380a7f963fbd6bfba"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\apresentacao.cpython-312.pyc",
+      "bytes": 37073,
+      "sha256": "2c3a0785bcda9a8b21a7cbf3ac21e057d9f85a3a9ed814140acb74136f77e49b"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\conhecimento.cpython-312.pyc",
+      "bytes": 9245,
+      "sha256": "bf12cdd326f8f99267e2117d768f5b015dc476c3ef9eef842abc0c26d3b557c6"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\consulta_geral.cpython-312.pyc",
+      "bytes": 13427,
+      "sha256": "ab66d4929d8eeb14d4a81fb3762e7a0b9e06406f968de0e1db414841cd43322c"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\fabrica.cpython-312.pyc",
+      "bytes": 4512,
+      "sha256": "2f9e36b3ea1ed0849e00c5b561ce7cf94d4b60a21b616b389b3d13ab5e5f64a5"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\integrador.cpython-312.pyc",
+      "bytes": 14677,
+      "sha256": "1775324108530ee1c718b9e3d4cf1074966848c96a607b44ad78e19abe09ca5c"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\lotes.cpython-312.pyc",
+      "bytes": 5012,
+      "sha256": "6a1aeab76076821f3b01d4e06c0a19857fd6427b5f46e744baa24bd319c53cd0"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\planejamento.cpython-312.pyc",
+      "bytes": 2530,
+      "sha256": "ffbd252198776dc08a050636a7d402bb50085d68366d379fd0634482d571ab8f"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\protecao.cpython-312.pyc",
+      "bytes": 6316,
+      "sha256": "a9db688f82cb02035fe0528c162f9875f28eaf1b79eba2fb2913c19e5a865989"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\react.cpython-312.pyc",
+      "bytes": 4248,
+      "sha256": "0e86ca04d58beb474b48a66f584b0a546a399afe399e28df805d7cc6400adbc5"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\registros.cpython-312.pyc",
+      "bytes": 3565,
+      "sha256": "28e8f38c1abbd24c629ed3cc4d621c7623cb8b2e6317c403f2b59493a099c286"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\aplicacao\\__pycache__\\resumo_usuario.cpython-312.pyc",
+      "bytes": 21956,
+      "sha256": "6f9570f24e5a3428aaecb4584162ebd0d53b1a90cffe8659718d92ffd8c9d4f2"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\dominio\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 270,
+      "sha256": "0767c281c1aa8389623c83f016c638910cd53cfe36531c957f217aa0f6d0156b"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\dominio\\__pycache__\\consulta_geral.cpython-312.pyc",
+      "bytes": 3347,
+      "sha256": "3797463b308f173e2eb70f8eea1c7d41e243a2e2ef31cc350709ff9318c98d81"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\dominio\\__pycache__\\consultas.cpython-312.pyc",
+      "bytes": 16064,
+      "sha256": "ac07184ae754f2b7c7bbb1ada77d338ec8d5df19212544676b14f138ecb9f1dc"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\dominio\\__pycache__\\contratos.cpython-312.pyc",
+      "bytes": 3621,
+      "sha256": "8404f2b96d56fcd921534d0a3540e0b7afe14088663d5b323d1dc499fbe21022"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\dominio\\__pycache__\\periodos.cpython-312.pyc",
+      "bytes": 2099,
+      "sha256": "00bed73636254489304c95e3a55da6be770ac30cefe927f1d95fb9e2853fd7df"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\dominio\\__pycache__\\relevancia.cpython-312.pyc",
+      "bytes": 4422,
+      "sha256": "1e1e1169d4f0689c7c14a250e96acf651c708314b0c5efc9ef0db2a4a1651ecf"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\dominio\\__pycache__\\sinais_logs.cpython-312.pyc",
+      "bytes": 4118,
+      "sha256": "aa8b22f02488145d659c59faa525378d0d0cefbe09d953e370b9238ec3c907c9"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ferramentas\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 273,
+      "sha256": "9ee2ab0b7269111298bc020cfbe2b17f4de2d70b16e4316a44ce505c75803933"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ferramentas\\__pycache__\\diagnostico.cpython-312.pyc",
+      "bytes": 23166,
+      "sha256": "69b415dd7e08e82493d6ae3551002008265a4d71169695926c1e05d30f097618"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ferramentas\\__pycache__\\investigacoes.cpython-312.pyc",
+      "bytes": 5653,
+      "sha256": "b4d6c62cc4de91a3d6ed59c2bea24790aceb104a7d5f7652b433947717e5245b"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ferramentas\\__pycache__\\kubernetes.cpython-312.pyc",
+      "bytes": 10457,
+      "sha256": "c3a20f700219d2559f12a14347e3cc09b79f1c891b182d29e00b7706f6228fc0"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ferramentas\\__pycache__\\leitura_logs.cpython-312.pyc",
+      "bytes": 7517,
+      "sha256": "2ecb0dfb63adab58891ae65178c2029f0de602289cc673a7c13ce271a2057e6c"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\infraestrutura\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 265,
+      "sha256": "d2868059a08db55d007550cd5de86f2dd40ae549561f66a1648a16eb32f2a42a"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\infraestrutura\\__pycache__\\budgets.cpython-312.pyc",
+      "bytes": 2539,
+      "sha256": "ae7fbb6de7fbd37910541f19067a70ac911f14b8c9e90d933befd9166254c8e5"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\infraestrutura\\__pycache__\\caminhos.cpython-312.pyc",
+      "bytes": 448,
+      "sha256": "d89cf0e6a21d041473b7f0e1ed77b0213de5c557618bee9ca796b8770693f55b"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\infraestrutura\\__pycache__\\configuracao.cpython-312.pyc",
+      "bytes": 6723,
+      "sha256": "430c977839ccc6b8841d0207378507ee06c002192b5bb481522a7c97e5a66c56"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\infraestrutura\\__pycache__\\observabilidade.cpython-312.pyc",
+      "bytes": 5316,
+      "sha256": "26983682ba590cf2404e45593983b1db57f1de3151a702f4abaa4f192deefd8d"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\persistencia\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 257,
+      "sha256": "7beec96a1c371ee09f8ab3e2baab37bfaba17b2f11d2f64a528f97f4f55a4fad"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\persistencia\\__pycache__\\memoria.cpython-312.pyc",
+      "bytes": 6758,
+      "sha256": "ff8973080af129477f4f5b6a66278aa1c659b580bc69ca6fc76081ba5b5877e5"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\persistencia\\__pycache__\\migracoes.cpython-312.pyc",
+      "bytes": 2830,
+      "sha256": "5bbecd91a09ec8c803a7ca7b3d999605fec5554d69096460f147d5e1941b2b55"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\recuperacao\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 262,
+      "sha256": "24a6eb8eb1a4002b0d363328cc63eecd1eb38e707b6ebe4bb2d07658b1044b1c"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\recuperacao\\__pycache__\\comparacao.cpython-312.pyc",
+      "bytes": 5938,
+      "sha256": "98e401d03ad3e667f7015a4593cb5cc81c309a6bd7613b57c57680e232364b5f"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\recuperacao\\__pycache__\\evidencias.cpython-312.pyc",
+      "bytes": 11306,
+      "sha256": "d44e31646e5a4f4901cedaf12f68e18c60d3aabfa9feaf248d665cd38c516cb8"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\recuperacao\\__pycache__\\indice.cpython-312.pyc",
+      "bytes": 18701,
+      "sha256": "084c05617450cf8b90162ebd9ce186582681147f4a276916c7f8b79c32809e87"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\recuperacao\\__pycache__\\proveniencia.cpython-312.pyc",
+      "bytes": 5706,
+      "sha256": "681187f825e249522124556659c372f160e5645b817d649221b2c54c4c7ec4e9"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ui\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 258,
+      "sha256": "6d0235ef9d5afa241335d5cab6a4c5a7480e32781148335aec1122bf765322cc"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ui\\__pycache__\\avaliacoes.cpython-312.pyc",
+      "bytes": 8506,
+      "sha256": "4e47f6bfb73577b4b4c6a43837eacf5fac6e6fea4139973973faf655fd57ae68"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ui\\__pycache__\\consulta_geral.cpython-312.pyc",
+      "bytes": 6337,
+      "sha256": "070fdaded787699e0ca3f659a2bd28f83c128983aa93ffb1645786dab8df1285"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ui\\__pycache__\\funcionalidades.cpython-312.pyc",
+      "bytes": 19723,
+      "sha256": "56ddcf866dfd9f0fb423c658f9d3a64c7d832ded6a0b922bc4fdaa6598927c70"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ui\\__pycache__\\respostas.cpython-312.pyc",
+      "bytes": 31017,
+      "sha256": "19c5c1992d0e9c5ee7ce65afc3dcf17f4aeb5d27f4608e537e3407e4019fa683"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ui\\__pycache__\\sessao.cpython-312.pyc",
+      "bytes": 1880,
+      "sha256": "03758a576341a800490a1f0937a606aa66731aaf950f57c4185b0ab795105189"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\ui\\__pycache__\\web.cpython-312.pyc",
+      "bytes": 8669,
+      "sha256": "15d730a4c329dd6a85810e71dc4322af228d9c00f8862b7380fe8d54206d00d7"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\validacao\\__pycache__\\__init__.cpython-312.pyc",
+      "bytes": 261,
+      "sha256": "1c701cbcf5fa0dfa70dad27ce79f879f6b0141413ad9ffd928c86632e482e164"
+    },
+    {
+      "arquivo": "src\\kubeinsight\\validacao\\__pycache__\\analise.cpython-312.pyc",
+      "bytes": 30127,
+      "sha256": "7779b188d245237dc64956c94851473e19e0752b996c3483f5e6341075e2fedc"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_aplicacao_integrada.cpython-312.pyc",
+      "bytes": 17612,
+      "sha256": "b9ce3e6566a0d87148b260cec1decf0b7029e26bbad4f987b60c1443bded9341"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_apresentacao.cpython-312.pyc",
+      "bytes": 16465,
+      "sha256": "fb55d07abf02c08b16e5c8e8871c93dd6bd382e1a462f004c596e949e7b8e47a"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_consulta_geral.cpython-312.pyc",
+      "bytes": 18554,
+      "sha256": "e2e7e9bbedf2eb61944c06594953cc5f18c9eaf9b9b57573f6dc25e414a9c22c"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_consultas_naturais.cpython-312.pyc",
+      "bytes": 20555,
+      "sha256": "0431f3d908a48cec8c2453f2121296a6448a59f96a93ac020e37e2aee457afaa"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_detalhes_historicos.cpython-312.pyc",
+      "bytes": 11383,
+      "sha256": "ef52a7bc3dcd0e0e2330ff3afdaf189c7773dd0f77cf334ef539bbf4d07b1e24"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_diagnostico.cpython-312.pyc",
+      "bytes": 35331,
+      "sha256": "53bd87a9eb6101ee36ae6f6048810b1864cd6b9cc0fa8f50db38e000498acf74"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_interface.cpython-312.pyc",
+      "bytes": 9948,
+      "sha256": "284d4b1aec3e233869fbc1944a612ae0a6df65b3427461f9218728a473057be2"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_langsmith.cpython-312.pyc",
+      "bytes": 11775,
+      "sha256": "d087372296c429d8935c6af00467312143df43859ff376f1f8ac2d1485e33df0"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_linguagem_interface.cpython-312.pyc",
+      "bytes": 22094,
+      "sha256": "dc39931d51fae76bfaa52c70241ac1cfbbcd960cef706ca03d98eec3b771c8d7"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_operacao.cpython-312.pyc",
+      "bytes": 43634,
+      "sha256": "cb2b836ca875d289f683e43b506af5d227224399851ca92df5d1bd71562b983b"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_p0.cpython-312.pyc",
+      "bytes": 26207,
+      "sha256": "5e5f0d6aef17ba695673a2f5fb5c8d7d28847fff867321754d1084a6229b0106"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_periodos_logs.cpython-312.pyc",
+      "bytes": 13173,
+      "sha256": "49719f1bb7de5a85918b1c1565d34f16063bda18282fd54240e580742c26a79c"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_sinais_logs.cpython-312.pyc",
+      "bytes": 5943,
+      "sha256": "2031c16bc168b70eee9972bf84027e3ba1cc8e412ee06ce4ebdacb9efd046b16"
+    },
+    {
+      "arquivo": "tests\\__pycache__\\test_varredura_logs.cpython-312.pyc",
+      "bytes": 13274,
+      "sha256": "b7e008c56a971581a50a067e0f9ecf103de802f1229e3380be87e15a0ade297d"
+    }
+  ]
+}
