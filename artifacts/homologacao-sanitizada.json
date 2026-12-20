@@ -1,0 +1,78 @@
+{
+  "ambiente": "Homolog",
+  "modelo": "gpt-4o-mini",
+  "verificador": "mDeBERTa local",
+  "origem": "Kubernetes em modo de leitura, pods e métricas com identificadores substituídos",
+  "casos": [
+    {
+      "alias": "servico-a",
+      "inicio": "2026-12-18T01:11:23.725412+00:00",
+      "status": "validada",
+      "quantidades": {
+        "consultar_metricas": 1,
+        "consultar_pods": 1
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "consultar_metricas",
+          "ok"
+        ],
+        [
+          "consultar_pods",
+          "ok"
+        ]
+      ],
+      "faltantes": [],
+      "nli": "validada",
+      "erro": null,
+      "cpu": true,
+      "running": true,
+      "trace_id": "29ccf79a-6c9f-406b-ac95-586aa1e25dc9",
+      "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/694f8afc-f9bb-4663-a8bd-595935895eac/r/29ccf79a-6c9f-406b-ac95-586aa1e25dc9?trace_id=29ccf79a-6c9f-406b-ac95-586aa1e25dc9&start_time=2026-12-18T01:11:23.928518",
+      "execucoes": 46,
+      "erros": 0,
+      "entradas_saidas_visiveis": 0,
+      "tokens": 2308
+    },
+    {
+      "alias": "servico-b",
+      "inicio": "2026-12-18T01:11:46.305947+00:00",
+      "status": "validada",
+      "quantidades": {
+        "consultar_pods": 1,
+        "consultar_metricas": 1
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "consultar_pods",
+          "ok"
+        ],
+        [
+          "consultar_metricas",
+          "ok"
+        ]
+      ],
+      "faltantes": [],
+      "nli": "validada",
+      "erro": null,
+      "cpu": true,
+      "running": true,
+      "trace_id": "8ab14335-339e-4fa1-b8e2-d3f1ed1f28b2",
+      "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/694f8afc-f9bb-4663-a8bd-595935895eac/r/8ab14335-339e-4fa1-b8e2-d3f1ed1f28b2?trace_id=8ab14335-339e-4fa1-b8e2-d3f1ed1f28b2&start_time=2026-12-18T01:11:46.309958",
+      "execucoes": 46,
+      "erros": 0,
+      "entradas_saidas_visiveis": 0,
+      "tokens": 2184
+    }
+  ]
+}

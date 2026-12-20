@@ -1,0 +1,1295 @@
+{
+  "camada": "offline; NLI e LLM simulados",
+  "executado_em_utc": "2026-12-20T21:46:42.225249+00:00",
+  "testes": 321,
+  "falhas": 0,
+  "erros": 0,
+  "ignorados": 0,
+  "sucesso": true,
+  "casos": [
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_avaliacao_executa_todo_dataset_no_nucleo",
+      "status": "passou"
+    },
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_batch_e_stream_consultam_com_isolamento",
+      "status": "passou"
+    },
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_conhecimento_reutiliza_vetores_e_restaura_geracao",
+      "status": "passou"
+    },
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_conversation_chain_persiste_turnos_e_referencias",
+      "status": "passou"
+    },
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_front_navega_e_executa_novas_funcionalidades",
+      "status": "passou"
+    },
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_plano_lcel_equivale_ao_imperativo_e_escapa_json",
+      "status": "passou"
+    },
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_react_consulta_quatro_fontes_e_preserva_contexto",
+      "status": "passou"
+    },
+    {
+      "id": "test_aplicacao_integrada.AplicacaoIntegradaTests.test_registro_persiste_e_consulta_natural_filtra_o_servico",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_amostra_de_hoje_nao_parece_cobrir_o_dia_inteiro",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_ausencia_nao_vira_zero_reinicio",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_aviso_negado_nao_e_conclusao_proibida",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_bloqueio_sem_repeticao_correta_continua_pendente",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_chunks_repetidos_nao_sao_ocorrencias_novas",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_falha_nli_preserva_dados_e_avisa",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_falha_real_da_fonte_permanece_explicita",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_fonte_com_erro_nao_parece_consulta_vazia",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_generico_nao_propaga_mensagem_a_outro_id",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_hipoteses_e_sugestoes_sem_repeticao_ou_vazios",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_historico_nao_comprova_problema_atual",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_horario_exibe_utc_com_declaracao_da_origem",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_horarios_invalidos_nao_inventam_cobertura",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_leitura_parcial_nao_resolve_recorte_bloqueado",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_limitacao_da_amostra_aparece_uma_vez",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_mensagem_usa_a_referencia_concreta",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_metrica_zero_e_ausencia_sao_diferentes",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_recorte_bloqueado_e_corrigido_nao_deixa_pendencia",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_resumo_nao_expoe_hash_ou_json",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_sucesso_de_outra_ferramenta_nao_resolve_bloqueio",
+      "status": "passou"
+    },
+    {
+      "id": "test_apresentacao.ApresentacaoTests.test_warning_e_http_nao_sao_trocados",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_multiagente.JanelaRespostaTests.test_avaliador_detecta_amostra_antiga",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_multiagente.TestAvaliacaoMultiagente.test_detecta_divergencias_independentes",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_multiagente.TestAvaliacaoMultiagente.test_janela_padrao_da_investigacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_multiagente.TestAvaliacaoMultiagente.test_rejeita_entrada_livre",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_argumento_errado_e_leitura_parcial",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_chamadas_duplicadas_nao_cobrem_ferramenta_faltante",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_citacoes_detectam_fonte_alterada_e_nli_inclui_bloqueados",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_consulta_completa_e_dados_ausentes",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_diagnostico_confere_periodo_e_pod",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_esclarecimento_nao_e_falha_de_ferramentas",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_ferramenta_extra_e_detectada_mesmo_com_plano_completo",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_geral_conta_servicos_nao_consultados",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.MetricasOnlineTests.test_historico_confere_aplicacao_e_ambiente",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_cria_dataset_ausente_e_trata_criacao_concorrente",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_erro_de_execucao_tambem_e_avaliado_sem_esconder_excecao",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_falha_remota_preserva_resposta_e_metricas_locais",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_fila_nao_bloqueia_chat_e_excesso_fica_registrado",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_interface_mostra_metricas_e_links_do_envio_confirmado",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_leitura_rejeita_caminho_em_lugar_de_uuid",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_modos_usam_datasets_diferentes",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_publica_feedback_no_trace_correto_e_exemplo_sem_gabarito",
+      "status": "passou"
+    },
+    {
+      "id": "test_avaliacao_online.PublicacaoOnlineTests.test_sem_tracing_nao_coleta_e_avaliacao_desativada_nao_publica",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_auditoria_preserva_metadados_sem_logs",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_consulta_todos_com_mesmo_recorte_e_sem_modelo",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_datas_invalidas_e_relativas_exigem_esclarecimento",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_erro_em_um_servico_nao_apaga_os_demais",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_erro_nos_logs_e_estado_atual_sao_distinguidos",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_escopo_geral_nao_escolhe_ultimo_servico_para_pronome",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_frase_do_usuario_e_variantes_sao_gerais",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_historico_explicito_nao_vira_logs_do_cluster",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_intervalo_tem_datas_brasileiras_sem_herdar_sessao",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_leitura_parcial_pode_conter_erros",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_limite_de_servicos_lista_os_nao_verificados",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_nome_desconhecido_nao_autoriza_consulta_geral",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_nome_especifico_mantem_consulta_individual",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_pergunta_da_imagem_funciona_nas_duas_estrategias_sem_herdar_servico",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_prazo_global_sinaliza_servicos_que_nao_iniciaram",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_sem_registros_nao_vira_ausencia_de_erros_ou_estado_pronto",
+      "status": "passou"
+    },
+    {
+      "id": "test_consulta_geral.ConsultaGeralTests.test_servico_fora_do_cadastro_e_bloqueado_antes_da_leitura",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_acentos_espacos_e_selecao_mesmo_servico",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_alias_com_dois_servicos_ainda_e_ambiguo",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_alias_em_pedido_de_pod_nao_vira_nome_exato_incorreto",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_alias_nao_sobrepoe_selecao_conflitante",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_ativa_direciona_a_pods",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_dois_servicos_separados_continuam_ambiguos",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_erro_nesse_pod_recupera_sessao_sem_herdar_outro_servico",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_erro_nesse_pod_usa_servico_selecionado_sem_mapa_historico",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_erros_hoje_do_auth_sao_logs_operacionais",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_erros_recentes_nao_buscam_base_sem_periodo",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_esclarecimento_nao_vaza_entre_sessoes",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_esclarecimento_preserva_entidade_para_estado_em_seguida",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_frase_informal_do_usuario_busca_logs_de_hoje",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_historico_explicito_do_pod_nao_e_trocado_por_diagnostico",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_historico_explicito_hoje_nao_e_trocado_por_kubernetes",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_investigacoes_nao_e_resposta_sobre_estado",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_investigacoes_recentes_tambem_exigem_periodo",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_mudanca_para_worker_limpa_escopo_anterior",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_nome_de_aplicacao_ainda_e_aceito",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_nome_desconhecido_nao_vira_prefixo_cadastrado",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_pergunta_de_pagamento_chega_a_ferramenta_com_escopo_correto",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_problema_no_servico_de_pagamento_inicia_diagnostico",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_problemas_com_historico_explicito_mantem_base_historica",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_problemas_no_pod_reconhecem_predicados_e_plural",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_sem_mapa_nao_busca_auth_nem_outro_servico",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_servico_de_desconhecido_nao_herda_selecao_ou_sessao",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_servico_sem_worker_nao_e_selecionado_por_substring",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_variantes_de_estado",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_work_e_de_preco_preservam_servico_completo",
+      "status": "passou"
+    },
+    {
+      "id": "test_consultas_naturais.ConsultasNaturaisTests.test_work_email_reconhecido_somente_se_cadastrado",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_campos_vazios_nao_inventam_stack",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_catalogo_de_sintese_nao_leva_stack_ou_excecao_completa",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_chunks_duplicados_nao_duplicam_detalhes",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_contexto_do_agente_nao_recebe_detalhes",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_excecao_completa_preserva_excecao_interna_e_stack",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_id_igual_em_outro_ambiente_nao_recebe_detalhes",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_leitura_nao_modifica_arquivo_original",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_limites_de_tamanho_ficam_explicitos",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_mascara_credenciais_e_nao_carrega_dados_de_usuario",
+      "status": "passou"
+    },
+    {
+      "id": "test_detalhes_historicos.DetalhesHistoricosTests.test_mesma_mensagem_nao_mistura_detalhes_dos_registros",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_anterior_indisponivel_nao_e_vazio",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_erro_lista_nao_significa_zero_pods",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_estados_eventos_e_ambos_logs",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_evento_de_outro_uid_e_omitido",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_eventos_403_nao_apagam_logs",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_limite_paginado_do_sdk_atual_e_informado",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_limites_pods_containers_e_eventos",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_log_de_hoje_anterior_a_uma_hora_e_recuperado",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_logs_403_preservam_estado_e_eventos",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_mascaras_e_log_nao_interpretado",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_nome_exato_e_filtrado_antes_da_leitura",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_orcamento_total_limita_varredura_e_preserva_leitura_parcial",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_pod_desaparece_preserva_parcial",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_pod_ou_label_diferente_nao_leem_logs",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_prazo_total_impede_novas_leituras",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_resumo_distingue_estado_atual_de_anterior",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_resumo_parcial_nao_afirma_ausencia_de_eventos",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_resumo_sem_logs_nao_atesta_operacoes_do_servico",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_resumo_sem_status_nao_inventa_zero_reinicios",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_sem_reinicio_nao_solicita_log_anterior",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_sem_status_nao_inventa_reinicios",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_uid_trocado_descarta_logs_e_eventos",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoAPITests.test_vazio_informa_data_e_fuso_do_recorte",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_falha_parcial_visivel_na_resposta",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_investigue_nao_consulta_banco_nem_exige_mapeamento",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_logs_com_erros_nao_disparam_faiss",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_logs_ficam_no_coletor_nao_no_contexto_do_modelo",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_meia_noite_brasilia_nao_e_meia_noite_utc",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_nome_worker_log_nao_e_pedido_de_logs",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_pod_desconhecido_nao_usa_selecao_para_varrer_servico",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_pod_exato_vai_ao_argumento_protegido",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_resposta_antiga_conserva_recorte_original",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_separa_registros_salvos_de_acao_investigar",
+      "status": "passou"
+    },
+    {
+      "id": "test_diagnostico.DiagnosticoConversaTests.test_virada_do_dia_local_muda_inicio",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_edicao_apos_reabertura",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_eventos_e_tarefas",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_interface_aprovacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_mensagens_sobrepostas",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_mudanca_namespace_bloqueia",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_painel_da_segunda_disciplina",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_rejeitar_e_bloquear_replay",
+      "status": "passou"
+    },
+    {
+      "id": "test_governanca.TestGovernanca.test_varredura_geral_exige_autorizacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_interface.InterfaceTests.test_chat_executa_consulta_geral_e_reexibe_resultado",
+      "status": "passou"
+    },
+    {
+      "id": "test_interface.InterfaceTests.test_chat_web_preserva_contexto_e_reinicia_sessao",
+      "status": "passou"
+    },
+    {
+      "id": "test_interface.InterfaceTests.test_configuracao_preserva_a_raiz_apos_mover_os_modulos",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_react.TestGrafoReAct.test_coleta_pods_e_retorna_ao_modelo",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_interrupcao",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_janela",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_outro_processo",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_plano_acima_do_limite_nao_inicia_leituras",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_plano_combinado_e_continuacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_plano_invalido_nao_inicia_leituras",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_plano_restringe_escolha_apenas_com_uma_ferramenta",
+      "status": "passou"
+    },
+    {
+      "id": "test_langgraph_sessao.TestSessao.test_retoma_e_isola",
+      "status": "passou"
+    },
+    {
+      "id": "test_langsmith.LangSmithTests.test_agrupa_turnos_e_separa_usuarios_sessoes_e_modos",
+      "status": "passou"
+    },
+    {
+      "id": "test_langsmith.LangSmithTests.test_chat_envia_raiz_modelo_ferramenta_e_resposta",
+      "status": "passou"
+    },
+    {
+      "id": "test_langsmith.LangSmithTests.test_configuracao_le_env_e_preserva_variaveis_do_processo",
+      "status": "passou"
+    },
+    {
+      "id": "test_langsmith.LangSmithTests.test_consulta_geral_registra_ferramentas_sem_chamar_modelo",
+      "status": "passou"
+    },
+    {
+      "id": "test_langsmith.LangSmithTests.test_desativado_nao_envia_nem_com_variavel_global_ativa",
+      "status": "passou"
+    },
+    {
+      "id": "test_langsmith.LangSmithTests.test_esclarecimento_tambem_registra_resposta",
+      "status": "passou"
+    },
+    {
+      "id": "test_langsmith.LangSmithTests.test_falha_no_envio_do_trace_nao_interrompe_consulta",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_consumo_positivo_pequeno_nao_aparece_como_zero",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_diagnostico_indisponivel_nao_vira_investigacao_salva",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_esclarecimento_do_historico_nao_exige_vocabul\u00e1rio_tecnico",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_falha_de_leitura_nao_vira_ausencia_de_erros",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_falha_historica_tem_destaque_sem_mudar_estado_atual",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_front_esconde_opcoes_tecnicas_e_preserva_detalhes_sob_demanda",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_mensagem_tecnica_em_ingles_tem_explicacao_e_original_preservado",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_motivo_do_provedor_fica_limitado_a_ocorrencia_de_exemplo",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_pendencia_de_etapa_faltante_aparece_no_resumo_exportado",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_pendencia_explicita_fonte_sem_inventar_motivo",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_prontidao_desconhecida_nao_vira_confirmacao_de_funcionamento",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_rabbitmq_e_explicado_sem_alterar_fatos_ou_contar_incidentes",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_recusa_por_regra_nao_e_apresentada_como_falha_do_sistema",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_registros_anteriores_permanecem_identificados_como_anteriores",
+      "status": "passou"
+    },
+    {
+      "id": "test_linguagem_interface.LinguagemUsuarioTests.test_unidades_amigaveis_nao_inventam_porcentagem_de_capacidade",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.IndiceTests.test_conteudo_alterado_e_rollback",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.IndiceTests.test_integridade_e_path_traversal",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.IndiceTests.test_logs_novos_alterados_idempotentes",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.IndiceTests.test_metadados_reusam_vetor",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.IndiceTests.test_modelo_incompativel",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.IndiceTests.test_repeticao_nao_duplica",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.KubernetesTests.test_conversoes_originais",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.KubernetesTests.test_label_invalida",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.KubernetesTests.test_status_ausente_e_pod_terminando",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.KubernetesTests.test_timeout_e_api_negada",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.KubernetesTests.test_unidades_invalidas",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.ReutilizacaoFerramentasTests.test_buscas_historicas_diferentes_nao_sao_reutilizadas",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.ReutilizacaoFerramentasTests.test_default_omitido_reutiliza_coleta_sem_expor_logs",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.ReutilizacaoFerramentasTests.test_escopo_continua_protegido_apos_leitura",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.ReutilizacaoFerramentasTests.test_falha_e_parcial_permitem_nova_tentativa",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.ReutilizacaoFerramentasTests.test_novo_turno_faz_nova_leitura",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SQLiteTests.test_legado_nao_e_real",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SQLiteTests.test_migracao_rollback_sem_apagar_registros",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SQLiteTests.test_nao_cria_banco_vazio",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SQLiteTests.test_periodo_parametrizado",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SQLiteTests.test_schema_errado_e_erro",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SQLiteTests.test_sql_injection_parametrizada",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_ambiente_explicito_mesma_execucao",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_ambiguidade_e_desconhecidos",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_budget_interrompe_antes_da_chamada",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_chamada_repetida_do_agente_nao_duplica_investigacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_executor_valida_antes_de_responder",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_falha_llm_apos_api_preserva_observacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_ferramentas_oferecidas_so_do_turno_atual",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_guarda_escopo_antes_da_api",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_interface_conflitante_pede_esclarecimento",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_log_malicioso_nao_altera_ferramentas",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_mapeamento_vazio_nao_corresponde_a_toda_pergunta",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_memoria_janela_sem_perda_entidade",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_multiturno_e_reinicio",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_periodo_operacional_historico_nao_inventado",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_periodo_tipado",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_projecao_orquestracao_preserva_evidencia_completa",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_sem_nli_preserva_fatos",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_servico_sem_historico_admite_consulta_operacional",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_servico_sem_historico_nao_busca_todas_aplicacoes",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_sessoes_e_usuarios_isolados",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_troca_ambiente_limpa_periodo",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao.SessaoTests.test_troca_servico_limpa_ambiente",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao_homolog.OperacaoHomologTests.test_consulta_autorizada",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao_homolog.OperacaoHomologTests.test_filtra_identificadores_e_bloqueia_servico_vazio",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao_homolog.OperacaoHomologTests.test_rejeita_mudanca_de_escopo",
+      "status": "passou"
+    },
+    {
+      "id": "test_operacao_homolog.OperacaoHomologTests.test_sem_token",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ExtracaoTests.test_expansao_generica_nao_cruza_ids",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ExtracaoTests.test_marcador_no_meio_da_excecao",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ExtracaoTests.test_multiplos_paragrafos",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ExtracaoTests.test_status_http_explicito_nao_aceita_outro",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ExtracaoTests.test_vizinho_irrelevante_nao_vira_afirmacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.LimiteSimuladoTests.test_limite_par_com_especiais",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.LimiteSimuladoTests.test_revision_mutavel_rejeitada",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_cabecalho_nao_citavel",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_catalogo_excessivo",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_conflito_mesma_entidade_bloqueia_ambos",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_fonte_inventada_antes_nli",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_hash_nao_e_registro",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_hipotese_sugestao_livre_rejeitada",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_ids_livres_rejeitados",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_mensagens_separadas",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_nli_contexto_excessivo",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_nli_contradicao",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_nli_falha",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_nli_indisponivel",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_nli_invalido",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_nli_neutro",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_nli_soma_invalida",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_ocorrencias_distintas_nao_conflitam",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_premissa_sem_hash_e_aviso",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_recusa_interrupcao_schema_timeout",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_saude_nao_e_campo",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_selecao_incompleta_recebe_campos_das_fontes_disponiveis",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_sem_fonte_nao_e_sucesso",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_sem_nli_nao_chama_gerador",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_suporte_simulado",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_troca_conteudo_detectada",
+      "status": "passou"
+    },
+    {
+      "id": "test_p0.ProvenienciaTests.test_warning_422_diferente_error_500",
+      "status": "passou"
+    },
+    {
+      "id": "test_padroes.TestPadroes.test_bloqueio_antes_da_publicacao",
+      "status": "passou"
+    },
+    {
+      "id": "test_padroes.TestPadroes.test_consenso",
+      "status": "passou"
+    },
+    {
+      "id": "test_padroes.TestPadroes.test_fidelidade",
+      "status": "passou"
+    },
+    {
+      "id": "test_padroes.TestPadroes.test_roteia_por_cobertura",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.FiltroPeriodoTests.test_filtro_nao_atribui_linhas_sem_timestamp_ao_periodo",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.FiltroPeriodoTests.test_fim_futuro_e_limitado_a_coleta_e_fuso_e_exibido",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodoAPITests.test_api_recebe_inicio_pedido_sem_tail_e_filtra_fim",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodoAPITests.test_intervalo_invalido_nao_chama_api",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodosConsultaTests.test_continuacao_preserva_periodo_so_do_diagnostico",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodosConsultaTests.test_datas_invalidas_ou_invertidas_nao_viram_consulta_de_hoje",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodosConsultaTests.test_formatos_brasileiros_e_iso_funcionam_no_diagnostico",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodosConsultaTests.test_frase_do_usuario_preserva_dias_completos_em_brasilia",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodosConsultaTests.test_function_calling_e_react_transportam_as_datas",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodosConsultaTests.test_metricas_nao_sao_apresentadas_como_historicas",
+      "status": "passou"
+    },
+    {
+      "id": "test_periodos_logs.PeriodosConsultaTests.test_periodo_confirmado_chega_a_ferramenta_e_nao_pode_ser_trocado",
+      "status": "passou"
+    },
+    {
+      "id": "test_pgvector_recorte.RecortePGVector.test_aplicacao_em_branco",
+      "status": "passou"
+    },
+    {
+      "id": "test_pgvector_recorte.RecortePGVector.test_dia_inexistente",
+      "status": "passou"
+    },
+    {
+      "id": "test_pgvector_recorte.RecortePGVector.test_fim_malformado",
+      "status": "passou"
+    },
+    {
+      "id": "test_pgvector_recorte.RecortePGVector.test_intervalo_invertido_com_fusos",
+      "status": "passou"
+    },
+    {
+      "id": "test_pgvector_recorte.RecortePGVector.test_pergunta_em_branco",
+      "status": "passou"
+    },
+    {
+      "id": "test_pgvector_recorte.RecortePGVector.test_sem_fuso",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.FerramentaRankingTests.test_falha_na_busca_nao_vira_retorno_vazio",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.FerramentaRankingTests.test_ferramenta_usa_ranking_preserva_distancia_e_recorte",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_filtra_antes_de_formar_top3",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_mensagem_compartilhada_conserva_so_referencias_vinculadas_ao_seed",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_mensagem_fora_do_top3_vetorial_e_promovida_sem_id_especial",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_mesmo_id_de_registro_em_outro_ambiente_nao_e_a_mesma_ocorrencia",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_mesmo_registro_em_outra_aplicacao_nao_promove_mensagem",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_nao_expande_referencia_fora_do_limite",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_nao_repete_a_mesma_mensagem",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_rejeita_limites_invalidos",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_sem_documentos_e_sem_referencias_nao_faz_busca",
+      "status": "passou"
+    },
+    {
+      "id": "test_ranking_rag.RankingRAGTests.test_sem_mensagem_associada_preserva_contexto",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_coleta_parcial_nao_publica_negativa_global",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_container_e_instancia_nao_sao_misturados",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_dotnet_com_timestamp_e_cor_ansi",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_excecao_declarada_e_unhandled",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_json_nivel_error_e_critico",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_limite_indica_corte_sem_contar_incidentes",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_mencao_em_info_e_contagem_zero_nao_sao_erro",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_negativa_fica_restrita_a_amostra_e_formatos",
+      "status": "passou"
+    },
+    {
+      "id": "test_sinais_logs.SinaisLogsTests.test_serilog_com_relogio_e_timestamp_kubernetes",
+      "status": "passou"
+    },
+    {
+      "id": "test_supervisor.TestSupervisor.test_duas_delegacoes",
+      "status": "passou"
+    },
+    {
+      "id": "test_supervisor.TestSupervisor.test_falha_persistente",
+      "status": "passou"
+    },
+    {
+      "id": "test_supervisor.TestSupervisor.test_falha_transitoria",
+      "status": "passou"
+    },
+    {
+      "id": "test_supervisor.TestSupervisor.test_ferramenta_ausente",
+      "status": "passou"
+    },
+    {
+      "id": "test_supervisor.TestSupervisor.test_revisao_temporal",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_contagem_de_sinais_usa_varredura_e_nao_so_trecho_exibido",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_erro_da_api_nao_desaparece_antes_de_mil_linhas_info",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_falha_no_meio_do_fluxo_preserva_evidencia_e_fecha_conexao",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_intervalo_filtra_antes_de_classificar_erros",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_limite_de_bytes_fecha_resposta_e_marca_leitura_parcial",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_linha_enorme_nao_acumula_memoria_ou_cria_cobertura_completa",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_prazo_encerra_leitura_e_fecha_conexao",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_segredos_nao_sao_preservados_nos_sinais_ou_contexto",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_utf8_e_timestamp_podem_ser_divididos_entre_blocos",
+      "status": "passou"
+    },
+    {
+      "id": "test_varredura_logs.VarreduraLogsTests.test_varredura_sem_sinais_mostra_linhas_recentes",
+      "status": "passou"
+    }
+  ]
+}

@@ -83,10 +83,10 @@ def criar_ferramentas_demo():
                 dict(container='app',anterior=True,status='ok',texto='2026-01-01T00:00:00Z DUMMY: execução anterior')])
         from kubeinsight.ferramentas.diagnostico import periodo_logs, filtrar_logs_periodo
         periodo=periodo_logs(inicio_utc,fim_utc)
-        if periodo['tipo']=='intervalo':
-            for log in p['logs']:
-                recebido=log['texto'];log.update(filtrar_logs_periodo(recebido,periodo))
-                log['status']='ok' if log['texto'] else 'sem_linhas_no_periodo'
+        limites = {**periodo, 'fim_utc': periodo.get('fim_utc', periodo['referencia_utc'])}
+        for log in p['logs']:
+            log.update(filtrar_logs_periodo(log['texto'], limites))
+            log['status']='ok' if log['texto'] else 'sem_linhas_no_periodo'
         return dict(**base(),servico=servico,quantidade=1,pods=[p],parcial=False,erros=[],janela_logs=periodo,
             limitacoes=['DUMMY: logs e eventos fictícios; não representam um incidente real.'])
     return [consultar_pods,consultar_metricas,buscar_erros_historicos,consultar_investigacoes,investigar_pods]

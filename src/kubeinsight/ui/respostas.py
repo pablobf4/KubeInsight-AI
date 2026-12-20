@@ -22,6 +22,23 @@ def renderizar_resposta(resultado,chave):
     st.subheader(resumo['servico'])
     if resumo['modo']=='demo':
         st.caption('Exemplo com dados fictícios')
+    if resultado.get('coordenacao'):
+        parecer = resultado['coordenacao']
+        st.caption('Supervisor → ' + ' → '.join(e['agente'] for e in parecer['eventos']) + ' → supervisor')
+        st.info(parecer['conclusao'])
+        consenso = parecer.get('consenso_memoria')
+        if consenso and any(v['favoravel'] for v in consenso['votos'].values()):
+            with st.expander('Como a hipótese de memória foi avaliada'):
+                st.write(f"Apoio ponderado à priorização da hipótese: {consenso['apoio']:.0%}. "
+                         "O limiar é 60%. O percentual não mede a probabilidade da causa.")
+                for agente, voto in consenso['votos'].items():
+                    rotulo = 'Diagnóstico' if agente == 'diagnostico' else 'Auditor temporal'
+                    decisao = 'priorizar' if voto['favoravel'] else 'não priorizar'
+                    st.write(f"{rotulo} · peso {voto['peso']} · {decisao}")
+        if parecer.get('fidelidade', {}).get('decisao') == 'parcial':
+            st.warning('A auditoria identificou uma parte do pedido sem cobertura completa.')
+        with st.expander('Delegações e revisão das evidências'):
+            st.json(parecer)
     if resumo['incompleto']:
         st.warning('Algumas informações não puderam ser consultadas. Este resultado está incompleto.')
         for texto in resumo['pendencias'][:3]:
@@ -261,7 +278,7 @@ def renderizar_detalhes(resultado,chave):
             st.caption('Uma tentativa com argumentos incorretos foi bloqueada e corrigida antes da conclusão. Ela permanece na trajetória abaixo e não representa uma fonte indisponível.')
         st.caption(f"Verificação: {estado['aprovadas']} afirmação(ões) com suporte estimado; {estado['bloqueadas']} omitida(s) pelos controles. Os escores não garantem verdade.")
         st.write('Fontes consultadas: '+', '.join(NOMES_FONTES.get(n,n) for n in v['fontes']))
-        st.json({k:resultado.get(k) for k in ('run_id','modo','escopo','roteamento','estrategia_agente','trajetoria','consultas_faltantes','auditoria')})
+        st.json({k:resultado.get(k) for k in ('run_id','modo','escopo','roteamento','estrategia_agente','plano','trajetoria','consultas_faltantes','auditoria')})
         if estado['motivos_bloqueio']:st.write(estado['motivos_bloqueio'])
         st.json(estado['detalhes'])
         st.text_area('Relatório técnico completo',resultado.get('resposta_tecnica',''),height=230,key='tecnico-'+chave,disabled=True)

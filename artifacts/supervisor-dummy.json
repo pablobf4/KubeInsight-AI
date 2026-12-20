@@ -1,0 +1,289 @@
+{
+  "modo": "DUMMY sem NLI",
+  "casos": [
+    {
+      "pergunta": "Consulte pods, métricas, erros e investigações do auth em Homolog",
+      "estrategia": "supervisor",
+      "falha_simulada": false,
+      "faltantes": [],
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_pods",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        },
+        {
+          "ferramenta": "consultar_metricas",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        },
+        {
+          "ferramenta": "buscar_erros_historicos",
+          "argumentos": {
+            "aplicacao": "LicitaSoft.Auth",
+            "ambiente": "Homolog",
+            "inicio_utc": "",
+            "fim_utc": ""
+          },
+          "status": "ok"
+        },
+        {
+          "ferramenta": "consultar_investigacoes",
+          "argumentos": {
+            "servico": "auth",
+            "limite": 5,
+            "inicio_utc": "",
+            "fim_utc": ""
+          },
+          "status": "ok"
+        }
+      ],
+      "coordenacao": {
+        "eventos": [
+          {
+            "agente": "kubernetes",
+            "ferramentas": [
+              "consultar_pods",
+              "consultar_metricas"
+            ],
+            "referencias": [
+              1,
+              2
+            ]
+          },
+          {
+            "agente": "historico",
+            "ferramentas": [
+              "buscar_erros_historicos",
+              "consultar_investigacoes"
+            ],
+            "referencias": [
+              3,
+              4
+            ]
+          },
+          {
+            "agente": "diagnostico"
+          },
+          {
+            "agente": "auditor",
+            "faltantes": [],
+            "acao": "manter"
+          }
+        ],
+        "evidencias": [
+          {
+            "ref": 1,
+            "ferramenta": "consultar_pods",
+            "status": "ok",
+            "sinais": []
+          },
+          {
+            "ref": 2,
+            "ferramenta": "consultar_metricas",
+            "status": "ok",
+            "sinais": []
+          },
+          {
+            "ref": 3,
+            "ferramenta": "buscar_erros_historicos",
+            "status": "ok",
+            "sinais": []
+          },
+          {
+            "ref": 4,
+            "ferramenta": "consultar_investigacoes",
+            "status": "ok",
+            "sinais": []
+          }
+        ],
+        "revisado": false,
+        "conclusao": "A coleta descreve o recorte solicitado. A causa permanece em aberto."
+      }
+    },
+    {
+      "pergunta": "Investigue o pod do auth em Homolog",
+      "estrategia": "supervisor",
+      "falha_simulada": false,
+      "faltantes": [],
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "investigar_pods",
+          "argumentos": {
+            "servico": "auth",
+            "pod": "",
+            "inicio_utc": "",
+            "fim_utc": ""
+          },
+          "status": "ok"
+        }
+      ],
+      "coordenacao": {
+        "eventos": [
+          {
+            "agente": "kubernetes",
+            "ferramentas": [
+              "investigar_pods"
+            ],
+            "referencias": [
+              1
+            ]
+          },
+          {
+            "agente": "diagnostico"
+          },
+          {
+            "agente": "auditor",
+            "faltantes": [],
+            "acao": "revisar"
+          }
+        ],
+        "evidencias": [
+          {
+            "ref": 1,
+            "ferramenta": "investigar_pods",
+            "status": "ok",
+            "sinais": [
+              {
+                "periodo": "atual",
+                "motivo": "CrashLoopBackOff"
+              },
+              {
+                "periodo": "anterior",
+                "motivo": "OOMKilled"
+              }
+            ]
+          }
+        ],
+        "revisado": true,
+        "conclusao": "Há registro de OOMKilled em uma execução anterior. Esse registro isolado não estabelece a causa do incidente atual."
+      }
+    },
+    {
+      "pergunta": "Consulte pods e métricas do auth em Homolog",
+      "estrategia": "langgraph",
+      "falha_simulada": true,
+      "faltantes": [
+        "consultar_pods"
+      ],
+      "status": "parcial",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_pods",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "erro"
+        },
+        {
+          "ferramenta": "consultar_metricas",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        }
+      ],
+      "coordenacao": {}
+    },
+    {
+      "pergunta": "Consulte pods e métricas do auth em Homolog",
+      "estrategia": "supervisor",
+      "falha_simulada": true,
+      "faltantes": [],
+      "status": "inconclusiva",
+      "trajetoria": [
+        {
+          "ferramenta": "consultar_pods",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "erro"
+        },
+        {
+          "ferramenta": "consultar_metricas",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        },
+        {
+          "ferramenta": "consultar_pods",
+          "argumentos": {
+            "servico": "auth"
+          },
+          "status": "ok"
+        }
+      ],
+      "coordenacao": {
+        "eventos": [
+          {
+            "agente": "kubernetes",
+            "ferramentas": [
+              "consultar_pods",
+              "consultar_metricas"
+            ],
+            "referencias": [
+              1,
+              2
+            ]
+          },
+          {
+            "agente": "diagnostico"
+          },
+          {
+            "agente": "auditor",
+            "faltantes": [
+              "consultar_pods"
+            ],
+            "acao": "reconsultar"
+          },
+          {
+            "agente": "kubernetes",
+            "ferramentas": [
+              "consultar_pods"
+            ],
+            "referencias": [
+              3
+            ]
+          },
+          {
+            "agente": "diagnostico"
+          },
+          {
+            "agente": "auditor",
+            "faltantes": [],
+            "acao": "manter"
+          }
+        ],
+        "evidencias": [
+          {
+            "ref": 1,
+            "ferramenta": "consultar_pods",
+            "status": "erro",
+            "sinais": []
+          },
+          {
+            "ref": 2,
+            "ferramenta": "consultar_metricas",
+            "status": "ok",
+            "sinais": []
+          },
+          {
+            "ref": 3,
+            "ferramenta": "consultar_pods",
+            "status": "ok",
+            "sinais": []
+          }
+        ],
+        "revisado": false,
+        "conclusao": "A coleta descreve o recorte solicitado. A causa permanece em aberto."
+      }
+    }
+  ]
+}

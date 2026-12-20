@@ -1,15 +1,32 @@
 # KubeInsight AI
 
+## Segunda entrega | LangGraph e sistemas multiagente
+
+Consulte o [relatório técnico](relatorio-video/pdf/pablo_caricio_de_barros_ai-agents_langgraph-multiagent.pdf),
+a [matriz dos 29 critérios](docs/langgraph/plano.md), o [roteiro da defesa](docs/langgraph/defesa.md)
+e as [instruções de avaliação](docs/langgraph/producao.md).
+
+Com Python 3.12 em um ambiente virtual, execute `python -m pip install -r requirements-producao.txt -r requirements-ui.txt`
+e depois `python scripts/defesa_langgraph.py` para abrir a demonstração DUMMY.
+
+### Arquivos da segunda entrega no GitHub
+
+- [Vídeo da demonstração em ZIP](relatorio-video/video/Etapa2/26-11-10-18-36-54.zip) — baixe e extraia o MP4.
+- [Pacote de código, relatório e evidências](output/kubeinsight-langgraph-multiagent.zip)
+- [Execução monitorada com Kubernetes de homologação](artifacts/operacao-homolog.json)
+
+## Primeira entrega | Agente LangChain
+
 Assistente local para consultar Kubernetes, logs históricos e investigações
 registradas, com funcionalidades e avaliações da disciplina integradas ao aplicativo.
 Autor: Pablo Caricio de Barros.
 
-## Entrega para avaliação
+### Entrega para avaliação
 
 Comece pelo [guia de correção](docs/guia-correcao.md), pelo
 [relatório técnico](docs/relatorio-tecnico.md) ou pelo
 [relatório em PDF](relatorio-video/pdf/pablo_caricio_de_barros_ai-agents_langchain-agents.pdf).
-O [vídeo do trabalho (ZIP)](relatorio-video/video/2026-11-10%2016-59-59.zip)
+O [vídeo do trabalho (ZIP)](relatorio-video/video/Etapa1/2026-11-10%2016-59-59.zip)
 está incluído via Git LFS: abra o arquivo e clique em **Download** para baixar
 e extrair o MP4. Para cloná-lo junto com o projeto, instale Git LFS e execute
 `git lfs pull` após o clone.

@@ -23,6 +23,8 @@ class LinguagemUsuarioTests(unittest.TestCase):
     def test_rabbitmq_e_explicado_sem_alterar_fatos_ou_contar_incidentes(self):
         r=self.resultado()
         pod=r['visao']['diagnosticos'][0]['pods'][0]
+        # Esta amostra de RabbitMQ substitui integralmente o log da demonstração.
+        pod['logs'][0] = dict(container='app', anterior=False, status='ok')
         pod['logs'][0]['texto']='\n'.join(
             f'2026-10-28T08:13:2{i}Z RabbitMQ.Client.Exceptions.BrokerUnreachableException: endpoint indisponível'
             for i in range(3))

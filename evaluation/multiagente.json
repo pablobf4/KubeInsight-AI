@@ -1,0 +1,7 @@
+[
+  {"id":"pods","pergunta":"Consulte pods do auth em Homolog","fato":"auth-dummy","rota":["kubernetes","diagnostico","auditor"],"ferramentas":["consultar_pods"],"acao":"manter"},
+  {"id":"historico","pergunta":"Consulte erros históricos do auth em Homolog","fato":"Senha inválida","rota":["historico","diagnostico","auditor"],"ferramentas":["buscar_erros_historicos"],"acao":"manter"},
+  {"id":"mista","pergunta":"Consulte pods, métricas, erros e investigações do auth em Homolog","fato":"Senha inválida","rota":["kubernetes","historico","diagnostico","auditor"],"ferramentas":["consultar_pods","consultar_metricas","buscar_erros_historicos","consultar_investigacoes"],"acao":"manter"},
+  {"id":"revisao","pergunta":"Investigue o pod do auth em Homolog","fato":"execução anterior","rota":["kubernetes","diagnostico","auditor"],"ferramentas":["investigar_pods"],"acao":"revisar"},
+  {"id":"recuperacao","pergunta":"Consulte pods e métricas do auth em Homolog","fato":"auth-dummy","rota":["kubernetes","diagnostico","auditor","kubernetes","diagnostico","auditor"],"ferramentas":["consultar_pods","consultar_metricas","consultar_pods"],"acao":"manter"}
+]

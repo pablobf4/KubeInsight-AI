@@ -1,0 +1,6 @@
+-r requirements-langgraph.txt
+langserve==0.3.3
+fastapi==0.168.1
+sse-starlette==3.8.0
+uvicorn==0.54.0
+psycopg[binary]==3.3.10

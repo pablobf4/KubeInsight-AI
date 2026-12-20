@@ -20,6 +20,7 @@ class ResultadoDetalhado(unittest.TextTestResult):
     # [apoio às rubricas] Registra erro de execução separadamente de falha de asserção.
     def addError(self,test,err):super().addError(test,err);self.casos.append(dict(id=test.id(),status='erro'))
 r=unittest.TextTestRunner(verbosity=2,resultclass=ResultadoDetalhado).run(suite)
-out=raiz/'artifacts'/'testes-offline.json';out.parent.mkdir(exist_ok=True)
+out=raiz/'artifacts'/('testes-langgraph.json' if '--langgraph' in sys.argv else 'testes-offline.json')
+out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps(dict(camada='offline; NLI e LLM simulados',executado_em_utc=datetime.now(timezone.utc).isoformat(),testes=r.testsRun,falhas=len(r.failures),erros=len(r.errors),ignorados=len(r.skipped),sucesso=r.wasSuccessful(),casos=r.casos),indent=2),encoding='utf-8')
 sys.exit(0 if r.wasSuccessful() else 1)

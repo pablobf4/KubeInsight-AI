@@ -1,0 +1,153 @@
+{
+  "modo": "DUMMY sem NLI",
+  "pergunta": "Investigue o pod do auth em Homolog",
+  "eventos": [
+    {
+      "etapa": "tarefa",
+      "agente": "kubernetes",
+      "tarefa": "8208a17468a246b599745e1349d65f91",
+      "estado": "submitted"
+    },
+    {
+      "etapa": "tarefa",
+      "agente": "kubernetes",
+      "tarefa": "8208a17468a246b599745e1349d65f91",
+      "estado": "working"
+    },
+    {
+      "etapa": "tarefa",
+      "agente": "kubernetes",
+      "tarefa": "8208a17468a246b599745e1349d65f91",
+      "estado": "completed"
+    },
+    {
+      "etapa": "diagnostico"
+    },
+    {
+      "etapa": "auditoria",
+      "acao": "revisar",
+      "faltantes": []
+    },
+    {
+      "etapa": "composicao"
+    }
+  ],
+  "status": "inconclusiva",
+  "coordenacao": {
+    "eventos": [
+      {
+        "agente": "kubernetes",
+        "ferramentas": [
+          "investigar_pods"
+        ],
+        "referencias": [
+          1
+        ],
+        "a2a": {
+          "cartao": {
+            "protocolVersion": "0.3.0",
+            "name": "kubernetes",
+            "version": "1.0.0",
+            "description": "Leituras protegidas de kubernetes",
+            "url": "local://kubernetes",
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "skills": [
+              {
+                "id": "investigar_pods",
+                "name": "investigar_pods",
+                "description": "Executa investigar_pods",
+                "tags": [
+                  "kubernetes"
+                ]
+              }
+            ]
+          },
+          "mensagem": "e093979f61de49019b2f2a61329d06a3",
+          "tarefa": {
+            "kind": "task",
+            "id": "8208a17468a246b599745e1349d65f91",
+            "contextId": "f45047c83dc74979afa826f189e01515",
+            "status": {
+              "state": "completed"
+            },
+            "artifacts": [
+              {
+                "artifactId": "14f6f99f024942cf92347282a5fb3553",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "referencias": [
+                        1
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "estados": [
+            "submitted",
+            "working",
+            "completed"
+          ]
+        }
+      },
+      {
+        "agente": "diagnostico"
+      },
+      {
+        "agente": "auditor",
+        "faltantes": [],
+        "acao": "revisar"
+      }
+    ],
+    "evidencias": [
+      {
+        "ref": 1,
+        "ferramenta": "investigar_pods",
+        "status": "ok",
+        "sinais": [
+          {
+            "periodo": "atual",
+            "motivo": "CrashLoopBackOff"
+          },
+          {
+            "periodo": "anterior",
+            "motivo": "OOMKilled"
+          }
+        ]
+      }
+    ],
+    "revisado": true,
+    "conclusao": "Há registro de OOMKilled em uma execução anterior. Esse registro isolado não estabelece a causa do incidente atual."
+  },
+  "decisao_humana": {
+    "id": "ae07500d0dcedaf3b227c3144c5862be",
+    "thread": "b2763527ce54ac1b2322e56e105e530c19c84bc0ae4665d6348dc0355ffa69c6",
+    "data": "2026-12-14T23:36:00.776309+00:00",
+    "acao": "aprovar",
+    "run_id": "c2a8bef9-a332-46ea-b564-3cd407b31d5e",
+    "status": "inconclusiva"
+  },
+  "trajetoria": [
+    {
+      "ferramenta": "investigar_pods",
+      "argumentos": {
+        "servico": "auth",
+        "pod": "",
+        "inicio_utc": "",
+        "fim_utc": ""
+      },
+      "status": "ok"
+    }
+  ]
+}

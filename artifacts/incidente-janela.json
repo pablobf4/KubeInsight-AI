@@ -1,0 +1,20 @@
+{
+  "antes": {
+    "trace": "18ea6cac-27df-46da-8e27-82beb0131caf",
+    "data": "2026-12-15T08:47:49.828038+00:00",
+    "experimento": "supervisor-langserve-3664f73d",
+    "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/2da9616d-98e5-47f2-adab-5f9e82f67a5c/r/18ea6cac-27df-46da-8e27-82beb0131caf?trace_id=18ea6cac-27df-46da-8e27-82beb0131caf&start_time=2026-12-15T08:47:49.828038",
+    "trecho": "Investigação do Kubernetes · logs desde 15/12/2026 00:00 (horário de Brasília)\n1 pod(s) retornado(s): 1 em Running e 0 com prontidão confirmada. Reinicializações registradas: 2. Estado atual — motivos registrados: CrashLoopBackOff. Estado anterior — motivos registrados: OOMKilled. Logs atuais disponíveis em 1 container(s): 1 linha(s) nas amostras desde 15/12/2026 00:00 (horário de Brasília). Horários presentes na amostra: 31/12/2025 21:00:00.000000 a 31/12/2025 21:00:00.000000 (horário de Brasília). Isso não comprova cobertura contínua do período solicitado. ",
+    "coerente": false,
+    "status": "inconclusiva"
+  },
+  "depois": {
+    "trace": "21cf1a0e-cc52-4fe1-a82f-266c29c59d3a",
+    "data": "2026-12-18T00:08:54.830732+00:00",
+    "experimento": "supervisor-langserve-e88ce46e",
+    "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/2da9616d-98e5-47f2-adab-5f9e82f67a5c/r/21cf1a0e-cc52-4fe1-a82f-266c29c59d3a?trace_id=21cf1a0e-cc52-4fe1-a82f-266c29c59d3a&start_time=2026-12-18T00:08:54.830732",
+    "trecho": "Investigação do Kubernetes · logs desde 17/12/2026 00:00 (horário de Brasília)\n1 pod(s) retornado(s): 1 em Running e 0 com prontidão confirmada. Reinicializações registradas: 2. Estado atual — motivos registrados: CrashLoopBackOff. Estado anterior — motivos registrados: OOMKilled. Nenhuma linha com timestamp no intervalo solicitado foi encontrada na amostra retornada; isso não comprova ausência de registros fora da amostra. ",
+    "coerente": true,
+    "status": "inconclusiva"
+  }
+}

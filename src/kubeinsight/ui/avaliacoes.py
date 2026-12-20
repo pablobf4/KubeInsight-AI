@@ -1,5 +1,6 @@
 """Avaliação, evidências datadas e navegação dos critérios dentro do aplicativo."""
 import json
+import re
 
 import streamlit as st
 
@@ -12,6 +13,10 @@ from kubeinsight.ui.funcionalidades import mostrar_erro, mostrar_implementacao
 # [R5.1, R5.5, R5.6] Apresenta execução do dataset e evidencia separadamente NLI local e resultados históricos externos.
 def renderizar_avaliacoes(config):
     st.header('Avaliações e rubricas')
+    if config.estrategia_agente in ('langgraph', 'plan_execute', 'supervisor'):
+        renderizar_langgraph()
+        if not st.toggle('Mostrar também as avaliações da primeira disciplina'):
+            return
     renderizar_avaliacoes_online(config)
     st.subheader('Avaliação offline do dataset')
     st.write('Execute os casos do dataset e confira ferramentas, argumentos, cobertura e conclusões proibidas.')
@@ -53,6 +58,34 @@ def renderizar_avaliacoes(config):
         else:
             st.info('Esta evidência não está disponível nesta instalação.')
     renderizar_rubricas()
+
+
+def renderizar_langgraph():
+    st.subheader('LangGraph · avaliação multiagente')
+    pasta = RAIZ_PROJETO / 'artifacts'
+    arquivo = pasta / 'multiagente-local.json'
+    if arquivo.is_file():
+        dados = json.loads(arquivo.read_text(encoding='utf8'))
+        st.caption('Ensaio HTTP local com ferramentas fictícias e NLI desativado. As notas medem o contrato do cenário.')
+        st.dataframe([{'Caso': r['caso'], 'Resposta': r['notas']['resposta'],
+                       'Passo': r['notas']['passo'], 'Trajetória': r['notas']['trajetoria'],
+                       'Síntese': r['status']} for r in dados['resultados']], hide_index=True)
+    plano = (RAIZ_PROJETO / 'docs/langgraph/plano.md').read_text(encoding='utf8')
+    linhas = re.findall(r'^\| (\d\.\d) \| (\w+) \| (.*?) \| (.*?) \|$', plano, re.M)
+    nomes = {'T': 'Testado', 'Documentado': 'Documentado', 'P': 'Parcial', 'A': 'Em aberto'}
+    st.subheader(f'Conferência dos {len(linhas)} critérios')
+    st.dataframe([{'Critério': n, 'Estado': nomes[estado],
+                   'Evidência': re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', texto)}
+                  for n, estado, _, texto in linhas], hide_index=True)
+    for titulo, nome in [('Decisão humana', 'checkpoint-humano-dummy.json'),
+                         ('Consenso e roteamento', 'padroes-dummy.json'),
+                         ('LangGraph e CrewAI', 'auditores.json')]:
+        if (pasta / nome).is_file():
+            with st.expander(titulo):
+                st.json(json.loads((pasta / nome).read_text(encoding='utf8')))
+    pdf = RAIZ_PROJETO / 'output/pdf/pablo_caricio_de_barros_ai-agents_langgraph-multiagent.pdf'
+    if pdf.is_file():
+        st.download_button('Baixar relatório LangGraph', pdf.read_bytes(), file_name=pdf.name, mime='application/pdf')
 
 
 def renderizar_avaliacoes_online(config):

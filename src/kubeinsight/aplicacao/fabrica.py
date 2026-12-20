@@ -10,7 +10,7 @@ def criar_conversa(config,*,usar_nli=True):
 
     config.validar()
     if config.modo=='real':
-        if not os.getenv('OPENAI_API_KEY'): raise ValueError('Configure OPENAI_API_KEY localmente no .env; não envie no chat.')
+        if not os.getenv('OPENAI_API_KEY'): raise ValueError('Configure OPENAI_API_KEY localmente')
         from langchain_openai import ChatOpenAI
         from kubeinsight.ferramentas.kubernetes import criar_ferramentas_kubernetes
         from kubeinsight.ferramentas.rag import criar_ferramenta_rag
@@ -27,7 +27,16 @@ def criar_conversa(config,*,usar_nli=True):
         ferramentas=[]
         try:ferramentas.extend(criar_ferramentas_kubernetes(config.contexto,config.namespace,timeout=config.timeout))
         except Exception as erro:ferramentas.extend(indisponiveis(['consultar_pods','consultar_metricas','investigar_pods'],erro))
-        try:ferramentas.append(criar_ferramenta_rag(config.raiz/config.indice,confiar_indice=config.confiar_indice,caminho_origem=config.raiz/'data/raw/logs_erros.json'))
+        try:
+            if os.getenv("KUBEINSIGHT_VECTOR_STORE", "faiss") == "pgvector":
+                from langchain_openai import OpenAIEmbeddings
+                from kubeinsight.persistencia.pgvector import criar_ferramenta_pgvector
+                modelo_vetor = os.environ["KUBEINSIGHT_EMBEDDING_MODEL"]
+                ferramentas.append(criar_ferramenta_pgvector(
+                    os.environ["KUBEINSIGHT_PG_GENERATION"], modelo_vetor,
+                    OpenAIEmbeddings(model=modelo_vetor, request_timeout=config.timeout, max_retries=0)))
+            else:
+                ferramentas.append(criar_ferramenta_rag(config.raiz/config.indice,confiar_indice=config.confiar_indice,caminho_origem=config.raiz/'data/raw/logs_erros.json'))
         except Exception as erro:ferramentas.extend(indisponiveis(['buscar_erros_historicos'],erro))
         try:ferramentas.append(criar_ferramenta_investigacoes(config.raiz/'data/kubeinsight.db'))
         except Exception as erro:ferramentas.extend(indisponiveis(['consultar_investigacoes'],erro))

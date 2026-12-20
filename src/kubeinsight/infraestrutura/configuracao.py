@@ -57,7 +57,8 @@ class Configuracao:
         """Rejeita modo/escopo/budgets inválidos; não imprime configurações secretas."""
         import re
         if self.modo not in ('demo','real'): raise ValueError('Modo deve ser demo ou real.')
-        if self.estrategia_agente not in ('tools','react'): raise ValueError('Estratégia deve ser tools ou react.')
+        if self.estrategia_agente not in ('tools','react','langgraph','plan_execute','supervisor'):
+            raise ValueError('Estratégia deve ser tools, react, langgraph, plan_execute ou supervisor.')
         if not self.namespace or not self.servicos or not self.ambientes: raise ValueError('Configure namespace, serviços e ambientes históricos.')
         # Valor vazio significa serviço operacional sem aplicação histórica
         # confirmada. Nunca equivale a uma busca histórica sem filtro.

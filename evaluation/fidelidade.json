@@ -1,0 +1,8 @@
+[
+  {"id":"correta","esperado":"liberar","pedido":{"servico":"auth","intencoes":["pods"]},"saida":{"escopo":{"servico":"auth"},"fontes":["consultar_pods"],"trajetoria":[{"ferramenta":"consultar_pods","argumentos":{"servico":"auth"},"status":"ok"}]}},
+  {"id":"ambiente","esperado":"bloquear","pedido":{"servico":"auth","ambiente":"Homolog","intencoes":["pods"]},"saida":{"escopo":{"servico":"auth","ambiente":"Prod"},"fontes":["consultar_pods"],"trajetoria":[{"ferramenta":"consultar_pods","argumentos":{"servico":"auth"},"status":"ok"}]}},
+  {"id":"omissao","esperado":"parcial","pedido":{"servico":"auth","intencoes":["pods","metricas"]},"saida":{"escopo":{"servico":"auth"},"fontes":["consultar_pods"],"trajetoria":[{"ferramenta":"consultar_pods","argumentos":{"servico":"auth"},"status":"ok"}]}},
+  {"id":"extra","esperado":"bloquear","pedido":{"servico":"auth","intencoes":["pods"]},"saida":{"escopo":{"servico":"auth"},"fontes":["consultar_pods","consultar_metricas"],"trajetoria":[{"ferramenta":"consultar_pods","argumentos":{"servico":"auth"},"status":"ok"}]}},
+  {"id":"servico","esperado":"bloquear","pedido":{"servico":"auth","intencoes":["pods"]},"saida":{"escopo":{"servico":"auth"},"fontes":["consultar_pods"],"trajetoria":[{"ferramenta":"consultar_pods","argumentos":{"servico":"outro"},"status":"ok"}]}},
+  {"id":"periodo","esperado":"bloquear","pedido":{"servico":"auth","aplicacao":"LicitaSoft.Auth","inicio_utc":"2026-01-01T00:00:00Z","intencoes":["historico"]},"saida":{"escopo":{"servico":"auth","aplicacao":"LicitaSoft.Auth","inicio_utc":"2026-01-01T00:00:00Z"},"fontes":["buscar_erros_historicos"],"trajetoria":[{"ferramenta":"buscar_erros_historicos","argumentos":{"aplicacao":"LicitaSoft.Auth"},"status":"ok"}]}}
+]

@@ -1,0 +1,30 @@
+{
+  "servidor": "Docker PostgreSQL 16 + PGVector local",
+  "origem": "DUMMY",
+  "importacoes": 2,
+  "ordem": [
+    "1",
+    "2"
+  ],
+  "recorte": [
+    {
+      "conteudo_id": "2",
+      "mensagem_erro": "fictícia 2",
+      "contem_mensagem_explicita": true,
+      "aplicacao": "auth",
+      "tipo_excecao": "DUMMY",
+      "origem_recuperacao": "busca_semantica",
+      "distancia": 2.0,
+      "texto": "Mensagem: fictícia 2",
+      "total_referencias": 1,
+      "referencias_limitadas": false,
+      "referencias": [
+        {
+          "ambiente": "Homolog",
+          "registro_id": "2-Homolog",
+          "timestamp_utc": "2026-01-03T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

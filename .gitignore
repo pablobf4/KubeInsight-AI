@@ -15,6 +15,11 @@ backups/
 
 # Resultados temporários; evidências acadêmicas selecionadas são versionadas
 artifacts/*
+!artifacts/langgraph/
+artifacts/langgraph/*
+!artifacts/langgraph/1.6/
+artifacts/langgraph/1.6/*
+!artifacts/langgraph/1.6/comparacao.json
 !artifacts/*.json
 !artifacts/*.csv
 !artifacts/*.md
@@ -25,6 +30,12 @@ artifacts/baseline/*
 !artifacts/baseline/codigo_original.zip
 relatorio-video/video/*
 !relatorio-video/video/*.zip
+!relatorio-video/video/Etapa1/
+relatorio-video/video/Etapa1/*
+!relatorio-video/video/Etapa1/*.zip
+!relatorio-video/video/Etapa2/
+relatorio-video/video/Etapa2/*
+!relatorio-video/video/Etapa2/*.zip
 
 # Caches e empacotamento
 __pycache__/

@@ -1,0 +1,99 @@
+{
+  "dataset": "kubeinsight-supervisor-dummy-0223bc0e14",
+  "sha256": "0223bc0e14c1f3cbbc7d2b9eb670d9fa59522e5bfa170a61e753668cfc8aadf7",
+  "modo": "DUMMY sem NLI",
+  "transporte": "HTTP LangServe local",
+  "resultados": [
+    {
+      "caso": "revisao",
+      "run_id": "01a278e2-f614-7785-85d3-d4f8156e60d8",
+      "status": "inconclusiva",
+      "langserve_id": "18ea6cac-27df-46da-8e27-82beb0131caf",
+      "ms": 7797.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "pods",
+      "run_id": "01a278e3-1493-7ab5-9d88-6f294ef26ded",
+      "status": "inconclusiva",
+      "langserve_id": "26f70909-6d08-497f-ab25-459eccbfd737",
+      "ms": 203.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "historico",
+      "run_id": "01a278e3-1557-7324-96c3-f1508414ea9e",
+      "status": "inconclusiva",
+      "langserve_id": "93517aea-9103-4f2d-9955-17b6483c149a",
+      "ms": 187.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "historico",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "recuperacao",
+      "run_id": "01a278e3-160e-7652-9025-670db0e46778",
+      "status": "inconclusiva",
+      "langserve_id": "0941f544-d806-4be2-8dc8-28168fee95b9",
+      "ms": 547.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor",
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "mista",
+      "run_id": "01a278e3-1841-7218-a7b9-e7c71dbef72c",
+      "status": "inconclusiva",
+      "langserve_id": "c318cb43-2871-482f-83b8-36c8d26f3ce4",
+      "ms": 578.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "historico",
+        "diagnostico",
+        "auditor"
+      ]
+    }
+  ],
+  "experimento": "supervisor-langserve-3664f73d",
+  "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/ec378526-b4ba-495c-847f-b8557dfab4be"
+}

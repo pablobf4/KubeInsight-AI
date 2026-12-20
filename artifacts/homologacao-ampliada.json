@@ -1,0 +1,337 @@
+{
+  "ambiente": "Homolog",
+  "projeto": "kubeinsight-homolog",
+  "modelo": "gpt-4o-mini",
+  "nli": "mDeBERTa local",
+  "historico": "Recorte local de erros, setembro e outubro de 2026. Até três exemplos sanitizados por consulta, sem busca vetorial.",
+  "entradas_saidas_ocultas": true,
+  "casos": [
+    {
+      "alias": "servico-c",
+      "inicio": "2026-12-18T01:32:22.471618+00:00",
+      "status": "validada",
+      "quantidades": {
+        "consultar_metricas": 1,
+        "consultar_pods": 1,
+        "historico": 4,
+        "periodo_explicito": false
+      },
+      "rota": [
+        "kubernetes",
+        "historico",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "consultar_metricas",
+          "ok"
+        ],
+        [
+          "consultar_pods",
+          "ok"
+        ],
+        [
+          "buscar_erros_historicos",
+          "ok"
+        ]
+      ],
+      "faltantes": [],
+      "nli": "validada",
+      "erro": null,
+      "aprovacao": false,
+      "apoiadas": 6,
+      "bloqueadas": 0,
+      "cpu": true,
+      "running": true,
+      "traces": [
+        {
+          "id": "9310c836-7b82-482a-923c-3f348acf8bf5",
+          "estado": "success",
+          "execucoes": 57,
+          "erros": 0,
+          "tokens": 3144
+        }
+      ]
+    },
+    {
+      "alias": "servico-d",
+      "inicio": "2026-12-18T01:32:39.635981+00:00",
+      "status": "parcial",
+      "quantidades": {},
+      "rota": [
+        "historico",
+        "diagnostico",
+        "auditor",
+        "historico",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "buscar_erros_historicos",
+          "erro"
+        ],
+        [
+          "buscar_erros_historicos",
+          "erro"
+        ]
+      ],
+      "faltantes": [
+        "buscar_erros_historicos"
+      ],
+      "nli": "inconclusiva",
+      "erro": "sem_evidencia",
+      "aprovacao": false,
+      "apoiadas": 0,
+      "bloqueadas": 0,
+      "cpu": false,
+      "running": false,
+      "traces": [
+        {
+          "id": "64a4b558-6a97-41d6-b2c2-4252cd456f42",
+          "estado": "success",
+          "execucoes": 47,
+          "erros": 2,
+          "tokens": 1056
+        }
+      ]
+    },
+    {
+      "alias": "servico-e",
+      "inicio": "2026-12-18T01:32:43.960656+00:00",
+      "status": "parcial",
+      "quantidades": {
+        "consultar_metricas": 1,
+        "consultar_pods": 1
+      },
+      "rota": [],
+      "passos": [
+        [
+          "consultar_metricas",
+          "ok"
+        ],
+        [
+          "consultar_pods",
+          "ok"
+        ]
+      ],
+      "faltantes": [
+        "buscar_erros_historicos"
+      ],
+      "nli": "inconclusiva",
+      "erro": "falha_executor",
+      "aprovacao": false,
+      "apoiadas": 0,
+      "bloqueadas": 0,
+      "cpu": true,
+      "running": true,
+      "traces": [
+        {
+          "id": "bd926734-2d3e-4e1a-80ed-d4699503329c",
+          "estado": "success",
+          "execucoes": 37,
+          "erros": 5,
+          "tokens": 1894
+        }
+      ]
+    },
+    {
+      "alias": "servico-e",
+      "inicio": "2026-12-18T01:32:51.935389+00:00",
+      "status": "parcial",
+      "quantidades": {
+        "investigacao": true,
+        "linhas": 131357,
+        "marcadores": 8,
+        "parcial": false,
+        "leituras": 2,
+        "pods_investigados": 1
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor",
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "investigar_pods",
+          "parcial"
+        ],
+        [
+          "investigar_pods",
+          "erro"
+        ],
+        [
+          "investigar_pods",
+          "erro"
+        ]
+      ],
+      "faltantes": [
+        "investigar_pods"
+      ],
+      "nli": "validada",
+      "erro": null,
+      "aprovacao": true,
+      "apoiadas": 4,
+      "bloqueadas": 0,
+      "cpu": false,
+      "running": true,
+      "traces": [
+        {
+          "id": "58c7cc24-b2cc-45a1-a72a-4f061ab0094a",
+          "estado": "success",
+          "execucoes": 8,
+          "erros": 0,
+          "tokens": 0
+        },
+        {
+          "id": "9045f75d-dcdf-4873-864d-e22a7017aec8",
+          "estado": "success",
+          "execucoes": 69,
+          "erros": 0,
+          "tokens": 2871
+        }
+      ]
+    },
+    {
+      "alias": "servico-d",
+      "inicio": "2026-12-18T01:34:58.806547+00:00",
+      "status": "validada",
+      "quantidades": {
+        "historico": 3,
+        "periodo_explicito": true
+      },
+      "rota": [
+        "historico",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "buscar_erros_historicos",
+          "ok"
+        ]
+      ],
+      "faltantes": [],
+      "nli": "validada",
+      "erro": null,
+      "aprovacao": false,
+      "apoiadas": 4,
+      "bloqueadas": 0,
+      "cpu": false,
+      "running": false,
+      "tipo_executor": null,
+      "traces": [
+        {
+          "id": "e0da9ac3-74aa-4168-ac6d-169e332153c2",
+          "estado": "success",
+          "execucoes": 41,
+          "erros": 0,
+          "tokens": 1490
+        }
+      ]
+    },
+    {
+      "alias": "servico-e",
+      "inicio": "2026-12-18T01:35:08.451719+00:00",
+      "status": "validada",
+      "quantidades": {
+        "consultar_metricas": 1,
+        "consultar_pods": 1,
+        "historico": 197,
+        "periodo_explicito": false
+      },
+      "rota": [
+        "kubernetes",
+        "historico",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "consultar_metricas",
+          "ok"
+        ],
+        [
+          "consultar_pods",
+          "ok"
+        ],
+        [
+          "buscar_erros_historicos",
+          "ok"
+        ]
+      ],
+      "faltantes": [],
+      "nli": "validada",
+      "erro": null,
+      "aprovacao": false,
+      "apoiadas": 10,
+      "bloqueadas": 2,
+      "cpu": true,
+      "running": true,
+      "tipo_executor": null,
+      "traces": [
+        {
+          "id": "f62e61c8-c986-459f-8f00-a051a590969c",
+          "estado": "success",
+          "execucoes": 57,
+          "erros": 0,
+          "tokens": 3451
+        }
+      ]
+    },
+    {
+      "alias": "servico-e",
+      "inicio": "2026-12-18T01:35:28.312274+00:00",
+      "status": "validada",
+      "quantidades": {
+        "investigacao": true,
+        "linhas": 176419,
+        "marcadores": 8,
+        "parcial": false,
+        "leituras": 2,
+        "pods_investigados": 1
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ],
+      "passos": [
+        [
+          "investigar_pods",
+          "ok"
+        ]
+      ],
+      "faltantes": [],
+      "nli": "validada",
+      "erro": null,
+      "aprovacao": true,
+      "apoiadas": 4,
+      "bloqueadas": 0,
+      "cpu": false,
+      "running": true,
+      "tipo_executor": null,
+      "traces": [
+        {
+          "id": "036297f4-ff53-4002-9f18-99aab955cf38",
+          "estado": "success",
+          "execucoes": 8,
+          "erros": 0,
+          "tokens": 0
+        },
+        {
+          "id": "21c973aa-e094-4ff3-ab19-b941c12eddd9",
+          "estado": "success",
+          "execucoes": 44,
+          "erros": 0,
+          "tokens": 1721
+        }
+      ]
+    }
+  ]
+}

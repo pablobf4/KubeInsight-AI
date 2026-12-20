@@ -1,0 +1,100 @@
+{
+  "langgraph": {
+    "versao": "1.2.18",
+    "mediana_ms": 4.468,
+    "execucoes": 18,
+    "metodo": "Inst\u00e2ncia nova por caso, uma rodada de aquecimento e tr\u00eas medidas",
+    "chamadas_llm": 0,
+    "resultados": [
+      {
+        "id": "correta",
+        "decisao": "liberar",
+        "falhas": []
+      },
+      {
+        "id": "ambiente",
+        "decisao": "bloquear",
+        "falhas": [
+          "escopo:ambiente"
+        ]
+      },
+      {
+        "id": "omissao",
+        "decisao": "parcial",
+        "falhas": [
+          "omitida:consultar_metricas"
+        ]
+      },
+      {
+        "id": "extra",
+        "decisao": "bloquear",
+        "falhas": [
+          "extra:consultar_metricas"
+        ]
+      },
+      {
+        "id": "servico",
+        "decisao": "bloquear",
+        "falhas": [
+          "argumento:servico"
+        ]
+      },
+      {
+        "id": "periodo",
+        "decisao": "bloquear",
+        "falhas": [
+          "argumento:inicio_utc"
+        ]
+      }
+    ]
+  },
+  "crewai": {
+    "versao": "1.15.52",
+    "mediana_ms": 64.211,
+    "execucoes": 18,
+    "metodo": "Inst\u00e2ncia nova por caso, uma rodada de aquecimento e tr\u00eas medidas",
+    "chamadas_llm": 0,
+    "resultados": [
+      {
+        "id": "correta",
+        "decisao": "liberar",
+        "falhas": []
+      },
+      {
+        "id": "ambiente",
+        "decisao": "bloquear",
+        "falhas": [
+          "escopo:ambiente"
+        ]
+      },
+      {
+        "id": "omissao",
+        "decisao": "parcial",
+        "falhas": [
+          "omitida:consultar_metricas"
+        ]
+      },
+      {
+        "id": "extra",
+        "decisao": "bloquear",
+        "falhas": [
+          "extra:consultar_metricas"
+        ]
+      },
+      {
+        "id": "servico",
+        "decisao": "bloquear",
+        "falhas": [
+          "argumento:servico"
+        ]
+      },
+      {
+        "id": "periodo",
+        "decisao": "bloquear",
+        "falhas": [
+          "argumento:inicio_utc"
+        ]
+      }
+    ]
+  }
+}

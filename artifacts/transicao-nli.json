@@ -1,0 +1,138 @@
+{
+  "ferramentas": "DUMMY",
+  "modelo": "ModeloDemo",
+  "nli": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+  "casos": [
+    {
+      "estrategia": "tools",
+      "pergunta": "Consulte pods e métricas do auth em Homolog",
+      "status": "validada",
+      "rota": "operacional",
+      "erro": null,
+      "fontes": [
+        "consultar_pods",
+        "consultar_metricas"
+      ],
+      "afirmacoes": 6,
+      "tokens": []
+    },
+    {
+      "estrategia": "tools",
+      "pergunta": "Consulte erros históricos do auth em Homolog",
+      "status": "validada",
+      "rota": "historico",
+      "erro": null,
+      "fontes": [
+        "buscar_erros_historicos"
+      ],
+      "afirmacoes": 8,
+      "tokens": []
+    },
+    {
+      "estrategia": "tools",
+      "pergunta": "E as métricas dele?",
+      "status": "esclarecimento",
+      "rota": null,
+      "erro": null,
+      "fontes": [],
+      "afirmacoes": 0,
+      "tokens": []
+    },
+    {
+      "estrategia": "langgraph",
+      "pergunta": "Consulte pods e métricas do auth em Homolog",
+      "status": "validada",
+      "rota": "operacional",
+      "erro": null,
+      "fontes": [
+        "consultar_pods",
+        "consultar_metricas"
+      ],
+      "afirmacoes": 6,
+      "tokens": []
+    },
+    {
+      "estrategia": "langgraph",
+      "pergunta": "Consulte erros históricos do auth em Homolog",
+      "status": "validada",
+      "rota": "historico",
+      "erro": null,
+      "fontes": [
+        "buscar_erros_historicos"
+      ],
+      "afirmacoes": 8,
+      "tokens": []
+    },
+    {
+      "estrategia": "langgraph",
+      "pergunta": "E as métricas dele?",
+      "status": "esclarecimento",
+      "rota": null,
+      "erro": null,
+      "fontes": [],
+      "afirmacoes": 0,
+      "tokens": []
+    },
+    {
+      "estrategia": "supervisor",
+      "pergunta": "Consulte pods e métricas do auth em Homolog",
+      "status": "validada",
+      "rota": "operacional",
+      "erro": null,
+      "fontes": [
+        "consultar_pods",
+        "consultar_metricas"
+      ],
+      "afirmacoes": 6,
+      "tokens": []
+    },
+    {
+      "estrategia": "supervisor",
+      "pergunta": "Consulte erros históricos do auth em Homolog",
+      "status": "validada",
+      "rota": "historico",
+      "erro": null,
+      "fontes": [
+        "buscar_erros_historicos"
+      ],
+      "afirmacoes": 8,
+      "tokens": []
+    },
+    {
+      "estrategia": "supervisor",
+      "pergunta": "E as métricas dele?",
+      "status": "esclarecimento",
+      "rota": null,
+      "erro": null,
+      "fontes": [],
+      "afirmacoes": 0,
+      "tokens": []
+    }
+  ],
+  "ciclo": {
+    "nos": [
+      "modelo",
+      "tools",
+      "modelo"
+    ],
+    "chamadas": [
+      "consultar_pods",
+      "consultar_metricas"
+    ],
+    "limite": false
+  },
+  "limite": {
+    "nos": [
+      "modelo",
+      "tools",
+      "modelo",
+      "tools",
+      "modelo"
+    ],
+    "chamadas": [
+      "consultar_pods",
+      "consultar_pods"
+    ],
+    "limite": true
+  }
+}

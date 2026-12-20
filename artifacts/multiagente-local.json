@@ -1,0 +1,97 @@
+{
+  "dataset": "kubeinsight-supervisor-dummy-0223bc0e14",
+  "sha256": "0223bc0e14c1f3cbbc7d2b9eb670d9fa59522e5bfa170a61e753668cfc8aadf7",
+  "modo": "DUMMY sem NLI",
+  "transporte": "HTTP LangServe local",
+  "resultados": [
+    {
+      "caso": "pods",
+      "run_id": null,
+      "status": "inconclusiva",
+      "langserve_id": "8cfc9ac9-4c37-4673-90db-d8b4146ed432",
+      "ms": 7328.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "historico",
+      "run_id": null,
+      "status": "inconclusiva",
+      "langserve_id": "909a7573-51b3-44b1-8718-277eec36ea5b",
+      "ms": 812.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "historico",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "mista",
+      "run_id": null,
+      "status": "inconclusiva",
+      "langserve_id": "8444f5e2-069c-4baf-8be8-4a584aa44db5",
+      "ms": 516.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "historico",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "revisao",
+      "run_id": null,
+      "status": "inconclusiva",
+      "langserve_id": "7b4b5c05-3186-497f-8c64-79eb66d93d57",
+      "ms": 500.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ]
+    },
+    {
+      "caso": "recuperacao",
+      "run_id": null,
+      "status": "inconclusiva",
+      "langserve_id": "b1f0f5ed-a31d-41ff-a437-8b245b690e50",
+      "ms": 484.0,
+      "notas": {
+        "resposta": 1.0,
+        "passo": 1.0,
+        "trajetoria": 1.0
+      },
+      "rota": [
+        "kubernetes",
+        "diagnostico",
+        "auditor",
+        "kubernetes",
+        "diagnostico",
+        "auditor"
+      ]
+    }
+  ]
+}

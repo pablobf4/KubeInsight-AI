@@ -24,7 +24,7 @@ def conectar(configuracao_json):
 
 
 # [R5.5] Reexibe os resultados já obtidos sem consultar novamente as fontes externas.
-def renderizar_historico():
+def renderizar_historico(supervisor=False):
     for item in st.session_state.mensagens:
         with st.chat_message(item['role']):
             if item['role'] == 'user':
@@ -39,13 +39,18 @@ def renderizar_historico():
     if not st.session_state.mensagens:
         st.info('Diga qual serviço deseja verificar ou peça uma verificação geral. Para registros históricos, informe também o ambiente na pergunta.')
         with st.expander('O que posso perguntar?'):
-            for exemplo in (
+            exemplos = (
+                'Consulte pods, erros e investigações do auth em Homolog.',
+                'E as métricas dele?',
+                'Investigue o pod do auth em Homolog.',
+            ) if supervisor else (
                 'Pesquisa de preço está ativo?',
                 'Investigue pesquisa de preço.',
                 'Existe algum erro em algum pod hoje?',
                 'Quanto de memória ele está usando?',
                 'Consulte os erros anteriores do auth em Homolog.',
-            ):
+            )
+            for exemplo in exemplos:
                 st.write('• ' + exemplo)
 
 
@@ -65,9 +70,12 @@ def main():
         ferramenta = st.sidebar.selectbox('Ferramenta avançada', ['Nenhuma', 'Busca e índice', 'Avaliações e rubricas'])
         if ferramenta != 'Nenhuma':
             area = 'Recuperação e índice' if ferramenta == 'Busca e índice' else ferramenta
+        estrategias = {'tools': 'Function calling', 'react': 'ReAct', 'langgraph': 'LangGraph (ReAct)',
+                       'plan_execute': 'LangGraph (Plan-and-Execute)', 'supervisor': 'LangGraph (Supervisor)'}
         config.estrategia_agente = st.sidebar.selectbox(
-            'Estratégia de execução', ['tools', 'react'], index=['tools', 'react'].index(config.estrategia_agente),
-            format_func=lambda e: 'Function calling' if e == 'tools' else 'ReAct',
+            'Estratégia de execução', list(estrategias),
+            index=list(estrategias).index(config.estrategia_agente),
+            format_func=estrategias.__getitem__,
         )
         with st.sidebar.expander('Conexão e sessão'):
             st.write('Modo: ' + config.modo.upper())
@@ -99,12 +107,46 @@ def main():
             st.text(type(erro).__name__)
         st.stop()
 
-    renderizar_historico()
+    renderizar_historico(config.estrategia_agente == 'supervisor')
+    def consultar(texto, decisao=None):
+        if config.estrategia_agente != 'supervisor':
+            return conversa.invoke(texto, sessao=st.session_state.sessao)
+        painel = st.empty()
+        def progresso(evento):
+            estados = {'submitted': 'recebeu a tarefa', 'working': 'consultando',
+                       'completed': 'retornou a tarefa', 'failed': 'falhou'}
+            if evento['etapa'] == 'tarefa':
+                painel.caption(evento['agente'].capitalize() + ' · ' + estados[evento['estado']])
+            else:
+                painel.caption({'diagnostico': 'Examinando os sinais', 'auditoria': 'Revisando as evidências',
+                                'composicao': 'Compondo a resposta'}[evento['etapa']])
+        return conversa.invoke(texto, sessao=st.session_state.sessao, decisao=decisao, ao_evento=progresso)
+
+    ultimo = st.session_state.mensagens[-1].get('resultado', {}) if st.session_state.mensagens else {}
+    if ultimo.get('status') == 'aguardando_aprovacao':
+        if config.estrategia_agente != 'supervisor':
+            st.warning('Selecione LangGraph (Supervisor) para decidir a consulta pendente.')
+            return
+        st.json(ultimo['autorizacao'])
+        opcoes = {'aprovar': 'Aprovar investigação', 'somente_pods': 'Consultar somente os pods',
+                  'rejeitar': 'Rejeitar investigação'}
+        for acao in ultimo['autorizacao']['acoes']:
+            if st.button(opcoes[acao], key=ultimo['id']+acao):
+                resposta = consultar('', dict(id=ultimo['id'], acao=acao))
+                if resposta['status'] == 'ocupada':
+                    st.warning(resposta['resposta'])
+                    return
+                st.session_state.mensagens.pop()
+                registrar_resposta(st.session_state, resposta)
+                st.rerun()
+        return
     if pergunta := st.chat_input('Escreva o que você quer verificar...'):
         registrar_pergunta(st.session_state, pergunta)
         with st.chat_message('user'):
             st.text(pergunta)
         with st.chat_message('assistant'), st.spinner('Buscando as informações disponíveis...'):
-            resultado = conversa.invoke(pergunta, sessao=st.session_state.sessao)
+            resultado = consultar(pergunta)
             renderizar_resposta(resultado, resultado.get('run_id', str(uuid.uuid4())))
             registrar_resposta(st.session_state, resultado)
+            if resultado.get('status') == 'aguardando_aprovacao':
+                st.rerun()

@@ -1,0 +1,35 @@
+{
+  "trace_id": "832ff74d-a24e-476f-bd30-332c0011a981",
+  "status": "validada",
+  "rota": [
+    "kubernetes",
+    "diagnostico",
+    "auditor"
+  ],
+  "passos": [
+    [
+      "consultar_pods",
+      "ok"
+    ],
+    [
+      "consultar_metricas",
+      "ok"
+    ]
+  ],
+  "faltantes": [],
+  "nli": "validada",
+  "inicio": "2026-12-18T01:41:44.776006+00:00",
+  "saude": {
+    "aplicacao": "KubeInsight",
+    "ambiente": "Homolog",
+    "inicio": "2026-12-18T01:41:23.736493+00:00",
+    "ocupado": false
+  },
+  "sem_token": 401,
+  "escopo_invalido": 422,
+  "url": "https://smith.langchain.com/o/9654b558-a63b-42e0-a383-cbec89abb0ef/projects/p/691edfc0-4da6-482a-9e6d-bf3be417f662/r/832ff74d-a24e-476f-bd30-332c0011a981?trace_id=832ff74d-a24e-476f-bd30-332c0011a981&start_time=2026-12-18T01:41:45.791629",
+  "execucoes": 46,
+  "erros": 0,
+  "tokens": 2335,
+  "entradas_saidas_ocultas": true
+}

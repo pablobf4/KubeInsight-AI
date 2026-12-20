@@ -1,0 +1,1216 @@
+{
+  "dataset": "trajetorias-dummy-v1",
+  "modo": "DUMMY sem NLI",
+  "resumo": {
+    "langgraph": {
+      "execucao_total": 24,
+      "mediana_ms": 46.14,
+      "chamadas": 36,
+      "entrada_estimada": 30596,
+      "trajetorias_ok": 24,
+      "fatos": 36,
+      "esperados": 36,
+      "proibidas": 0
+    },
+    "plan_execute": {
+      "execucao_total": 24,
+      "mediana_ms": 38.44,
+      "chamadas": 36,
+      "entrada_estimada": 13072,
+      "trajetorias_ok": 24,
+      "fatos": 36,
+      "esperados": 36,
+      "proibidas": 0
+    }
+  },
+  "execucoes": [
+    {
+      "caso": "pods",
+      "rodada": 1,
+      "estrategia": "langgraph",
+      "ms": 63.05,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1139,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "pods",
+      "rodada": 1,
+      "estrategia": "plan_execute",
+      "ms": 64.77,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 540,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 1,
+      "estrategia": "plan_execute",
+      "ms": 64.04,
+      "plano": [
+        "consultar_metricas"
+      ],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 542,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 1,
+      "estrategia": "langgraph",
+      "ms": 69.58,
+      "plano": [],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1184,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 1,
+      "estrategia": "langgraph",
+      "ms": 68.27,
+      "plano": [],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1250,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 1,
+      "estrategia": "plan_execute",
+      "ms": 40.74,
+      "plano": [
+        "buscar_erros_historicos"
+      ],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 1,
+      "estrategia": "plan_execute",
+      "ms": 36.76,
+      "plano": [
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 541,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 1,
+      "estrategia": "langgraph",
+      "ms": 39.12,
+      "plano": [],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1113,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 1,
+      "estrategia": "langgraph",
+      "ms": 48.3,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1814,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 1,
+      "estrategia": "plan_execute",
+      "ms": 40.09,
+      "plano": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 559,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 1,
+      "estrategia": "plan_execute",
+      "ms": 118.52,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 1,
+      "estrategia": "langgraph",
+      "ms": 221.46,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1149,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "pods",
+      "rodada": 2,
+      "estrategia": "plan_execute",
+      "ms": 33.83,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 540,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "pods",
+      "rodada": 2,
+      "estrategia": "langgraph",
+      "ms": 38.12,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1139,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 2,
+      "estrategia": "langgraph",
+      "ms": 39.19,
+      "plano": [],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1184,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 2,
+      "estrategia": "plan_execute",
+      "ms": 39.69,
+      "plano": [
+        "consultar_metricas"
+      ],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 542,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 2,
+      "estrategia": "plan_execute",
+      "ms": 36.82,
+      "plano": [
+        "buscar_erros_historicos"
+      ],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 2,
+      "estrategia": "langgraph",
+      "ms": 38.77,
+      "plano": [],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1250,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 2,
+      "estrategia": "langgraph",
+      "ms": 39.99,
+      "plano": [],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1113,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 2,
+      "estrategia": "plan_execute",
+      "ms": 32.87,
+      "plano": [
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 541,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 2,
+      "estrategia": "plan_execute",
+      "ms": 47.99,
+      "plano": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 559,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 2,
+      "estrategia": "langgraph",
+      "ms": 43.99,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1814,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 2,
+      "estrategia": "langgraph",
+      "ms": 40.3,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1149,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 2,
+      "estrategia": "plan_execute",
+      "ms": 34.23,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "pods",
+      "rodada": 3,
+      "estrategia": "langgraph",
+      "ms": 39.38,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1139,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "pods",
+      "rodada": 3,
+      "estrategia": "plan_execute",
+      "ms": 35.73,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 540,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 3,
+      "estrategia": "plan_execute",
+      "ms": 33.62,
+      "plano": [
+        "consultar_metricas"
+      ],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 542,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 3,
+      "estrategia": "langgraph",
+      "ms": 211.1,
+      "plano": [],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1184,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 3,
+      "estrategia": "langgraph",
+      "ms": 134.24,
+      "plano": [],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1250,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 3,
+      "estrategia": "plan_execute",
+      "ms": 35.76,
+      "plano": [
+        "buscar_erros_historicos"
+      ],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 3,
+      "estrategia": "plan_execute",
+      "ms": 38.91,
+      "plano": [
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 541,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 3,
+      "estrategia": "langgraph",
+      "ms": 43.13,
+      "plano": [],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1113,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 3,
+      "estrategia": "langgraph",
+      "ms": 51.1,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1814,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 3,
+      "estrategia": "plan_execute",
+      "ms": 48.68,
+      "plano": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 559,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 3,
+      "estrategia": "plan_execute",
+      "ms": 37.98,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 3,
+      "estrategia": "langgraph",
+      "ms": 217.91,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1149,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "pods",
+      "rodada": 4,
+      "estrategia": "plan_execute",
+      "ms": 233.55,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 540,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "pods",
+      "rodada": 4,
+      "estrategia": "langgraph",
+      "ms": 187.17,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1139,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 4,
+      "estrategia": "langgraph",
+      "ms": 39.0,
+      "plano": [],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1184,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "metricas",
+      "rodada": 4,
+      "estrategia": "plan_execute",
+      "ms": 39.11,
+      "plano": [
+        "consultar_metricas"
+      ],
+      "chamadas": [
+        "consultar_metricas"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 542,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 4,
+      "estrategia": "plan_execute",
+      "ms": 36.81,
+      "plano": [
+        "buscar_erros_historicos"
+      ],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "historico",
+      "rodada": 4,
+      "estrategia": "langgraph",
+      "ms": 43.77,
+      "plano": [],
+      "chamadas": [
+        "buscar_erros_historicos"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1250,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 4,
+      "estrategia": "langgraph",
+      "ms": 38.55,
+      "plano": [],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1113,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "sql",
+      "rodada": 4,
+      "estrategia": "plan_execute",
+      "ms": 33.52,
+      "plano": [
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 541,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 4,
+      "estrategia": "plan_execute",
+      "ms": 45.71,
+      "plano": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 559,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "combinada",
+      "rodada": 4,
+      "estrategia": "langgraph",
+      "ms": 313.16,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods",
+        "consultar_metricas",
+        "buscar_erros_historicos",
+        "consultar_investigacoes"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1814,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 2,
+        "denominador": 2
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 4,
+      "estrategia": "langgraph",
+      "ms": 107.61,
+      "plano": [],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 1149,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    },
+    {
+      "caso": "troca",
+      "rodada": 4,
+      "estrategia": "plan_execute",
+      "ms": 36.44,
+      "plano": [
+        "consultar_pods"
+      ],
+      "chamadas": [
+        "consultar_pods"
+      ],
+      "erro": null,
+      "faltantes": [],
+      "entrada_estimada": 543,
+      "metodo": "cl100k_base_local",
+      "ferramentas_corretas": true,
+      "argumentos_corretos": true,
+      "ferramentas_desnecessarias": 0,
+      "cobertura": {
+        "n": 1,
+        "denominador": 1
+      },
+      "conclusoes_proibidas": 0,
+      "status": "inconclusiva"
+    }
+  ]
+}

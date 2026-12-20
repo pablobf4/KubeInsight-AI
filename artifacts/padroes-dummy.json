@@ -1,0 +1,76 @@
+{
+  "modo": "DUMMY sem NLI",
+  "pergunta": "Consulte pods, erros e investigações do auth em Homolog",
+  "antes": {
+    "rota": [
+      "kubernetes",
+      "historico",
+      "diagnostico",
+      "auditor"
+    ],
+    "ferramentas": [],
+    "leituras": [
+      "buscar_erros_historicos",
+      "consultar_investigacoes",
+      "consultar_pods"
+    ],
+    "faltantes": []
+  },
+  "depois": {
+    "rota": [
+      "historico",
+      "kubernetes",
+      "diagnostico",
+      "auditor"
+    ],
+    "ferramentas": [
+      "agente_historico",
+      "agente_kubernetes"
+    ],
+    "leituras": [
+      "buscar_erros_historicos",
+      "consultar_investigacoes",
+      "consultar_pods"
+    ],
+    "faltantes": []
+  },
+  "revisao": {
+    "aprovacao_simulada": true,
+    "evidencias": [
+      {
+        "ref": 1,
+        "ferramenta": "investigar_pods",
+        "status": "ok",
+        "sinais": [
+          {
+            "periodo": "atual",
+            "motivo": "CrashLoopBackOff"
+          },
+          {
+            "periodo": "anterior",
+            "motivo": "OOMKilled"
+          }
+        ]
+      }
+    ],
+    "consenso": {
+      "votos": {
+        "diagnostico": {
+          "favoravel": true,
+          "peso": 2
+        },
+        "auditor_temporal": {
+          "favoravel": false,
+          "peso": 3
+        }
+      },
+      "apoio": 0.4,
+      "decisao": "nao_priorizar"
+    },
+    "conclusao": "Há registro de OOMKilled em uma execução anterior. Esse registro isolado não estabelece a causa do incidente atual.",
+    "fidelidade": {
+      "falhas": [],
+      "decisao": "liberar"
+    }
+  }
+}
